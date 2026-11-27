@@ -11,7 +11,7 @@ the archive.
 
 ## Results (first window)
 - Rows kept after cleaning: **99.07%**, with every removal logged (`results/02_cleaning_log.csv`)
-- Categories mapped: **80 of 80 (100%)**. Native-speaker check: **pending** (`verified` column)
+- Categories mapped: **81 of 81 (100%)**. Meaning checked (`review`, notes on 9 ambiguous terms). Native-speaker check: none yet (optional)
 - Motorcycles: 16% of collisions but **45% of severe incidents**
 - Downtown/DIFC/SZR box: 3.6% of hexagons, 9.9% of incidents, 10 of the top 20 hexagons
 - Top road per km: Financial Center Road (Upper Level), 13.5/km (95% CI 9.0–19.6), 2.1× E311
@@ -33,7 +33,7 @@ the archive.
 - [x] OSM extract committed in `data/osm/` so CI and every clone use the same road network
 
 ## Next (in order)
-1. Check the translations in `data/category_map.csv` and set `verified` to `yes`
+1. Optional: ask an Arabic speaker to look at the 9 rows with a `review_note` in `data/category_map.csv` and fill `native_speaker_check`
 2. Optional: fill 5 official Maghrib times (Dulook DXB app) in `data/calendar/maghrib_official_check.csv`
 3. Build the `.pbix` following the build guide, export the PDF, take screenshots and the GIF, and fill `report/kpi_reconciliation.csv`
 4. Write `powerbi/report-design.md` from the screenshots, and replace the placeholder in the README's Dashboard section with the screenshots, PDF and GIF

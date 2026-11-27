@@ -13,6 +13,9 @@ by `python run_all.py`.
 
 ## Key findings (6–25 Nov 2026)
 
+This section is a fixed snapshot of the first 20-day window. The memo and every file
+in `results/` are rebuilt on each collection, so they cover the latest window.
+
 | | Finding | Source |
 |---|---|---|
 | 1 | **Motorcycles are in 16% of collisions but 45% of severe incidents.** 58% of motorcycle collisions are severe, against 9% of vehicle-only collisions. | `results/07_memo_facts__*` |
@@ -92,7 +95,7 @@ Other checks (`results/01_data_checks.json`, `results/03_road_match.json`):
 | Check | Result |
 |---|---|
 | Time zone | `acci_time` is Dubai local time. The hourly low is at 03:00–05:00, and the load timestamps only fit local time. |
-| Categories mapped Arabic → English | 80 of 80 (100%). A native-speaker check is recorded in the `verified` column of `data/category_map.csv`. |
+| Categories mapped Arabic → English | 80 of 80 (100%; 81 by 27 Nov). Each meaning was checked against Modern Standard Arabic and Gulf police usage (`review`), with notes on 9 ambiguous terms (`review_note`). There is no native-speaker check yet (`native_speaker_check` is blank). New categories make CI fail until they are mapped. |
 | Matched to a named major road within 150 m | 75.4%. Unmatched incidents still count in every analysis that isn't by road. |
 | Maghrib rule (NOAA sunset + 3 min) | Matches 30 of 30 published Dubai Ramadan 2026 times within 1 minute (20 exactly). The sources are press tables, so the check is logged as press-level. |
 | Dashboard KPIs vs SQL | 5 headline KPIs are reconciled in `report/kpi_reconciliation.csv` and checked by `tests/test_reconciliation.py`. |

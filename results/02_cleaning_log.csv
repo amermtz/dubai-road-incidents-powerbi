@@ -1,7 +1,7 @@
 step,rule,action,rows_before,rows_affected,rows_after,share_of_raw_pct
-1,exact duplicate rows,dropped,7237,3,7234,0.04
-2,unparseable time or coordinates,dropped,7234,0,7234,0.0
-3,placeholder coordinate (same exact point >= 10 incidents),dropped,7234,50,7184,0.69
-4,latitude/longitude swapped -> swapped back,fixed,7184,0,7184,0.0
-5,outside Emirate of Dubai boundary (OSM),dropped,7184,12,7172,0.17
-6,repeated incident id (kept last load),dropped,7172,3,7169,0.04
+1,exact duplicate rows,dropped,7364,3,7361,0.04
+2,unparseable time or coordinates,dropped,7361,0,7361,0.0
+3,placeholder coordinate (same exact point >= 10 incidents),dropped,7361,50,7311,0.68
+4,latitude/longitude swapped -> swapped back,fixed,7311,0,7311,0.0
+5,outside Emirate of Dubai boundary (OSM),dropped,7311,12,7299,0.16
+6,repeated incident id (kept last load),dropped,7299,4,7295,0.05

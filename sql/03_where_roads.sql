@@ -4,13 +4,19 @@
 -- least 2 km of length and 10 incidents to be ranked.
 
 -- name: top20_roads_per_km
-WITH r AS (
-    SELECT major_road_name AS road, ANY_VALUE(major_road_name_en) AS road_en,
-           ANY_VALUE(major_road_km) AS road_km,
-           COUNT(*) AS incidents, SUM(is_crash::INT) AS crashes,
-           SUM((severity = 'Severe')::INT) AS severe,
-           mode(major_road_type) AS road_type
-    FROM inc WHERE major_road_name IS NOT NULL GROUP BY major_road_name
+-- Ties for road_type are broken alphabetically so every run gives the same output.
+WITH type_rank AS (
+    SELECT major_road_name AS road, major_road_type AS road_type,
+           ROW_NUMBER() OVER (PARTITION BY major_road_name ORDER BY COUNT(*) DESC, major_road_type) AS rk
+    FROM inc WHERE major_road_name IS NOT NULL GROUP BY major_road_name, major_road_type
+), r AS (
+    SELECT i.major_road_name AS road, MIN(i.major_road_name_en) AS road_en,
+           MAX(i.major_road_km) AS road_km,
+           COUNT(*) AS incidents, SUM(i.is_crash::INT) AS crashes,
+           SUM((i.severity = 'Severe')::INT) AS severe,
+           ANY_VALUE(t.road_type) AS road_type
+    FROM inc i JOIN type_rank t ON t.road = i.major_road_name AND t.rk = 1
+    WHERE i.major_road_name IS NOT NULL GROUP BY i.major_road_name
 )
 SELECT ROW_NUMBER() OVER (ORDER BY incidents / road_km DESC, road) AS rank,
        road_en, road, road_type, ROUND(road_km, 2) AS road_km, incidents, crashes, severe,
@@ -27,8 +33,8 @@ ORDER BY rank LIMIT 20;
 
 -- name: top20_roads_by_count
 WITH r AS (
-    SELECT major_road_name AS road, ANY_VALUE(major_road_name_en) AS road_en,
-           ANY_VALUE(major_road_km) AS road_km,
+    SELECT major_road_name AS road, MIN(major_road_name_en) AS road_en,
+           MAX(major_road_km) AS road_km,
            COUNT(*) AS incidents, SUM(is_crash::INT) AS crashes
     FROM inc WHERE major_road_name IS NOT NULL GROUP BY major_road_name
 )

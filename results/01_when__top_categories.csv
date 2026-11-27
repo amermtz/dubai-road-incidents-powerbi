@@ -1,21 +1,21 @@
 category_en,type_group,severity,incidents,pct
-Light vehicle breakdown (minor),Breakdown,Minor,942,13.98
-Heavy vehicle breakdown (minor),Breakdown,Minor,517,7.67
-Vehicles in violation,Violation,Unspecified,482,7.15
-Hit a barrier (minor),Collision,Minor,454,6.74
-Hit a pole (minor),Collision,Minor,427,6.34
-Hit a wall (minor),Collision,Minor,382,5.67
-Double parking (blocking parked vehicles) (minor),Violation,Minor,329,4.88
-Hit and run (minor),Collision,Minor,286,4.24
-Vehicle disabled by a minor traffic accident (minor),Collision,Minor,276,4.1
-Collision with a motorcycle (severe),Collision,Severe,230,3.41
-Collision between two vehicles (minor),Collision,Minor,211,3.13
-Object in the road (minor),Road hazard,Minor,189,2.8
-Hit a kerb (minor),Collision,Minor,181,2.69
-Stunt driving and drifting (minor),Violation,Minor,168,2.49
-Collision with a motorcycle (minor),Collision,Minor,165,2.45
-Collision between two vehicles (severe),Collision,Severe,114,1.69
-Motorcycle overturned / lost control (severe),Collision,Severe,114,1.69
-Motorcycle overturned / lost control (minor),Collision,Minor,81,1.2
-Hit an object in the road (minor),Collision,Minor,81,1.2
-Traffic congestion (minor),Road hazard,Minor,73,1.08
+Light vehicle breakdown (minor),Breakdown,Minor,1009,14.2
+Heavy vehicle breakdown (minor),Breakdown,Minor,544,7.66
+Vehicles in violation,Violation,Unspecified,508,7.15
+Hit a barrier (minor),Collision,Minor,480,6.75
+Hit a pole (minor),Collision,Minor,445,6.26
+Hit a wall (minor),Collision,Minor,394,5.54
+Double parking (blocking parked vehicles) (minor),Violation,Minor,350,4.93
+Hit and run (minor),Collision,Minor,313,4.4
+Vehicle disabled by a minor traffic accident (minor),Collision,Minor,289,4.07
+Collision with a motorcycle (severe),Collision,Severe,238,3.35
+Collision between two vehicles (minor),Collision,Minor,224,3.15
+Object in the road (minor),Road hazard,Minor,194,2.73
+Hit a kerb (minor),Collision,Minor,190,2.67
+Stunt driving and drifting (minor),Violation,Minor,179,2.52
+Collision with a motorcycle (minor),Collision,Minor,172,2.42
+Motorcycle overturned / lost control (severe),Collision,Severe,125,1.76
+Collision between two vehicles (severe),Collision,Severe,121,1.7
+Hit an object in the road (minor),Collision,Minor,86,1.21
+Motorcycle overturned / lost control (minor),Collision,Minor,83,1.17
+Traffic congestion (minor),Road hazard,Minor,78,1.1

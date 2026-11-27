@@ -1,21 +1,21 @@
 rank,h3_cell,incidents,crashes,severe,mean_lat,mean_lon,main_road,main_type_group,incidents_per_day,pct_of_all,cumulative_pct
-1,8843a136bdfffff,36,17.0,3.0,25.19312,55.2822,Sheikh Mohammed bin Rashid Boulevard,Collision,1.8,0.53,0.53
-2,8843a13687fffff,33,21.0,7.0,25.20025,55.27624,Financial Center Road (Upper Level),Collision,1.65,0.49,1.02
-3,8843acd9a7fffff,31,15.0,5.0,25.23089,55.28946,Sheikh Zayed Road (south),Collision,1.55,0.46,1.48
-4,8843a136a9fffff,29,23.0,2.0,25.18868,55.26427,Al Mustaqbal Street,Collision,1.45,0.43,1.91
-5,8843acc81bfffff,27,8.0,1.0,25.25209,55.40576,Sheikh Mohammed Bin Zayed Road,Breakdown,1.35,0.4,2.31
-6,8843a13683fffff,26,17.0,2.0,25.20774,55.27574,Sheikh Zayed Road (south),Collision,1.3,0.39,2.7
-7,8843a1369dfffff,26,15.0,0.0,25.21353,55.27848,Sheikh Zayed Road (south),Collision,1.3,0.39,3.09
-8,8843acca03fffff,26,10.0,2.0,25.27345,55.34716,Al Ittihad Road,Breakdown,1.3,0.39,3.47
-9,8843a13459fffff,25,13.0,3.0,25.17857,55.24762,Sheikh Zayed Road (south),Collision,1.25,0.37,3.84
-10,8843acc8e1fffff,25,6.0,2.0,25.2358,55.42629,Algeria Street,Breakdown,1.25,0.37,4.21
-11,8843a136e7fffff,24,14.0,3.0,25.18771,55.25833,Sheikh Zayed Road (south),Collision,1.2,0.36,4.57
-12,8843a13681fffff,23,15.0,5.0,25.20456,55.26879,Sheikh Zayed Road (south),Collision,1.15,0.34,4.91
-13,8843a1372bfffff,23,10.0,2.0,25.12399,55.20454,Sheikh Zayed Road (south),Breakdown,1.15,0.34,5.25
-14,8843accb17fffff,23,10.0,4.0,25.22533,55.35316,Crescent Drive Street,Collision,1.15,0.34,5.59
-15,8843acd9bbfffff,23,17.0,2.0,25.25536,55.30408,Sheikh Khalifa Bin Zayed Street,Collision,1.15,0.34,5.94
-16,8843a13555fffff,22,9.0,2.0,25.11238,55.24157,Al Khail Road,Collision,1.1,0.33,6.26
-17,8843a136b9fffff,22,6.0,1.0,25.19922,55.28294,Financial Center Road (Upper Level),Violation,1.1,0.33,6.59
-18,8843acca29fffff,22,11.0,2.0,25.25587,55.33567,Sheikh Rashid Road,Collision,1.1,0.33,6.91
-19,8843acca63fffff,22,9.0,5.0,25.26174,55.32929,108/1 Road,Collision,1.1,0.33,7.24
-20,8843acd9b1fffff,22,17.0,1.0,25.24868,55.30127,Sheikh Khalifa Bin Zayed Street,Collision,1.1,0.33,7.57
+1,8843a136bdfffff,39,19.0,3.0,25.1933,55.28218,Sheikh Mohammed bin Rashid Boulevard,Collision,1.86,0.55,0.55
+2,8843a13687fffff,36,24.0,7.0,25.20014,55.27621,Financial Center Road (Upper Level),Collision,1.71,0.51,1.06
+3,8843acd9a7fffff,35,16.0,5.0,25.23099,55.28966,Sheikh Zayed Road (south),Collision,1.67,0.49,1.55
+4,8843a13683fffff,32,19.0,2.0,25.20766,55.27572,Sheikh Zayed Road (south),Collision,1.52,0.45,2.0
+5,8843a136a9fffff,29,23.0,2.0,25.18868,55.26427,Al Khaleej Al Tejari 1 Street,Collision,1.38,0.41,2.41
+6,8843a13459fffff,27,14.0,3.0,25.17853,55.24757,Sheikh Zayed Road (south),Collision,1.29,0.38,2.79
+7,8843acc81bfffff,27,8.0,1.0,25.25209,55.40576,Sheikh Mohammed Bin Zayed Road,Breakdown,1.29,0.38,3.17
+8,8843acca03fffff,27,10.0,2.0,25.27352,55.3472,Al Ittihad Road,Breakdown,1.29,0.38,3.55
+9,8843a13681fffff,26,15.0,5.0,25.20444,55.26882,Sheikh Zayed Road (south),Collision,1.24,0.37,3.91
+10,8843a1369dfffff,26,15.0,0.0,25.21353,55.27848,Sheikh Zayed Road (south),Collision,1.24,0.37,4.28
+11,8843acc8e1fffff,26,6.0,2.0,25.23581,55.42627,Algeria Street,Breakdown,1.24,0.37,4.64
+12,8843a136e7fffff,25,14.0,3.0,25.18772,55.25822,Sheikh Zayed Road (south),Collision,1.19,0.35,5.0
+13,8843a130c9fffff,24,19.0,2.0,25.09996,55.15832,Al Falak Street,Collision,1.14,0.34,5.33
+14,8843a1372bfffff,24,11.0,2.0,25.12399,55.20451,Sheikh Zayed Road (south),Breakdown,1.14,0.34,5.67
+15,8843accb17fffff,24,11.0,4.0,25.22535,55.35299,Crescent Drive Street,Collision,1.14,0.34,6.01
+16,8843acd9b1fffff,24,17.0,1.0,25.24857,55.30116,Sheikh Khalifa Bin Zayed Street,Collision,1.14,0.34,6.35
+17,8843acd9bbfffff,24,18.0,2.0,25.25537,55.30404,Sheikh Khalifa Bin Zayed Street,Collision,1.14,0.34,6.68
+18,8843a136b9fffff,23,6.0,1.0,25.19915,55.283,Financial Center Road (Upper Level),Violation,1.1,0.32,7.01
+19,8843a1301bfffff,22,17.0,3.0,25.09004,55.14791,King Salman bin Abdulaziz Al Saud Street,Collision,1.05,0.31,7.32
+20,8843a13285fffff,22,18.0,3.0,25.11547,55.13858,Palm Jumeirah Road,Collision,1.05,0.31,7.63

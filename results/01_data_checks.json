@@ -1,7 +1,7 @@
 {
-  "rows": 7237,
+  "rows": 7364,
   "first_incident": "2026-11-05 21:03:42",
-  "last_incident": "2026-11-27 06:59:03",
+  "last_incident": "2026-11-27 12:57:08",
   "days_covered": 23,
   "nulls": {
     "acci_id": 0,
@@ -15,7 +15,7 @@
   "unparseable_time": 0,
   "unparseable_coords": 0,
   "exact_duplicate_rows": 3,
-  "duplicate_ids": 6,
+  "duplicate_ids": 7,
   "swapped_lat_lon": 50,
   "most_repeated_coordinate": {
     "lat_lon_raw": [
@@ -30,7 +30,7 @@
   "unmapped_categories": [],
   "publication_lag_hours": {
     "min": 5.8,
-    "median": 8.4,
+    "median": 8.5,
     "max": 19.4
   },
   "timezone_note": "acci_time is Dubai local time (UTC+4): the hourly profile bottoms out at 03:00-05:00 and rises from 07:00, and load_timestamp is only consistent with local time."

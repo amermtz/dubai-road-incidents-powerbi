@@ -2,7 +2,7 @@ weekday_num,weekday,n_days,incidents,incidents_per_day,crashes_per_day
 1,Monday,3,1086,362.0,205.0
 2,Tuesday,3,1071,357.0,195.3
 3,Wednesday,3,1034,344.7,183.7
-4,Thursday,2,720,360.0,208.5
+4,Thursday,3,1087,362.3,203.7
 5,Friday,3,1003,334.3,187.0
 6,Saturday,3,948,316.0,171.0
 7,Sunday,3,877,292.3,163.7

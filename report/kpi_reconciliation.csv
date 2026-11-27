@@ -1,6 +1,6 @@
 kpi,sql_column,sql_value,dashboard_value,window
-Total Incidents,total_incidents,6739,,2026-11-06..2026-11-25
-Incidents per Day,incidents_per_day,336.9,,2026-11-06..2026-11-25
-Crash Share %,crash_share_pct,55.4,,2026-11-06..2026-11-25
-Top-10 Hex Share,top10_hex_share_pct,4.2,,2026-11-06..2026-11-25
-Top Road Incidents per km,top_road_incidents_per_km,13.53,,2026-11-06..2026-11-25
+Total Incidents,total_incidents,7106,,2026-11-06..2026-11-26
+Incidents per Day,incidents_per_day,338.4,,2026-11-06..2026-11-26
+Crash Share %,crash_share_pct,55.3,,2026-11-06..2026-11-26
+Top-10 Hex Share,top10_hex_share_pct,4.3,,2026-11-06..2026-11-26
+Top Road Incidents per km,top_road_incidents_per_km,13.53,,2026-11-06..2026-11-26

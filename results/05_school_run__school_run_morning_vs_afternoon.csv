@@ -1,5 +1,5 @@
 time_window,day_type,n_days,incidents,per_hour
-Morning 06:00-08:59,School day,14,538,12.81
+Morning 06:00-08:59,School day,15,576,12.8
 Morning 06:00-08:59,Weekend,6,103,5.72
-Afternoon 13:00-15:59,School day,14,874,20.81
+Afternoon 13:00-15:59,School day,15,957,21.27
 Afternoon 13:00-15:59,Weekend,6,340,18.89

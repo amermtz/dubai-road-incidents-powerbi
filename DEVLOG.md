@@ -94,3 +94,29 @@ local run added 237 incidents. One new category came with them,
 `test_every_archive_category_is_mapped` failed CI as intended. It is now mapped
 (`verified = no`). The analysis window is still 6–25 Nov: 26 Nov counts as complete
 once the latest load is 20 h past the end of the day.
+
+## 2026-11-27: Translation review, deterministic SQL, collector hardening
+
+**Translations.** No native speaker is available, so `verified` was replaced by three
+columns. `review` records that each meaning was checked against Modern Standard Arabic and
+Gulf police usage. `review_note` covers 9 ambiguous terms: صدم باب (door or gate), مركبات
+مخالفة, دراجتين (motorcycle or bicycle), the truncated المشا, and تدهور for two-wheelers.
+`native_speaker_check` is kept blank for a human check later. The terms are formal police
+Arabic, not dialect; the Gulf words are دبل بارك (double park), تفحيط (drifting) and
+استعراضات (stunts).
+
+**Bug: non-deterministic SQL.** A rebuild changed the main road of hexagon #19 with no
+new data. `mode()` in DuckDB picks an arbitrary winner on ties. Replaced with
+`ROW_NUMBER()` ordered by count, then name (`02_where_hex`, `03_where_roads`), and
+`ANY_VALUE` with `MIN`/`MAX`. Three consecutive rebuilds now give byte-identical outputs.
+
+**Collector.**
+- `collect_local.ps1` now checks exit codes instead of using `ErrorActionPreference = Stop`.
+  In Windows PowerShell 5.1, any stderr output (a Python warning, git progress) would
+  otherwise fail the daily task.
+- New opt-in `-Push`: it runs the tests, then commits and pushes only the data paths.
+- Workflows moved to `actions/checkout@v5` and `setup-python@v6` (Node 20 deprecation).
+
+**Data.** Local pulls on 27 Nov added 237 + 127 incidents (archive 7,364). The window
+is now 21 days, 6–26 Nov (7,106 incidents). The README findings stay labelled as the
+first-window snapshot.

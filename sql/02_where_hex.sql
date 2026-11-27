@@ -2,16 +2,29 @@
 -- Concentration is measured over hexagons with at least one incident.
 
 -- name: top20_hexagons
-WITH h AS (
+-- Most common road and type per hexagon. Ties are broken alphabetically, so
+-- the output is the same on every run (mode() picks an arbitrary winner).
+WITH road_rank AS (
+    SELECT h3_cell, major_road_name_en AS main_road,
+           ROW_NUMBER() OVER (PARTITION BY h3_cell ORDER BY COUNT(*) DESC, major_road_name_en) AS rk
+    FROM inc WHERE major_road_name_en IS NOT NULL GROUP BY h3_cell, major_road_name_en
+), type_rank AS (
+    SELECT h3_cell, type_group AS main_type_group,
+           ROW_NUMBER() OVER (PARTITION BY h3_cell ORDER BY COUNT(*) DESC, type_group) AS rk
+    FROM inc WHERE type_group IS NOT NULL GROUP BY h3_cell, type_group
+), h0 AS (
     SELECT h3_cell,
            COUNT(*) AS incidents,
            SUM(is_crash::INT) AS crashes,
            SUM((severity = 'Severe')::INT) AS severe,
            ROUND(AVG(lat), 5) AS mean_lat,
-           ROUND(AVG(lon), 5) AS mean_lon,
-           mode(major_road_name_en) AS main_road,
-           mode(type_group) AS main_type_group
+           ROUND(AVG(lon), 5) AS mean_lon
     FROM inc GROUP BY h3_cell
+), h AS (
+    SELECT h0.*, rr.main_road, tr.main_type_group
+    FROM h0
+    LEFT JOIN road_rank rr ON rr.h3_cell = h0.h3_cell AND rr.rk = 1
+    LEFT JOIN type_rank tr ON tr.h3_cell = h0.h3_cell AND tr.rk = 1
 )
 SELECT ROW_NUMBER() OVER (ORDER BY incidents DESC, h3_cell) AS rank, *,
        ROUND(incidents / (SELECT COUNT(*) FROM days), 2) AS incidents_per_day,

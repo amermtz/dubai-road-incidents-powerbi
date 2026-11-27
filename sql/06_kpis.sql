@@ -11,11 +11,11 @@ top10 AS (
     SELECT SUM(n) AS n FROM (SELECT n FROM hex ORDER BY n DESC, h3_cell LIMIT 10)
 ),
 roads AS (
-    SELECT major_road_name, ANY_VALUE(major_road_name_en) AS road_en,
-           COUNT(*) / ANY_VALUE(major_road_km) AS per_km, COUNT(*) AS n,
-           ANY_VALUE(major_road_km) AS km
+    SELECT major_road_name, MIN(major_road_name_en) AS road_en,
+           COUNT(*) / MAX(major_road_km) AS per_km, COUNT(*) AS n,
+           MAX(major_road_km) AS km
     FROM inc WHERE major_road_name IS NOT NULL GROUP BY major_road_name
-    HAVING ANY_VALUE(major_road_km) >= 2 AND COUNT(*) >= 10
+    HAVING MAX(major_road_km) >= 2 AND COUNT(*) >= 10
 )
 SELECT
     (SELECT COUNT(*) FROM inc) AS total_incidents,
