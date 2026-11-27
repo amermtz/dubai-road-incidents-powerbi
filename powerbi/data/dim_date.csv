@@ -1,0 +1,21 @@
+﻿date_key,date,weekday_num,weekday,is_weekend,holiday_name,is_public_holiday,is_ramadan,is_school_term,is_school_day,maghrib,day_type,in_analysis_window,iftar_group,year,month_num,month_name,month_start,week_start,weekday_short
+20261106,2026-11-06,5,Friday,False,,False,False,True,True,17:38,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-02,Fri
+20261107,2026-11-07,6,Saturday,True,,False,False,True,False,17:38,Weekend,True,,2026,11,Nov 2026,2026-11-01,2026-11-02,Sat
+20261108,2026-11-08,7,Sunday,True,,False,False,True,False,17:37,Weekend,True,,2026,11,Nov 2026,2026-11-01,2026-11-02,Sun
+20261109,2026-11-09,1,Monday,False,,False,False,True,True,17:37,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-09,Mon
+20261110,2026-11-10,2,Tuesday,False,,False,False,True,True,17:36,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-09,Tue
+20261111,2026-11-11,3,Wednesday,False,,False,False,True,True,17:36,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-09,Wed
+20261112,2026-11-12,4,Thursday,False,,False,False,True,True,17:35,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-09,Thu
+20261113,2026-11-13,5,Friday,False,,False,False,True,True,17:35,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-09,Fri
+20261114,2026-11-14,6,Saturday,True,,False,False,True,False,17:34,Weekend,True,,2026,11,Nov 2026,2026-11-01,2026-11-09,Sat
+20261115,2026-11-15,7,Sunday,True,,False,False,True,False,17:34,Weekend,True,,2026,11,Nov 2026,2026-11-01,2026-11-09,Sun
+20261116,2026-11-16,1,Monday,False,,False,False,True,True,17:34,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-16,Mon
+20261117,2026-11-17,2,Tuesday,False,,False,False,True,True,17:33,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-16,Tue
+20261118,2026-11-18,3,Wednesday,False,,False,False,True,True,17:33,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-16,Wed
+20261119,2026-11-19,4,Thursday,False,,False,False,True,True,17:33,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-16,Thu
+20261120,2026-11-20,5,Friday,False,,False,False,True,True,17:33,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-16,Fri
+20261121,2026-11-21,6,Saturday,True,,False,False,True,False,17:32,Weekend,True,,2026,11,Nov 2026,2026-11-01,2026-11-16,Sat
+20261122,2026-11-22,7,Sunday,True,,False,False,True,False,17:32,Weekend,True,,2026,11,Nov 2026,2026-11-01,2026-11-16,Sun
+20261123,2026-11-23,1,Monday,False,,False,False,True,True,17:32,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-23,Mon
+20261124,2026-11-24,2,Tuesday,False,,False,False,True,True,17:32,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-23,Tue
+20261125,2026-11-25,3,Wednesday,False,,False,False,True,True,17:32,School day,True,,2026,11,Nov 2026,2026-11-01,2026-11-23,Wed

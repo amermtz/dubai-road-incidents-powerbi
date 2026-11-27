@@ -1,0 +1,21 @@
+rank,road_en,road,road_type,road_km,incidents,crashes,severe,incidents_per_km,per_km_ci_low,per_km_ci_high,crashes_per_km,incidents_per_km_per_30d
+1,Financial Center Road (Upper Level),شارع المركز المالي - المستوى العلوي,trunk,2.07,28,9.0,2.0,13.53,8.99,19.55,4.35,20.29
+2,Palm Jumeirah Road,Palm Jumeirah Road,secondary,2.86,29,25.0,6.0,10.14,6.79,14.56,8.74,15.21
+3,Al Falak Street,شارع الفلك,tertiary,2.7,26,20.0,0.0,9.63,6.29,14.12,7.41,14.45
+4,Al Maktoum Street,شارع آل مكتوم,primary,3.32,31,18.0,4.0,9.34,6.34,13.25,5.42,14.01
+5,Sheikh Mohammed bin Rashid Boulevard,شارع الشيخ محمد بن راشد,primary,3.54,32,13.0,3.0,9.04,6.18,12.77,3.67,13.56
+6,Financial Center Street,شارع المركز المالي,primary,2.58,22,10.0,5.0,8.52,5.34,12.91,3.87,12.79
+7,Sheikh Khalifa Bin Zayed Street,شارع الشيخ خليفة بن زايد,primary,4.88,38,25.0,1.0,7.79,5.51,10.7,5.13,11.69
+8,Abu Hail Street,شارع أبو هيل,secondary,2.99,21,7.0,0.0,7.01,4.34,10.72,2.34,10.52
+9,Oud Maitha Road,شارع عود ميثاء,motorway,10.21,70,33.0,5.0,6.85,5.34,8.66,3.23,10.28
+10,Al Ittihad Road,طريق الاتحاد,motorway,10.93,74,31.0,8.0,6.77,5.32,8.5,2.84,10.16
+11,Al Marsa Street,شارع المرسى,secondary,3.46,23,18.0,4.0,6.66,4.22,9.99,5.21,9.99
+12,Turin Boulevard Road,شارع تورين بوليفارد,secondary,2.3,15,10.0,0.0,6.53,3.65,10.77,4.35,9.8
+13,Omar Bin Al Khattab Street,شارع عمر بن الخطاب,secondary,2.32,15,10.0,5.0,6.47,3.62,10.66,4.31,9.7
+14,Sheikh Mohammed Bin Zayed Road,شارع الشيخ محمد بن زايد,motorway,63.73,412,173.0,46.0,6.46,5.86,7.12,2.71,9.7
+15,Al Barsha 1 Street,شارع البرشاء 1,tertiary,2.52,16,13.0,1.0,6.35,3.63,10.31,5.16,9.52
+16,Al Rasheed Street,شارع الرشيد,secondary,4.52,28,16.0,3.0,6.19,4.11,8.95,3.54,9.29
+17,Marasi Drive,طريق مراسي,secondary,6.96,43,35.0,5.0,6.18,4.47,8.32,5.03,9.27
+18,Shoreline Street,Shoreline Street,secondary,2.12,13,13.0,2.0,6.14,3.27,10.51,6.14,9.22
+19,Al Khawaneej Road,طريق الخوانيج,trunk,8.34,50,14.0,3.0,5.99,4.45,7.9,1.68,8.99
+20,King Salman bin Abdulaziz Al Saud Street,شارع الملك سلمان بن عبدالعزيز آل سعود,primary,11.21,67,49.0,5.0,5.97,4.63,7.59,4.37,8.96

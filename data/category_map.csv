@@ -1,0 +1,81 @@
+category_ar,category_en,incident_type,severity,type_group,is_crash,verified,rows_in_first_snapshot
+تعطل مركبة خفيفة - بسيط,Light vehicle breakdown (minor),Light vehicle breakdown,Minor,Breakdown,False,no,979
+تعطل مركبة ثقيلة - بسيط,Heavy vehicle breakdown (minor),Heavy vehicle breakdown,Minor,Breakdown,False,no,541
+مركبات مخالفة,Vehicles in violation,Vehicles in violation,Unspecified,Violation,False,no,500
+صدم حاجز - بسيط,Hit a barrier (minor),Hit a barrier,Minor,Collision,True,no,476
+صدم عمود - بسيط,Hit a pole (minor),Hit a pole,Minor,Collision,True,no,455
+صدم جدار - بسيط,Hit a wall (minor),Hit a wall,Minor,Collision,True,no,392
+الوقوف خلف المركبات (دبل بارك) - بسيط,Double parking (blocking parked vehicles) (minor),Double parking (blocking parked vehicles),Minor,Violation,False,no,342
+الصدم والهروب - بسيط,Hit and run (minor),Hit and run,Minor,Collision,True,no,306
+تعطل مركبة نتيجة حادث مروري بسيط,Vehicle disabled by a minor traffic accident (minor),Vehicle disabled by a minor traffic accident,Minor,Collision,True,no,285
+صدم دراجة نارية - بليغ,Collision with a motorcycle (severe),Collision with a motorcycle,Severe,Collision,True,no,237
+اصطدام بين مركبتين - بسيط,Collision between two vehicles (minor),Collision between two vehicles,Minor,Collision,True,no,223
+وجود جسم في الشارع - بسيط,Object in the road (minor),Object in the road,Minor,Road hazard,False,no,192
+صدم رصيف - بسيط,Hit a kerb (minor),Hit a kerb,Minor,Collision,True,no,183
+الاستعراضات والتفحيط - بسيط,Stunt driving and drifting (minor),Stunt driving and drifting,Minor,Violation,False,no,173
+صدم دراجة نارية - بسيط,Collision with a motorcycle (minor),Collision with a motorcycle,Minor,Collision,True,no,169
+تدهور دراجة نارية - بليغ,Motorcycle overturned / lost control (severe),Motorcycle overturned / lost control,Severe,Collision,True,no,121
+اصطدام بين مركبتين - بليغ,Collision between two vehicles (severe),Collision between two vehicles,Severe,Collision,True,no,120
+تدهور دراجة نارية - بسيط,Motorcycle overturned / lost control (minor),Motorcycle overturned / lost control,Minor,Collision,True,no,84
+صدم جسم في الشارع - بسيط,Hit an object in the road (minor),Hit an object in the road,Minor,Collision,True,no,83
+صدم باب - بسيط,Hit a door or gate (minor),Hit a door or gate,Minor,Collision,True,no,76
+ازدحام مروري - بسيط,Traffic congestion (minor),Traffic congestion,Minor,Road hazard,False,no,73
+صدم دراجة هوائية - بسيط,Collision with a bicycle (minor),Collision with a bicycle,Minor,Collision,True,no,72
+اصطدام بين عدة مركبات - بسيط,Multi-vehicle collision (minor),Multi-vehicle collision,Minor,Collision,True,no,69
+دهس - بليغ,Pedestrian struck (severe),Pedestrian struck,Severe,Collision,True,no,67
+اصطدام بين عدة مركبات - بليغ,Multi-vehicle collision (severe),Multi-vehicle collision,Severe,Collision,True,no,63
+سقوط وتطاير أجسام على مركبة أثناء سيرها - بسيط,Objects falling or flying onto a moving vehicle (minor),Objects falling or flying onto a moving vehicle,Minor,Road hazard,False,no,48
+دهس - بسيط,Pedestrian struck (minor),Pedestrian struck,Minor,Collision,True,no,45
+دخول شاحنة في مكان ممنوع - بسيط,Truck in a restricted area (minor),Truck in a restricted area,Minor,Violation,False,no,40
+صدم علامة مرورية - بسيط,Hit a traffic sign (minor),Hit a traffic sign,Minor,Collision,True,no,39
+تعطل اشارة ضوئية - بسيط,Traffic signal failure (minor),Traffic signal failure,Minor,Road hazard,False,no,37
+عبور شخص أو عدة أشخاص من مكان غير مخصص لعبور المشا,Pedestrians crossing at a non-designated place,Pedestrians crossing at a non-designated place,Unspecified,Violation,False,no,36
+تدهور دراجة هوائية - بليغ,Bicycle overturned / lost control (severe),Bicycle overturned / lost control,Severe,Collision,True,no,34
+صدم دراجة هوائية - بليغ,Collision with a bicycle (severe),Collision with a bicycle,Severe,Collision,True,no,34
+تدهور مركبة ثقيلة - بسيط,Heavy vehicle overturned (minor),Heavy vehicle overturned,Minor,Collision,True,no,28
+حيوانات سائبة على الطريق العام - بسيط,Stray animals on a public road (minor),Stray animals on a public road,Minor,Road hazard,False,no,26
+قيادة مركبة بدون رخصة,Driving without a licence,Driving without a licence,Unspecified,Violation,False,no,24
+وجود بقعة زيت على الشارع - بسيط,Oil spill on the road (minor),Oil spill on the road,Minor,Road hazard,False,no,21
+صدم مركبة عسكرية - بسيط,Collision with a military vehicle (minor),Collision with a military vehicle,Minor,Collision,True,no,21
+تعطل مركبة عسكرية - بسيط,Military vehicle breakdown (minor),Military vehicle breakdown,Minor,Breakdown,False,no,19
+صدم حاجز - بليغ,Hit a barrier (severe),Hit a barrier,Severe,Collision,True,no,18
+اصطدام بين شاحنة ومركبة - بسيط,Collision between a truck and a vehicle (minor),Collision between a truck and a vehicle,Minor,Collision,True,no,18
+تدهور مركبة خفيفة - بسيط,Light vehicle overturned (minor),Light vehicle overturned,Minor,Collision,True,no,18
+حريق مركبة أثناء سيرها - بليغ,Vehicle fire while moving (severe),Vehicle fire while moving,Severe,Road hazard,False,no,16
+صدم شجرة - بسيط,Hit a tree (minor),Hit a tree,Minor,Collision,True,no,15
+تعطل مركبة نقل أموال - بسيط,Cash-in-transit vehicle breakdown (minor),Cash-in-transit vehicle breakdown,Minor,Breakdown,False,no,12
+سقوط حمولة من على مركبة أثناء سيرها - بسيط,Load fell from a moving vehicle (minor),Load fell from a moving vehicle,Minor,Road hazard,False,no,11
+اصطدام بين شاحنتين - بسيط,Collision between two trucks (minor),Collision between two trucks,Minor,Collision,True,no,11
+تدهور دراجة هوائية - بسيط,Bicycle overturned / lost control (minor),Bicycle overturned / lost control,Minor,Collision,True,no,11
+صدم عمود - بليغ,Hit a pole (severe),Hit a pole,Severe,Collision,True,no,11
+حريق مركبة أثناء سيرها,Vehicle fire while moving,Vehicle fire while moving,Unspecified,Road hazard,False,no,11
+صدم حيوان - بسيط,Hit an animal (minor),Hit an animal,Minor,Collision,True,no,10
+تدهور مركبة خفيفة - بليغ,Light vehicle overturned (severe),Light vehicle overturned,Severe,Collision,True,no,10
+دهس وهروب - بليغ,"Pedestrian struck, hit and run (severe)","Pedestrian struck, hit and run",Severe,Collision,True,no,9
+دهس وهروب - بسيط,"Pedestrian struck, hit and run (minor)","Pedestrian struck, hit and run",Minor,Collision,True,no,9
+الصدم والهروب - بليغ,Hit and run (severe),Hit and run,Severe,Collision,True,no,8
+اصطدام بين شاحنة ومركبة - بليغ,Collision between a truck and a vehicle (severe),Collision between a truck and a vehicle,Severe,Collision,True,no,7
+تدهور مركبة ثقيلة - بليغ,Heavy vehicle overturned (severe),Heavy vehicle overturned,Severe,Collision,True,no,6
+صدم رصيف - بليغ,Hit a kerb (severe),Hit a kerb,Severe,Collision,True,no,6
+صدم جسر من شاحنة عالية الارتفاع - بسيط,Over-height truck hit a bridge (minor),Over-height truck hit a bridge,Minor,Collision,True,no,5
+اصطدام بين شاحنتين - بليغ,Collision between two trucks (severe),Collision between two trucks,Severe,Collision,True,no,5
+سقوط مركبة في حفرة - بسيط,Vehicle fell into a hole (minor),Vehicle fell into a hole,Minor,Collision,True,no,4
+التسابق في الشارع العام - بسيط,Street racing on a public road (minor),Street racing on a public road,Minor,Violation,False,no,4
+اصطدام بين دراجتين - بليغ,Collision between two bikes (severe),Collision between two bikes,Severe,Collision,True,no,4
+صدم جدار - بليغ,Hit a wall (severe),Hit a wall,Severe,Collision,True,no,3
+اصطدام بين حافلة مدرسية ومركبة - بسيط,Collision between a school bus and a vehicle (minor),Collision between a school bus and a vehicle,Minor,Collision,True,no,3
+مشاهدة مركبة تسير عكس اتجاه السير - بسيط,Vehicle driving against traffic (minor),Vehicle driving against traffic,Minor,Violation,False,no,3
+صدم مبنى - بسيط,Hit a building (minor),Hit a building,Minor,Collision,True,no,3
+حادث ضد مجهول - بسيط,Accident with an unknown party (minor),Accident with an unknown party,Minor,Collision,True,no,2
+تدهور حافلة عمال أو موظفين - بليغ,Worker or staff bus overturned (severe),Worker or staff bus overturned,Severe,Collision,True,no,2
+صدم إشارة ضوئية - بسيط,Hit a traffic light (minor),Hit a traffic light,Minor,Collision,True,no,2
+اصطدام بين حافلة مدرسية ومركبة - بليغ,Collision between a school bus and a vehicle (severe),Collision between a school bus and a vehicle,Severe,Collision,True,no,1
+اصطدام بين دراجتين - بسيط,Collision between two bikes (minor),Collision between two bikes,Minor,Collision,True,no,1
+سقوط شخص من مركبة أثناء سيرها - بسيط,Person fell from a moving vehicle (minor),Person fell from a moving vehicle,Minor,Other,False,no,1
+صدم حيوان - بليغ,Hit an animal (severe),Hit an animal,Severe,Collision,True,no,1
+تعطل مركبة نقل موقوفين أو مساجين - بسيط,Detainee transport vehicle breakdown (minor),Detainee transport vehicle breakdown,Minor,Breakdown,False,no,1
+انفصال مقطورة عن مركبة أثناء سيرها - بسيط,Trailer detached from a moving vehicle (minor),Trailer detached from a moving vehicle,Minor,Road hazard,False,no,1
+تدهور حافلة عمال أو موظفين - بسيط,Worker or staff bus overturned (minor),Worker or staff bus overturned,Minor,Collision,True,no,1
+صدم مركبة عسكرية - بليغ,Collision with a military vehicle (severe),Collision with a military vehicle,Severe,Collision,True,no,1
+انفصال مقطورة عن مركبة أثناء سيرها,Trailer detached from a moving vehicle,Trailer detached from a moving vehicle,Unspecified,Road hazard,False,no,1
+تعطل مثبت السرعة - بسيط,Cruise control failure (minor),Cruise control failure,Minor,Breakdown,False,no,1

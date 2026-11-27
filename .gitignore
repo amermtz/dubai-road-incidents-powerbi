@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Raw feed snapshots. The incident ARCHIVE (data/archive/) is committed: the
+# open feed only keeps about three weeks, so the archive is the only copy of
+# older incidents.
+data/raw/
+
+# The OSM extract (data/osm/*.parquet, *.geojson) is committed so CI and every
+# clone use the same road network. Only the osmnx download cache is ignored.
+data/osm/cache/
+
+# Local collector log
+data/archive/collect_local.log
+
+# Intermediate parquet, rebuilt by run_all.py
+data/processed/
+
+# Power BI temp / lock files
+*.pbix.bak
+~$*
+
+# Secrets
+.env
+
+# Editor / tooling
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

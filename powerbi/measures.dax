@@ -1,0 +1,160 @@
+// Dubai Road Incident Hotspots: DAX measures
+// Create these in a measure table (e.g. an empty table called _Measures).
+// Each KPI matches a column of results/06_kpis__headline.csv. The definitions
+// (tie-breaks, thresholds) mirror the SQL in sql/ so the numbers agree exactly.
+//
+// Model: fact_incidents -> dim_date, dim_time, dim_category, dim_location
+// (many-to-one, single direction). dim_date is marked as the date table on
+// dim_date[date].
+
+// ---------------------------------------------------------------- core
+
+Total Incidents =
+COUNTROWS ( fact_incidents )
+
+Crashes =
+CALCULATE ( [Total Incidents], dim_category[is_crash] = TRUE () )
+
+Severe Incidents =
+CALCULATE ( [Total Incidents], dim_category[severity] = "Severe" )
+
+// Days of exposure: analysis days in the current filter context. Days with
+// zero incidents still count, which is why this reads dim_date, not the fact.
+Days in Period =
+CALCULATE (
+    COUNTROWS ( dim_date ),
+    KEEPFILTERS ( dim_date[in_analysis_window] = TRUE () )
+)
+
+Incidents per Day =
+DIVIDE ( [Total Incidents], [Days in Period] )
+
+Crashes per Day =
+DIVIDE ( [Crashes], [Days in Period] )
+
+Crash Share % =
+DIVIDE ( [Crashes], [Total Incidents] )
+
+// ---------------------------------------------------------------- change
+
+// Incidents per day in the selected period vs the period of the same length
+// just before it (e.g. a 7-day selection is compared with the 7 days before).
+% Change vs Previous Period =
+VAR FirstDay = MIN ( dim_date[date] )
+VAR LastDay = MAX ( dim_date[date] )
+VAR Span = DATEDIFF ( FirstDay, LastDay, DAY ) + 1
+VAR Current = [Incidents per Day]
+VAR Previous =
+    CALCULATE (
+        [Incidents per Day],
+        DATESBETWEEN ( dim_date[date], FirstDay - Span, FirstDay - 1 )
+    )
+RETURN
+    IF ( NOT ISBLANK ( Previous ), DIVIDE ( Current - Previous, Previous ) )
+
+// ---------------------------------------------------------------- where
+
+// Share of incidents in the 10 busiest hexagons. Ties are broken by the
+// hexagon id, as in sql/02_where_hex.sql, so exactly 10 hexagons are used.
+Top-10 Hex Share =
+VAR Top10 =
+    TOPN (
+        10,
+        VALUES ( dim_location[h3_cell] ),
+        [Total Incidents], DESC,
+        dim_location[h3_cell], ASC
+    )
+RETURN
+    DIVIDE ( CALCULATE ( [Total Incidents], KEEPFILTERS ( Top10 ) ), [Total Incidents] )
+
+// has_road and road_rankable are 0/1 integers (DAX MAX does not take booleans).
+// Road length counted once per road, however many hexagons it crosses.
+Road km =
+SUMX (
+    FILTER ( VALUES ( dim_location[road_name] ), CALCULATE ( MAX ( dim_location[has_road] ) ) = 1 ),
+    CALCULATE ( MAX ( dim_location[road_km] ) )
+)
+
+// Incidents on named major roads divided by their length. Use it in a table
+// with dim_location[road_name] on rows to rank roads.
+Incidents per km =
+DIVIDE (
+    CALCULATE ( [Total Incidents], dim_location[has_road] = 1 ),
+    [Road km]
+)
+
+// Highest incidents per km among rankable roads (>= 2 km, >= 10 incidents),
+// the same rule as sql/03_where_roads.sql.
+Top Road Incidents per km =
+MAXX (
+    FILTER (
+        VALUES ( dim_location[road_name] ),
+        CALCULATE ( MAX ( dim_location[road_rankable] ) ) = 1
+            && [Total Incidents] >= 10
+    ),
+    [Incidents per km]
+)
+
+Top Road (per km) =
+VAR Roads =
+    FILTER (
+        VALUES ( dim_location[road_name] ),
+        CALCULATE ( MAX ( dim_location[road_rankable] ) ) = 1
+            && [Total Incidents] >= 10
+    )
+VAR Best = TOPN ( 1, Roads, [Incidents per km], DESC, dim_location[road_name], ASC )
+RETURN
+    MAXX ( Best, dim_location[road_name] )
+
+// English name of the top road (OSM name:en; falls back to the Arabic name).
+Top Road (per km, English) =
+VAR TopRoad = [Top Road (per km)]
+RETURN
+    MAXX (
+        FILTER (
+            ALL ( dim_location[road_name], dim_location[road_name_en] ),
+            dim_location[road_name] = TopRoad
+        ),
+        dim_location[road_name_en]
+    )
+
+// ---------------------------------------------------------------- iftar
+
+// Incidents per window-hour in the 60 minutes before Maghrib on Ramadan
+// days, divided by the same clock-time window on comparison days (non-Ramadan
+// days within 4 weeks of Ramadan). Blank until the archive covers a Ramadan.
+Pre-Iftar Rate Ratio =
+VAR RamadanDays =
+    CALCULATE ( [Days in Period], dim_date[iftar_group] = "Ramadan" )
+VAR ComparisonDays =
+    CALCULATE ( [Days in Period], dim_date[iftar_group] = "Comparison" )
+VAR RamadanN =
+    CALCULATE (
+        [Total Incidents],
+        dim_date[iftar_group] = "Ramadan",
+        fact_incidents[in_iftar_window] = TRUE ()
+    )
+VAR ComparisonN =
+    CALCULATE (
+        [Total Incidents],
+        dim_date[iftar_group] = "Comparison",
+        fact_incidents[in_iftar_window] = TRUE ()
+    )
+RETURN
+    IF (
+        RamadanN > 0 && ComparisonN > 0,
+        DIVIDE ( DIVIDE ( RamadanN, RamadanDays ), DIVIDE ( ComparisonN, ComparisonDays ) )
+    )
+
+// ---------------------------------------------------------------- when
+
+// Average incidents in one hour slot per day: put dim_time[hour] on rows and
+// dim_date[weekday] on columns of a matrix for the heat-map.
+Incidents per Hour Slot =
+DIVIDE ( [Total Incidents], [Days in Period] )
+
+School-Run Share % =
+DIVIDE (
+    CALCULATE ( [Total Incidents], dim_time[is_school_run_hour] = TRUE () ),
+    [Total Incidents]
+)

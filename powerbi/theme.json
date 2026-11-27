@@ -1,0 +1,23 @@
+{
+  "name": "Dubai Road Incidents",
+  "dataColors": ["#2F6F9F", "#C0392B", "#7B8794", "#E5A33B", "#4E9A6B", "#8E5EA2", "#1F2933", "#B8C4CE"],
+  "foreground": "#1F2933",
+  "foregroundNeutralSecondary": "#52606D",
+  "foregroundNeutralTertiary": "#7B8794",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F5F7FA",
+  "backgroundNeutral": "#E4E7EB",
+  "tableAccent": "#2F6F9F",
+  "good": "#4E9A6B",
+  "neutral": "#E5A33B",
+  "bad": "#C0392B",
+  "maximum": "#8E1B12",
+  "center": "#F1948A",
+  "minimum": "#FDF2F0",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#1F2933"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F2933"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#52606D"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#1F2933"}
+  }
+}

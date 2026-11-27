@@ -1,0 +1,10 @@
+{
+  "rule": "NOAA sunset (Dubai 25.2048N 55.2708E, -0.833 deg) + 3 min, rounded",
+  "tolerance_min": 1,
+  "dates_checked": 30,
+  "within_tolerance": 30,
+  "max_abs_diff_min": 1,
+  "press_dates": 30,
+  "official_dates": 0,
+  "verification_level": "press"
+}

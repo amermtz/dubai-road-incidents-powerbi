@@ -1,0 +1,21 @@
+date,weekday,day_type,incidents,crashes
+2026-11-06,Friday,School day,292,162.0
+2026-11-07,Saturday,Weekend,359,195.0
+2026-11-08,Sunday,Weekend,299,151.0
+2026-11-09,Monday,School day,362,217.0
+2026-11-10,Tuesday,School day,403,226.0
+2026-11-11,Wednesday,School day,364,191.0
+2026-11-12,Thursday,School day,340,191.0
+2026-11-13,Friday,School day,351,193.0
+2026-11-14,Saturday,Weekend,285,156.0
+2026-11-15,Sunday,Weekend,288,171.0
+2026-11-16,Monday,School day,344,191.0
+2026-11-17,Tuesday,School day,347,195.0
+2026-11-18,Wednesday,School day,327,178.0
+2026-11-19,Thursday,School day,380,226.0
+2026-11-20,Friday,School day,360,206.0
+2026-11-21,Saturday,Weekend,304,162.0
+2026-11-22,Sunday,Weekend,290,169.0
+2026-11-23,Monday,School day,380,207.0
+2026-11-24,Tuesday,School day,321,165.0
+2026-11-25,Wednesday,School day,343,182.0

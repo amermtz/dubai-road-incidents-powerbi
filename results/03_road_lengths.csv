@@ -1,0 +1,1899 @@
+name,road_km,carriageway_km,name_en,main_type,major_share,name_display
+1 R/A,0.022,0.044,1 R/A,secondary,1.0,1 R/A
+1 Street,1.457,2.539,,residential,0.0,1 Street
+10 Street,2.103,2.62,,residential,0.0,10 Street
+10 street,0.175,0.175,,residential,0.0,10 street
+101 Street,0.183,0.183,,residential,0.0,101 Street
+101st Street,0.397,0.397,,residential,0.0,101st Street
+102nd Street,0.65,0.67,,residential,0.0,102nd Street
+103rd Street,0.393,0.393,,residential,0.0,103rd Street
+104th Street,0.276,0.276,,residential,0.0,104th Street
+105 Street,0.624,0.667,,residential,0.0,105 Street
+106th Street,0.145,0.145,,residential,0.0,106th Street
+108/1 الطريق,0.523,1.045,108/1 Road,tertiary,1.0,108/1 Road
+10A Street,0.246,0.275,,unclassified,0.0,10A Street
+10a شارع,8.182,9.425,10a Street,residential,0.0,10a Street
+10b سيكا,0.258,0.258,10b Sikka,residential,0.0,10b Sikka
+10b شارع,7.937,8.789,10b Street,residential,0.0,10b Street
+10c شارع,6.159,7.107,10c Street,residential,0.0898876404494382,10c Street
+10d شارع,2.634,2.921,10d Street,residential,0.0,10d Street
+10e شارع,0.872,0.949,10e Street,residential,0.0,10e Street
+11 Street,0.073,0.146,,residential,0.0,11 Street
+11 شارع,0.138,0.138,6a Street,residential,0.0,6a Street
+111 Street,0.338,0.357,,unclassified,0.0,111 Street
+111th Street,0.313,0.313,,unclassified,0.0,111th Street
+112th Street,0.439,0.439,,residential,0.0,112th Street
+115th Street,0.269,0.269,,residential,0.0,115th Street
+116th Street,0.256,0.256,,residential,0.0,116th Street
+117th Street,0.262,0.262,,residential,0.0,117th Street
+11a شارع,6.795,9.397,11a Street,residential,0.20869565217391303,11a Street
+11b شارع,6.645,7.876,11b Street,residential,0.17647058823529413,11b Street
+11c شارع,2.078,2.236,11c Street,residential,0.0,11c Street
+11d شارع,0.084,0.146,11d Street,residential,0.0,11d Street
+12 Street,0.604,0.769,,unclassified,0.0,12 Street
+120th Street,0.131,0.131,,residential,0.0,120th Street
+121st Street,0.808,0.841,,residential,0.0,121st Street
+12A Street,0.096,0.096,,unclassified,0.0,12A Street
+12B Street,0.125,0.171,,unclassified,0.0,12B Street
+12a Street,0.056,0.056,,residential,0.0,12a Street
+12a شارع,8.085,9.446,12a Street,residential,0.2119205298013245,12a Street
+12b Street,0.502,0.502,,residential,0.0,12b Street
+12b شارع,6.637,7.407,12b Street,residential,0.0,12b Street
+12c شارع,6.722,7.635,12c Street,residential,0.15306122448979592,12c Street
+12d شارع,3.394,3.733,12d Street,residential,0.0,12d Street
+12e شارع,1.956,2.048,12e Street,residential,0.0,12e Street
+12th Street,1.72,1.759,,unclassified,0.0,12th Street
+13,0.657,1.314,,residential,0.0,13
+13 Street,0.298,0.596,,residential,0.0,13 Street
+13a شارع,7.996,9.209,13a Street,residential,0.18699186991869918,13a Street
+13b شارع,6.834,7.612,13b Street,residential,0.0,13b Street
+13c شارع,3.188,3.576,13c Street,residential,0.0,13c Street
+13d شارع,1.529,1.574,13d Street,residential,0.0,13d Street
+13e شارع,0.253,0.253,13e Street,residential,0.0,13e Street
+14,0.253,0.506,,residential,0.0,14
+14 Street,0.055,0.109,,residential,0.0,14 Street
+14a شارع,10.302,11.707,14a Street,residential,0.0,14a Street
+14b شارع,8.933,9.899,14b Street,residential,0.0,14b Street
+14c شارع,2.345,2.926,14c Street,residential,0.0,14c Street
+14d شارع,2.988,3.486,14d Street,residential,0.0,14d Street
+14e شارع,0.205,0.205,14e Street,residential,0.0,14e Street
+15 Street,0.131,0.131,,residential,0.0,15 Street
+15a شارع,7.669,10.064,15a Street,residential,0.3,15a Street
+15b Street,0.407,0.521,,residential,0.0,15b Street
+15b شارع,5.238,5.681,15b Street,residential,0.0,15b Street
+15c شارع,1.908,2.128,15c Street,residential,0.0,15c Street
+15d شارع,1.161,1.227,15d Street,residential,0.0,15d Street
+15e شارع,0.392,0.456,15e Street,unclassified,0.0,15e Street
+16 Street,0.655,0.737,,residential,0.0,16 Street
+16a سيكا,0.231,0.231,16a Sikka,residential,0.0,16a Sikka
+16a شارع,8.996,9.947,16a Street,residential,0.0,16a Street
+16b شارع,6.778,7.587,16b Street,residential,0.0,16b Street
+16c شارع,6.25,6.756,16c Street,residential,0.0,16c Street
+16d شارع,1.912,2.077,16d Street,residential,0.0,16d Street
+17,0.127,0.255,,residential,0.0,17
+17 Street,0.597,0.597,,residential,0.0,17 Street
+17 شارع,0.288,0.576,17 Street,tertiary,1.0,17 Street
+17a شارع,9.087,10.414,17a Street,residential,0.0,17a Street
+17b شارع,9.302,10.585,17b Street,residential,0.0,17b Street
+17c شارع,1.716,1.943,17c Street,residential,0.0,17c Street
+17d شارع,0.876,0.914,17d Street,unclassified,0.0,17d Street
+18 Street,0.11,0.11,,residential,0.0,18 Street
+18a شارع,9.054,9.714,18a Street,residential,0.0,18a Street
+18b شارع,10.584,11.39,18b Street,residential,0.0,18b Street
+18c Street,0.464,0.856,,residential,0.0,18c Street
+18c شارع,5.88,6.371,18c Street,residential,0.0,18c Street
+18d شارع,1.097,1.24,18d Street,residential,0.0,18d Street
+18e شارع,0.338,0.427,18e Street,residential,0.0,18e Street
+19,0.108,0.162,,residential,0.0,19
+19 Street,0.518,1.037,,residential,0.0,19 Street
+19A Street,1.662,1.729,,unclassified,0.0,19A Street
+19a شارع,5.904,6.357,19a Street,residential,0.0,19a Street
+19b شارع,5.651,6.168,19b Street,residential,0.0,19b Street
+19c شارع,1.178,1.302,19c Street,residential,0.0,19c Street
+19d شارع,0.049,0.097,19d Street,residential,0.0,19d Street
+19e شارع,0.36,0.385,19e Street,residential,0.0,19e Street
+1a Street,0.416,0.438,,residential,0.0,1a Street
+1a شارع,4.558,4.944,1a Street,residential,0.03896103896103896,1a Street
+1b,0.139,0.139,,residential,0.0,1b
+1b Street,0.373,0.373,,residential,0.0,1b Street
+1b شارع,8.256,9.518,1b Street,residential,0.23170731707317074,1b Street
+1c Street,0.236,0.236,,residential,0.0,1c Street
+1c شارع,1.467,1.545,1c Street,residential,0.0,1c Street
+1d شارع,0.797,0.797,1d Street,residential,0.0,1d Street
+2 R/A,0.108,0.215,2 R/A,secondary,1.0,2 R/A
+2 Street,0.289,0.578,,residential,0.0,2 Street
+20 Street,1.723,2.751,,residential,0.0,20 Street
+2020 Boulevard,3.865,7.731,,tertiary,0.9696969696969697,2020 Boulevard
+205,1.413,2.827,,tertiary,1.0,205
+20a شارع,5.929,6.75,20a Street,residential,0.0,20a Street
+20b شارع,6.7,7.296,20b Street,residential,0.0,20b Street
+20c شارع,2.7,2.971,20c Street,residential,0.0,20c Street
+20d شارع,1.671,1.728,20d Street,residential,0.0,20d Street
+21,0.128,0.256,,residential,0.0,21
+21 Street,0.218,0.363,,residential,0.0,21 Street
+21a شارع,8.03,8.776,21a Street,residential,0.0,21a Street
+21b شارع,5.708,6.095,21b Street,residential,0.0,21b Street
+21c Street,0.349,0.699,,residential,0.0,21c Street
+21c شارع,4.011,4.428,21c Street,residential,0.0,21c Street
+21d شارع,1.034,1.116,21d Street,residential,0.0,21d Street
+22 Street,1.515,1.578,,residential,0.0,22 Street
+220 St,0.852,0.927,220 St,residential,0.0,220 St
+22a شارع,6.062,6.678,22a Street,residential,0.0,22a Street
+22b شارع,7.219,7.733,22b Street,residential,0.0,22b Street
+22c شارع,4.455,4.616,22c Street,residential,0.0,22c Street
+22d شارع,0.732,0.732,22 d Street,residential,0.0,22 d Street
+23 Street,0.106,0.114,23 Street,unclassified,0.0,23 Street
+23a Street,0.27,0.27,,residential,0.0,23a Street
+23a شارع,4.714,5.007,23a Street,residential,0.0,23a Street
+23b Street,0.628,0.808,,residential,0.0,23b Street
+23b شارع,5.191,5.509,23b Street,residential,0.0,23b Street
+23c شارع,2.713,2.826,23c Street,residential,0.0,23c Street
+23d شارع,1.008,1.117,23d Street,residential,0.0,23d Street
+24,0.207,0.268,,residential,0.0,24
+24 Street,0.382,0.415,,residential,0.0,24 Street
+24a شارع,5.684,5.923,24a Street,residential,0.0,24a Street
+24b سيكا,0.156,0.156,24b Sikka,residential,0.0,24b Sikka
+24b شارع,6.468,6.707,24b Street,residential,0.0,24b Street
+24c شارع,3.233,3.599,24c Street,residential,0.0,24c Street
+24d شارع,3.058,3.076,24d Street,residential,0.0,24d Street
+24e شارع,0.459,0.459,91 Street,residential,0.0,91 Street
+25 Street,0.773,0.799,,residential,0.0,25 Street
+25 st,0.069,0.138,,residential,0.0,25 st
+25B Street,0.02,0.039,,residential,0.0,25B Street
+25a شارع,6.009,6.221,25a Street,residential,0.0,25a Street
+25b Street,0.089,0.132,,residential,0.0,25b Street
+25b شارع,3.309,3.812,25b Street,residential,0.0,25b Street
+25c شارع,3.403,3.721,25c Street,residential,0.21621621621621623,25c Street
+25d شارع,1.168,1.217,25d Street,unclassified,0.0,25d Street
+26 Street,1.303,1.328,,residential,0.0,26 Street
+26a شارع,6.035,8.197,26a Street,residential,0.0,26a Street
+26b سيكا,0.191,0.191,26b Sikka,residential,0.0,26b Sikka
+26b شارع,7.186,7.513,26b Street,residential,0.0,26b Street
+26c شارع,4.945,5.228,26c Street,residential,0.0,26c Street
+26d شارع,1.632,1.664,26d Street,residential,0.0,26d Street
+27,0.279,0.558,,residential,0.0,27
+27 Street,0.651,0.716,,residential,0.0,27 Street
+27a شارع,7.012,7.632,27a Street,residential,0.0,27a Street
+27b Street,0.598,0.598,,residential,0.0,27b Street
+27b شارع,3.5,3.839,27b Street,residential,0.0,27b Street
+27c شارع,4.669,5.135,27c Street,residential,0.0,27c Street
+27d شارع,1.429,1.501,27d Street,residential,0.0,27d Street
+28 Street,0.463,0.607,,unclassified,0.0,28 Street
+28a شارع,7.347,7.889,28a Street,residential,0.0,28a Street
+28b شارع,4.466,4.976,28b Street,residential,0.0,28b Street
+28c شارع,4.907,5.296,28c Street,residential,0.0,28c Street
+28d شارع,1.075,1.161,28d Street,residential,0.0,28d Street
+28e شارع,0.151,0.151,28e Street,residential,0.0,28e Street
+29,0.279,0.559,,residential,0.0,29
+29 Street,1.201,1.909,,residential,0.0,29 Street
+29a شارع,7.084,8.246,29a Street,residential,0.0,29a Street
+29b شارع,6.472,6.969,29b Street,residential,0.0,29b Street
+29c شارع,2.145,2.291,29c Street,residential,0.0,29c Street
+29d Street,0.589,0.589,29d Street,residential,0.0,29d Street
+29d شارع,0.657,0.831,29d Street,residential,0.0,29d Street
+2B Street,0.061,0.061,,unclassified,0.0,2B Street
+2a شارع,11.726,12.678,2a Street,residential,0.14814814814814814,2a Street
+2b شارع,5.885,6.783,2b Street,residential,0.037037037037037035,2b Street
+2c Street,0.091,0.091,,residential,0.0,2c Street
+2c شارع,3.103,3.834,2c Street,residential,0.0,2c Street
+2d Street,0.146,0.146,,residential,0.0,2d Street
+2d شارع,0.97,1.003,2d Street,residential,0.0,2d Street
+2e شارع,0.593,0.63,2e Street,residential,0.0,2e Street
+3 R/A,0.108,0.217,3 R/A,secondary,1.0,3 R/A
+3 Street,3.371,4.969,3 Road,residential,0.18181818181818182,3 Road
+30 Street,0.163,0.163,,residential,0.0,30 Street
+30a شارع,4.633,5.13,30a Street,residential,0.0,30a Street
+30b شارع,6.797,7.17,30b Street,residential,0.0,30b Street
+30c شارع,1.385,1.662,30c Street,residential,0.0,30c Street
+30d شارع,0.339,0.374,30d Street,residential,0.0,30d Street
+30e شارع,0.116,0.116,30e Street,residential,0.0,30e Street
+31 Street,2.079,2.365,,residential,0.0,31 Street
+31B Street,0.42,0.841,,tertiary,1.0,31B Street
+31a سيكا,0.047,0.095,31a Sikka,residential,0.0,31a Sikka
+31a شارع,4.547,5.093,31a Street,residential,0.0,31a Street
+31b Street,0.498,0.581,,residential,0.0,31b Street
+31b شارع,3.625,4.041,31b Street,residential,0.0,31b Street
+31c شارع,2.405,2.559,31c Street,residential,0.0,31c Street
+31d شارع,0.301,0.301,31d Street,residential,0.0,31d Street
+32,0.134,0.134,31 Street,residential,0.0,31 Street
+32 Street,0.162,0.162,,residential,0.0,32 Street
+32a شارع,6.625,7.155,32a Street,unclassified,0.0,32a Street
+32b شارع,5.179,5.539,32b Street,residential,0.0,32b Street
+32c شارع,4.368,4.589,32c Street,residential,0.02,32c Street
+32d شارع,0.703,0.753,32d Street,residential,0.0,32d Street
+32e شارع,0.149,0.149,32e Street,residential,0.0,32e Street
+33 Street,0.151,0.165,,residential,0.0,33 Street
+33a شارع,5.27,7.019,33a Street,residential,0.4090909090909091,33a Street
+33b شارع,4.733,5.279,33b Street,residential,0.0,33b Street
+33c شارع,2.599,2.851,33c Street,residential,0.0,33c Street
+33d شارع,1.143,1.191,33d Street,residential,0.0,33d Street
+34 Street,0.627,0.709,,residential,0.0,34 Street
+34a شارع,5.919,6.362,34a Street,residential,0.0,34a Street
+34b شارع,3.905,4.21,34b Street,residential,0.0,34b Street
+34c شارع,1.294,1.563,34c Street,residential,0.0,34c Street
+34d شارع,0.288,0.408,34d Street,residential,0.0,34d Street
+35 Street,0.817,0.817,,residential,0.0,35 Street
+35a Sikka,0.048,0.095,,residential,0.0,35a Sikka
+35a شارع,3.75,4.733,35a Street,residential,0.29508196721311475,35a Street
+35b شارع,3.476,3.52,35b Street,residential,0.0,35b Street
+35c شارع,2.051,2.074,35c Street,residential,0.0,35c Street
+35d شارع,0.995,1.05,35d Street,residential,0.0,35d Street
+36 Street,0.864,0.928,,unclassified,0.4,36 Street
+36A Street,0.084,0.084,,residential,0.0,36A Street
+36a شارع,5.108,5.719,36a Street,residential,0.0,36a Street
+36b شارع,5.043,5.231,36b Street,residential,0.0,36b Street
+36c شارع,1.315,1.42,36c Street,residential,0.0,36c Street
+36d شارع,0.433,0.542,36d Street,residential,0.0,36d Street
+36e شارع,0.332,0.332,36e Street,residential,0.0,36e Street
+37 Street,0.098,0.098,,residential,0.0,37 Street
+37a شارع,3.722,4.046,37a Street,residential,0.0,37a Street
+37b شارع,2.83,3.122,37b Street,residential,0.0,37b Street
+37c شارع,1.347,1.495,37c Street,residential,0.0,37c Street
+37d شارع,0.673,0.787,37d Street,residential,0.0,37d Street
+38 Street,0.162,0.162,,residential,0.0,38 Street
+38a Street,0.234,0.234,,residential,0.0,38a Street
+38a شارع,4.591,5.196,38a Street,residential,0.0,38a Street
+38b شارع,5.281,5.765,38b Street,residential,0.0,38b Street
+38c شارع,1.098,1.309,38c Street,residential,0.0,38c Street
+38d شارع,0.435,0.488,38d Street,residential,0.0,38d Street
+39 Street,0.202,0.237,,residential,0.4,39 Street
+39a شارع,1.854,1.854,39a Street,residential,0.0,39a Street
+39b شارع,3.472,4.317,39b Street,residential,0.3230769230769231,39b Street
+39c شارع,0.548,0.548,39c Street,residential,0.0,39c Street
+3a شارع,6.617,9.791,3a Street,residential,0.35064935064935066,3a Street
+3b شارع,6.93,8.184,3b Street,residential,0.0,3b Street
+3c شارع,1.858,2.159,3c Street,residential,0.0,3c Street
+3d شارع,1.187,1.264,3d Street,residential,0.0,3d Street
+3e شارع,0.508,0.508,3e Street,residential,0.0,3e Street
+3rd Street,0.369,0.369,,residential,0.0,3rd Street
+4 R/A,0.106,0.211,4 R/A,secondary,1.0,4 R/A
+4 Street,2.49,2.845,,residential,0.0,4 Street
+4 سيكا,0.064,0.064,4 Sikka,residential,0.0,4 Sikka
+40 Street,0.744,0.928,,residential,0.0,40 Street
+40a شارع,3.689,4.13,40a Street,residential,0.0,40a Street
+40b شارع,5.645,5.738,40b Street,residential,0.0,40b Street
+40c شارع,1.102,1.134,40c Street,residential,0.0,40c Street
+40d شارع,0.678,0.708,40d Street,residential,0.0,40d Street
+40e شارع,0.128,0.128,40e Street,residential,0.0,40e Street
+41,0.193,0.219,,residential,0.0,41
+41 Street,0.264,0.287,,residential,0.0,41 Street
+41a شارع,2.405,2.432,41a Street,residential,0.0,41a Street
+41b شارع,4.217,4.541,41b Street,residential,0.020833333333333332,41b Street
+41c شارع,0.194,0.194,41c Street,residential,0.0,41c Street
+41d شارع,0.072,0.072,41d Street,residential,0.0,41d Street
+42 Street,1.639,2.463,,unclassified,0.0,42 Street
+42a شارع,3.042,3.486,42a Street,residential,0.0,42a Street
+42b Street,0.038,0.038,42b Street,tertiary_link,1.0,42b Street
+42b شارع,2.58,2.863,42b Street,residential,0.0,42b Street
+42c شارع,1.9,2.9,42c Street,tertiary,0.6190476190476191,42c Street
+42d شارع,1.234,1.234,42d Street,residential,0.0,42d Street
+42f شارع,0.278,0.278,42f Street,residential,0.0,42f Street
+42nd Street,1.813,2.514,,unclassified,0.0,42nd Street
+43 Street,0.106,0.106,,residential,0.0,43 Street
+43a Street,0.229,0.288,,residential,0.0,43a Street
+43a شارع,4.345,4.609,43a Street,residential,0.0,43a Street
+43b شارع,3.314,3.609,43b Street,residential,0.0,43b Street
+43c شارع,1.952,2.113,43c Street,residential,0.0,43c Street
+43d شارع,0.401,0.401,43d Street,residential,0.0,43d Street
+44 Street,0.135,0.135,,residential,0.0,44 Street
+44a شارع,2.414,2.486,44a Street,residential,0.0,44a Street
+44b شارع,2.201,2.308,44b Street,residential,0.0,44b Street
+44c شارع,0.618,0.637,44c Street,residential,0.0,44c Street
+44d شارع,0.572,0.572,44d Street,residential,0.0,44d Street
+44e شارع,0.367,0.367,44e Street,residential,0.0,44e Street
+45 Street,1.262,1.465,,tertiary,0.9090909090909091,45 Street
+45a شارع,2.609,2.846,45a Street,residential,0.0,45a Street
+45b شارع,2.755,3.227,45b Street,residential,0.0,45b Street
+45c شارع,1.075,1.174,45c Street,residential,0.0,45c Street
+45d شارع,0.083,0.083,45d Street,residential,0.0,45d Street
+45e شارع,0.235,0.235,45e Street,residential,0.0,45e Street
+46 Street,0.311,0.604,,residential,0.0,46 Street
+46a شارع,1.772,2.226,46a Street,residential,0.3333333333333333,46a Street
+46b شارع,2.672,2.758,46b Street,residential,0.0,46b Street
+46c شارع,0.905,0.905,46c Street,residential,0.0,46c Street
+46d شارع,0.366,0.366,46d Street,residential,0.0,46d Street
+47 Street,1.957,3.316,47 Street,tertiary,0.42857142857142855,47 Street
+47a شارع,1.194,1.275,47a Street,residential,0.0,47a Street
+47b شارع,1.492,1.595,47b Street,residential,0.0,47b Street
+47c شارع,1.218,1.35,47c Street,residential,0.0,47c Street
+47d Street,0.29,0.29,,residential,0.0,47d Street
+47th Street,1.211,1.211,,residential,0.0,47th Street
+48 Street,0.066,0.066,,residential,0.0,48 Street
+48a شارع,1.74,1.927,48a Street,residential,0.0,48a Street
+48b شارع,0.911,0.946,48b Street,residential,0.0,48b Street
+48c شارع,0.844,0.844,48c Street,residential,0.0,48c Street
+48d شارع,0.135,0.135,48d Street,residential,0.0,48d Street
+48e شارع,0.129,0.129,48e Street,residential,0.0,48e Street
+49 Street,0.359,0.717,,residential,0.0,49 Street
+49a شارع,1.39,1.39,49a Street,residential,0.0,49a Street
+49b شارع,2.359,2.42,49b Street,residential,0.0,49b Street
+49c شارع,3.343,4.5,49c Street,tertiary,0.5526315789473685,49c Street
+49d شارع,0.755,0.755,49d Street,residential,0.0,49d Street
+49e شارع,1.226,1.226,49e Street,residential,0.0,49e Street
+49th Street,1.993,1.993,,unclassified,0.0,49th Street
+4a شارع,10.95,13.063,4a Street,residential,0.0,4a Street
+4b شارع,5.832,6.29,4b Street,residential,0.0,4b Street
+4c Street,0.562,0.562,,residential,0.0,4c Street
+4c شارع,2.985,3.464,4c Street,residential,0.0,4c Street
+4d شارع,1.106,1.228,4d Street,residential,0.0,4d Street
+4e شارع,0.192,0.192,4e Street,residential,0.0,4e Street
+5 13B Street,0.173,0.246,13b Street,residential,0.0,13b Street
+5 R/A,0.107,0.213,5 R/A,secondary,1.0,5 R/A
+5 Sikka,0.253,0.253,,residential,0.0,5 Sikka
+5 Street,0.944,1.888,,tertiary,0.6,5 Street
+50b شارع,1.299,1.49,50b Street,residential,0.0,50b Street
+50c شارع,0.74,0.771,50c Street,residential,0.0,50c Street
+51a شارع,1.804,1.9,51a Street,residential,0.0,51a Street
+51b شارع,1.151,1.151,51b Street,residential,0.0,51b Street
+51c شارع,0.501,0.501,51c Street,residential,0.0,51c Street
+51d شارع,2.041,4.083,51d Street,tertiary,1.0,51d Street
+52 Street,0.247,0.493,,tertiary,1.0,52 Street
+52a شارع,1.593,1.658,52a Street,residential,0.0,52a Street
+52b شارع,2.846,3.082,52b Street,residential,0.0,52b Street
+52c شارع,0.263,0.311,52c Street,residential,0.0,52c Street
+52d شارع,0.061,0.084,52d Street,residential,0.0,52d Street
+53a شارع,1.873,1.873,53a Street,residential,0.0,53a Street
+53b شارع,2.484,2.53,53b Street,residential,0.0,53b Street
+53c شارع,0.599,0.599,53c Street,residential,0.0,53c Street
+54 Street,1.742,2.153,,residential,0.0,54 Street
+54a شارع,0.653,0.653,13b Street,residential,0.0,13b Street
+54b شارع,2.602,2.602,54b Street,residential,0.0,54b Street
+54c شارع,0.567,0.567,54c Street,residential,0.0,54c Street
+54d شارع,0.8,0.82,54d Street,residential,0.0,54d Street
+55 Street,0.981,1.031,,residential,0.0,55 Street
+55a شارع,2.171,2.279,55a Street,residential,0.0,55a Street
+55b شارع,1.315,1.315,55b Street,residential,0.0,55b Street
+55c شارع,0.3,0.3,55c Street,residential,0.0,55c Street
+56 Street,0.362,0.593,,residential,0.25,56 Street
+56a شارع,1.236,1.302,56a Street,unclassified,0.0,56a Street
+56b شارع,0.866,0.971,56b Street,residential,0.0,56b Street
+56c شارع,0.631,0.667,56c Street,residential,0.0,56c Street
+56d شارع,0.191,0.191,56d Street,residential,0.0,56d Street
+57 Street,0.765,1.264,,tertiary,0.8181818181818182,57 Street
+57a شارع,1.019,1.109,57a Street,residential,0.0,57a Street
+57b شارع,2.372,2.477,57b Street,residential,0.0,57b Street
+57c شارع,0.095,0.191,57c Street,residential,0.0,57c Street
+58 Street,0.686,1.101,,residential,0.0,58 Street
+58a شارع,0.637,0.669,58a Street,residential,0.0,58a Street
+58b شارع,1.348,1.369,58b Street,residential,0.0,58b Street
+58c شارع,1.736,1.777,58c Street,residential,0.0,58c Street
+58d شارع,0.187,0.187,58d Street,residential,0.0,58d Street
+58th Street,1.307,1.307,,unclassified,0.0,58th Street
+59a شارع,1.237,1.276,59a Street,residential,0.0,59a Street
+59b شارع,0.362,0.362,59 b Street,residential,0.0,59 b Street
+5A شارع,0.028,0.038,5A Street,residential,0.0,5A Street
+5a شارع,4.053,4.453,5a Street,residential,0.045454545454545456,5a Street
+5b شارع,3.753,4.12,5b Street,residential,0.20408163265306123,5b Street
+5c شارع,0.946,1.012,5c Street,residential,0.0,5c Street
+5d شارع,1.069,1.301,5d Street,residential,0.0,5d Street
+5e شارع,0.111,0.111,5e Street,residential,0.0,5e Street
+6 Street,1.002,1.433,,tertiary,0.6,6 Street
+60 Street,0.682,0.78,,residential,0.0,60 Street
+60a شارع,0.369,0.404,60a Street,residential,0.0,60a Street
+60b شارع,0.669,0.669,60b Street,residential,0.0,60b Street
+60c شارع,0.508,0.593,60c Street,residential,0.0,60c Street
+60d شارع,0.187,0.244,60d Street,residential,0.0,60d Street
+61 Street,0.386,0.656,,residential,0.25,61 Street
+61A Street,0.217,0.217,,residential,0.0,61A Street
+61a شارع,1.089,1.109,61a Street,residential,0.0,61a Street
+61b شارع,0.592,0.592,61b Street,residential,0.0,61b Street
+61c شارع,0.092,0.092,61c Street,residential,0.0,61c Street
+61d شارع,0.128,0.128,61d Street,residential,0.0,61d Street
+62 Street,0.941,1.311,,residential,0.4444444444444444,62 Street
+62a شارع,0.116,0.116,62a Street,residential,0.0,62a Street
+62b شارع,0.946,0.946,62b Street,residential,0.0,62b Street
+62c شارع,0.154,0.154,62c Street,residential,0.0,62c Street
+62d شارع,0.129,0.129,62d Street,residential,0.0,62d Street
+63 Street,0.32,0.32,,residential,0.0,63 Street
+63b شارع,0.701,0.701,63b Street,residential,0.0,63b Street
+63c شارع,0.496,0.496,63c Street,residential,0.0,63c Street
+63d شارع,0.366,0.366,63d Street,residential,0.0,63d Street
+63e شارع,0.77,0.77,63e Street,residential,0.0,63e Street
+64 Street,1.91,3.515,,tertiary,0.7142857142857143,64 Street
+64a شارع,0.563,0.563,64a Street,residential,0.0,64a Street
+64b شارع,0.443,0.443,64b Street,residential,0.0,64b Street
+64c شارع,0.621,0.621,64c Street,residential,0.0,64c Street
+65 Street,0.752,1.245,,tertiary,0.75,65 Street
+65a Street,0.465,0.465,,residential,0.0,65a Street
+65a شارع,2.275,2.352,65a Street,residential,0.0,65a Street
+65b شارع,0.898,0.926,65b Street,residential,0.0,65b Street
+65c شارع,0.26,0.26,65c Street,residential,0.0,65c Street
+66 Street,0.176,0.176,,residential,0.0,66 Street
+66a شارع,0.298,0.298,66a Street,residential,0.0,66a Street
+66b شارع,0.725,0.725,66b Street,residential,0.0,66b Street
+66c شارع,0.992,0.992,66c Street,residential,0.0,66c Street
+66d شارع,0.297,0.297,66d Street,residential,0.0,66d Street
+67 Street,0.481,0.664,,residential,0.3333333333333333,67 Street
+67a شارع,0.788,0.809,67a Street,residential,0.0,67a Street
+67b شارع,0.707,0.707,67b Street,residential,0.0,67b Street
+67c شارع,0.748,0.748,67c Street,residential,0.0,67c Street
+67d شارع,0.279,0.279,67d Street,residential,0.0,67d Street
+68 Street,0.069,0.069,,residential,0.0,68 Street
+68a شارع,0.195,0.23,68a Street,residential,0.0,68a Street
+68b شارع,0.2,0.2,68b Street,residential,0.0,68b Street
+68c شارع,0.968,0.997,68c Street,residential,0.0,68c Street
+69 Street,0.804,0.845,,residential,0.0,69 Street
+69a شارع,1.25,1.274,69a Street,residential,0.0,69a Street
+69b شارع,1.3,1.377,69b Street,residential,0.0,69b Street
+69c شارع,0.66,0.685,69c Street,residential,0.0,69c Street
+69d شارع,0.247,0.247,69d Street,residential,0.0,69d Street
+69e شارع,0.368,0.368,76c Street,residential,0.0,76c Street
+6B Street,0.167,0.227,,unclassified,0.0,6B Street
+6a شارع,9.085,10.205,6a Street,residential,0.0,6a Street
+6b شارع,6.396,6.986,6b Street,residential,0.0,6b Street
+6c شارع,5.595,6.055,6c Street,residential,0.0,6c Street
+6d شارع,2.542,2.884,6d Street,residential,0.0,6d Street
+6e شارع,0.333,0.333,6e Street,residential,0.0,6e Street
+7 Street,1.182,1.5,,residential,0.0,7 Street
+70a شارع,0.749,0.749,70a Street,residential,0.0,70a Street
+70b شارع,0.459,0.491,70b Street,residential,0.0,70b Street
+70c شارع,0.026,0.052,70c Street,residential,0.0,70c Street
+70d شارع,0.245,0.245,70d Street,residential,0.0,70d Street
+70e شارع,0.664,0.664,70e Street,residential,0.0,70e Street
+71a شارع,1.352,1.372,71a Street,residential,0.0,71a Street
+71b شارع,0.98,1.026,71b Street,residential,0.0,71b Street
+72 Street,0.448,0.448,,residential,0.0,72 Street
+73 Street,0.516,0.516,,residential,0.0,73 Street
+73a شارع,0.419,0.526,73a Street,residential,0.0,73a Street
+73b شارع,0.714,0.773,73b Street,residential,0.0,73b Street
+73c شارع,0.381,0.381,73c Street,residential,0.0,73c Street
+73d شارع,0.322,0.322,73d Street,residential,0.0,73d Street
+73rd Street,0.295,0.295,,residential,0.0,73rd Street
+74 Street,0.428,0.428,,residential,0.0,74 Street
+74a Street,0.024,0.047,,residential,0.0,74a Street
+74th Street,0.074,0.074,,residential,0.0,74th Street
+75a شارع,1.82,1.88,75a Street,residential,0.0,75a Street
+75b شارع,1.834,1.86,75b Street,residential,0.0,75b Street
+75c شارع,0.905,0.905,75c Street,residential,0.0,75c Street
+75d شارع,0.113,0.113,75d Street,residential,0.0,75d Street
+75th Street,0.562,0.562,,residential,0.0,75th Street
+76b شارع,0.32,0.32,76b Street,residential,0.0,76b Street
+76c شارع,0.217,0.217,76c Street,residential,0.0,76c Street
+77a شارع,1.604,1.604,77a Street,residential,0.0,77a Street
+77b شارع,1.444,1.599,77b Street,tertiary,0.8,77b Street
+77c شارع,1.175,1.256,77c Street,residential,0.0,77c Street
+77d شارع,0.214,0.214,77d Street,residential,0.0,77d Street
+77th Street,3.13,3.13,,unclassified,0.0,77th Street
+78th Street,0.337,0.337,,residential,0.0,78th Street
+79a شارع,0.84,0.84,79a Street,residential,0.0,79a Street
+79b شارع,0.646,0.646,79b Street,residential,0.0,79b Street
+79d شارع,1.185,1.185,79d Street,residential,0.0,79d Street
+7A Street,0.337,0.337,7A Street,unclassified,0.0,7A Street
+7a Street,0.435,0.435,,residential,0.0,7a Street
+7a شارع,7.005,7.79,7a Street,residential,0.0,7a Street
+7b شارع,6.366,6.955,7b Street,residential,0.0,7b Street
+7c شارع,1.646,1.829,7c Street,residential,0.0,7c Street
+7d شارع,0.39,0.39,7d Street,residential,0.0,7d Street
+7e شارع,0.302,0.512,7e Street,unclassified,0.0,7e Street
+8 Street,1.741,2.28,5th Street,residential,0.0,5th Street
+8 شارع,0.197,0.219,8 Street,residential,0.0,8 Street
+81 Street,1.775,1.89,,residential,0.0,81 Street
+81a شارع,0.888,0.957,81a Street,residential,0.0,81a Street
+81b شارع,0.789,0.789,81b Street,residential,0.0,81b Street
+81d شارع,0.317,0.317,81d Street,residential,0.0,81d Street
+82 Street,0.817,1.18,,tertiary,1.0,82 Street
+83 Street,0.146,0.291,,residential,0.0,83 Street
+83a شارع,0.38,0.408,83a Street,residential,0.0,83a Street
+83b شارع,1.318,1.867,83b Street,residential,0.0,83b Street
+83c شارع,0.088,0.114,83c Street,living_street,0.0,83c Street
+84 Street,0.304,0.539,,residential,0.0,84 Street
+85 Street,0.369,0.737,,residential,0.0,85 Street
+85a شارع,0.491,0.491,85a Street,residential,0.0,85a Street
+85b شارع,0.276,0.276,85b Street,residential,0.0,85b Street
+85th Street,0.736,0.736,,residential,0.0,85th Street
+86 Street,0.717,0.782,,residential,0.0,86 Street
+87 Street,0.661,1.222,,residential,0.0,87 Street
+87a شارع,0.332,0.42,87a Street,residential,0.0,87a Street
+87b شارع,0.755,0.755,87b Street,residential,0.0,87b Street
+87c شارع,1.066,1.066,87 c Street,residential,0.0,87 c Street
+87d شارع,0.391,0.391,87d Street,residential,0.0,87d Street
+87e شارع,0.216,0.216,87e Street,residential,0.0,87e Street
+87th Street,1.548,1.575,,residential,0.0,87th Street
+88 Street,0.876,0.923,,residential,0.0,88 Street
+89 Street,0.163,0.263,,residential,0.0,89 Street
+89a شارع,0.454,0.454,89a Street,residential,0.0,89a Street
+89b شارع,1.08,1.08,89b Street,residential,0.0,89b Street
+89c شارع,0.336,0.336,89c Street,residential,0.0,89c Street
+89d شارع,0.273,0.273,89d Street,residential,0.0,89d Street
+8A Street,0.097,0.097,,unclassified,0.0,8A Street
+8a Street,0.135,0.186,,residential,0.0,8a Street
+8a شارع,6.308,6.737,8a Street,residential,0.0,8a Street
+8b Street,0.13,0.26,,residential,0.0,8b Street
+8b شارع,6.985,7.832,8b Street,residential,0.0,8b Street
+8c Street,0.541,0.541,8c Street,residential,0.0,8c Street
+8c شارع,5.669,6.131,8c Street,residential,0.0,8c Street
+8d Street,0.102,0.205,,residential,0.0,8d Street
+8d شارع,2.623,2.773,8d Street,residential,0.0,8d Street
+8e شارع,1.109,1.109,8e Street,residential,0.0,8e Street
+8n شارع,0.068,0.136,8n Street,residential,0.0,8n Street
+8th Roundabout,0.128,0.256,8th Roundabout,secondary,1.0,8th Roundabout
+9,0.031,0.061,,residential,0.0,9
+9 R/A,0.147,0.294,9 R/A,secondary,1.0,9 R/A
+9 Street,1.306,1.926,,residential,0.0,9 Street
+90 Street,2.08,4.159,,tertiary,1.0,90 Street
+91 Street,1.013,2.007,,tertiary,0.8333333333333334,91 Street
+91a شارع,1.122,1.134,91a Street,residential,0.0,91a Street
+91b شارع,0.536,0.596,91b Street,residential,0.0,91b Street
+91c شارع,0.475,0.475,91c Street,residential,0.0,91c Street
+91d شارع,0.067,0.067,91d Street,residential,0.0,91d Street
+92 Street,2.245,4.49,,tertiary,1.0,92 Street
+93 Street,0.146,0.146,,residential,0.0,93 Street
+93a شارع,0.84,0.84,93a Street,residential,0.0,93a Street
+94 Street,1.162,1.205,,residential,0.0,94 Street
+95 Street,0.413,0.826,,residential,0.0,95 Street
+95th Street,0.07,0.07,,residential,0.0,95th Street
+97 Street,0.129,0.152,,residential,0.0,97 Street
+99 Street,0.198,0.198,,residential,0.0,99 Street
+9a شارع,9.083,10.463,9a Street,residential,0.02097902097902098,9a Street
+9b شارع,5.764,6.599,9b Street,residential,0.0,9b Street
+9c شارع,2.124,2.385,9c Street,residential,0.0,9c Street
+9d شارع,0.404,0.404,9d Street,residential,0.0,9d Street
+A2 شارع,0.364,0.364,A2 Street,residential,0.0,A2 Street
+A3 شارع,0.185,0.204,A3 Street,residential,0.0,A3 Street
+A4 شارع,0.933,0.998,A4 Street,residential,0.0,A4 Street
+A5 شارع,0.147,0.147,A5 Street,residential,0.0,A5 Street
+A7 شارع,0.222,0.222,A7 Street,residential,0.0,A7 Street
+A9 شارع,0.255,0.51,A9 Street,residential,0.0,A9 Street
+ALGHANDI RESIDENCE,0.025,0.025,,residential,0.0,ALGHANDI RESIDENCE
+Ad Deem Street,0.045,0.09,,tertiary,1.0,Ad Deem Street
+Adventure 2 Street,0.059,0.118,,unclassified,0.0,Adventure 2 Street
+Akoya,0.142,0.284,,tertiary,1.0,Akoya
+Akoya Albizia,0.433,0.866,,residential,0.0,Akoya Albizia
+Akoya Amargo,0.433,0.866,,residential,0.0,Akoya Amargo
+Akoya Amazonia,0.661,1.322,,residential,0.0,Akoya Amazonia
+Akoya Sancnary,1.156,2.312,,residential,0.0,Akoya Sancnary
+Akoya Vardon,0.32,0.639,,tertiary,1.0,Akoya Vardon
+Al Abjar Street,1.116,2.231,,unclassified,0.0,Al Abjar Street
+Al Arjawan 1 St,0.768,0.768,,residential,0.0,Al Arjawan 1 St
+Al Arjawan 2 St,0.523,0.523,,residential,0.0,Al Arjawan 2 St
+Al Arjawan 3 St,0.515,0.515,,residential,0.0,Al Arjawan 3 St
+Al Arjawan 4 St,0.77,0.77,,residential,0.0,Al Arjawan 4 St
+Al Arjawan St,0.81,0.81,,unclassified,0.0,Al Arjawan St
+Al A’ajbah Street,0.46,0.46,,residential,0.0,Al A’ajbah Street
+Al Badia Hillside Village,0.516,0.631,Al Badia Hillside Village,residential,0.0,Al Badia Hillside Village
+Al Deem Street,0.196,0.391,,tertiary,1.0,Al Deem Street
+Al Ghazhal Street,0.088,0.177,Al Ghazhal Street,tertiary,1.0,Al Ghazhal Street
+Al Hawa Street,0.577,1.155,Al Hawa Street,unclassified,0.0,Al Hawa Street
+Al Khuzama St,0.195,0.195,2 Street,unclassified,0.0,2 Street
+Al Madina Al Tebbia Street,0.872,1.744,Al Madina Al Tebbia Street,tertiary,1.0,Al Madina Al Tebbia Street
+Al Muntazah Complex,0.01,0.021,,residential,0.0,Al Muntazah Complex
+Al Naseem 1 Street,0.202,0.278,,residential,0.0,Al Naseem 1 Street
+Al Nassem Raod,0.19,0.38,Al Nassem Raod,secondary,1.0,Al Nassem Raod
+Al Nethra Street,0.698,0.742,,unclassified,0.4,Al Nethra Street
+Al Qouz Central Street,1.23,1.441,,tertiary,1.0,Al Qouz Central Street
+Al Quarda Street,0.287,0.287,Al Quarda Street,residential,0.0,Al Quarda Street
+Al Quoz Central Street,1.243,1.812,,tertiary,1.0,Al Quoz Central Street
+Al Rizeem Street,1.553,3.106,,tertiary,1.0,Al Rizeem Street
+Al Salam Street,1.416,2.832,,tertiary,1.0,Al Salam Street
+Al Sohool Street,0.118,0.237,,secondary,1.0,Al Sohool Street
+Al Soon Street,0.809,0.809,Al Soon Street,residential,0.0,Al Soon Street
+Al Tenkaasah Street,0.357,0.357,Al Tenkaasah Street,residential,0.0,Al Tenkaasah Street
+Al Ward 1 St,0.528,0.528,,residential,0.0,Al Ward 1 St
+Al Ward 3 St,0.748,0.748,,residential,0.0,Al Ward 3 St
+Al Ward St,0.668,0.668,,residential,0.0,Al Ward St
+Al Worood 3 Street,1.239,2.478,,tertiary,1.0,Al Worood 3 Street
+Arabella 3 Street,0.041,0.062,,residential,0.0,Arabella 3 Street
+Arabian Ranches,0.011,0.023,,residential,0.0,Arabian Ranches
+Arabian Ranches Colf Club,0.126,0.141,,residential,0.0,Arabian Ranches Colf Club
+Azhar Street,0.274,0.406,,residential,0.0,Azhar Street
+B1 شارع,0.187,0.208,B1 Street,residential,0.0,B1 Street
+B10 شارع,0.388,0.388,B10 Street,residential,0.0,B10 Street
+B11 شارع,0.105,0.105,B11 Street,residential,0.0,B11 Street
+B12 شارع,1.483,1.483,B12 Street,residential,0.0,B12 Street
+B13 شارع,0.243,0.486,B13 Street,residential,0.0,B13 Street
+B14 شارع,0.195,0.39,B14 Street,residential,0.0,B14 Street
+B15 شارع,0.104,0.104,B15 Street,residential,0.0,B15 Street
+B17 شارع,0.167,0.184,B17 Street,residential,0.0,B17 Street
+B19 شارع,0.438,0.46,B19 Street,residential,0.0,B19 Street
+B2 شارع,2.392,2.392,B2 Street,residential,0.0,B2 Street
+B21 شارع,0.188,0.219,B21 Street,residential,0.0,B21 Street
+B25 شارع,0.078,0.156,B25 Street,residential,0.0,B25 Street
+B3 شارع,0.222,0.222,B3 Street,residential,0.0,B3 Street
+B4 شارع,0.497,0.526,B4 Street,residential,0.0,B4 Street
+B5 شارع,0.185,0.205,B5 Street,residential,0.0,B5 Street
+B7 شارع,0.123,0.123,B7 Street,residential,0.0,B7 Street
+B9 شارع,0.191,0.227,B9 Street,residential,0.0,B9 Street
+Birouwaana Street,0.093,0.093,Birouwaana Street,residential,0.0,Birouwaana Street
+Bus Lane,1.214,1.479,,busway,0.0,Bus Lane
+C جزر جميرا تاون هاوس بلوك,0.414,0.733,Jumeirah Islands Townhouses Block C,residential,0.0,Jumeirah Islands Townhouses Block C
+C1 شارع,0.271,0.271,C1 Street,residential,0.0,C1 Street
+C10 شارع,0.214,0.214,C10 Street,residential,0.0,C10 Street
+C11 شارع,0.27,0.27,C11 Street,residential,0.0,C11 Street
+C12 شارع,0.207,0.233,C12 Street,residential,0.0,C12 Street
+C13 شارع,0.376,0.376,C13 Street,residential,0.0,C13 Street
+C14 شارع,0.208,0.208,C14 Street,residential,0.0,C14 Street
+C15 شارع,0.383,0.766,C15 Street,residential,0.0,C15 Street
+C2 Street,0.963,1.016,,residential,0.0,C2 Street
+C2 شارع,0.213,0.213,C2 Street,residential,0.0,C2 Street
+C3 شارع,0.234,0.234,C3 Street,residential,0.0,C3 Street
+C5 شارع,0.262,0.262,C5 Street,residential,0.0,C5 Street
+C6 شارع,0.192,0.192,C6 Street,residential,0.0,C6 Street
+C7 شارع,0.262,0.287,C7 Street,residential,0.0,C7 Street
+C9 شارع,0.263,0.263,C9 Street,residential,0.0,C9 Street
+Calida 1 St,0.396,0.396,,residential,0.0,Calida 1 St
+Calida 5 St,0.204,0.204,,residential,0.0,Calida 5 St
+Cedre Villas Street,0.21,0.263,,residential,0.0,Cedre Villas Street
+Central Boulevard,0.382,0.765,,tertiary,1.0,Central Boulevard
+Cinematic Adventure Street,0.19,0.379,,unclassified,0.0,Cinematic Adventure Street
+Creek Avenue Street,0.847,1.694,,tertiary,1.0,Creek Avenue Street
+Creek Boulevard,0.493,0.986,,tertiary,1.0,Creek Boulevard
+Crescent Drive Street,1.235,2.232,,tertiary,1.0,Crescent Drive Street
+Crescent Road,1.842,1.842,Crescent Road,secondary,1.0,Crescent Road
+D منطقة,0.872,0.872,Zone D,residential,0.0,Zone D
+D1 Street,0.127,0.168,,residential,0.0,D1 Street
+D1 شارع,0.296,0.296,D1 Street,residential,0.0,D1 Street
+D10 Street,0.392,0.453,,residential,0.0,D10 Street
+D12 Street,0.314,0.358,,residential,0.0,D12 Street
+D13 Street,0.284,0.331,,residential,0.0,D13 Street
+D14 Street,0.099,0.11,,residential,0.0,D14 Street
+D15 Street,0.214,0.247,,residential,0.0,D15 Street
+D15 شارع,0.298,0.298,D15 Street,residential,0.0,D15 Street
+D16 Street,0.191,0.21,,residential,0.0,D16 Street
+D16 شارع,0.08,0.161,D16 Street,residential,0.0,D16 Street
+D17 Street,0.449,0.497,,residential,0.0,D17 Street
+D17 شارع,0.297,0.297,D17 Street,residential,0.0,D17 Street
+D18 Street,0.396,0.444,,residential,0.0,D18 Street
+D19 Street,0.86,0.937,,residential,0.0,D19 Street
+D2 Street,0.145,0.184,,residential,0.0,D2 Street
+D2 شارع,0.352,0.385,D2 Street,residential,0.0,D2 Street
+D20 Street,0.14,0.166,,residential,0.0,D20 Street
+D21 Street,0.083,0.125,,residential,0.0,D21 Street
+D22 Street,1.354,1.428,,residential,0.0,D22 Street
+D23 Street,0.286,0.329,,residential,0.0,D23 Street
+D24 Street,0.495,0.532,,residential,0.0,D24 Street
+D25 Street,0.288,0.327,,residential,0.0,D25 Street
+D26 Street,0.934,1.017,,residential,0.0,D26 Street
+D27 Street,1.851,1.987,,residential,0.0,D27 Street
+D28 Street,0.233,0.252,,residential,0.0,D28 Street
+D29 Street,0.252,0.295,,residential,0.0,D29 Street
+D3 Street,0.292,0.334,,residential,0.0,D3 Street
+D30 Street,0.248,0.26,,residential,0.0,D30 Street
+D31 Street,0.358,0.494,,residential,0.0,D31 Street
+D32 Street,0.245,0.289,,residential,0.0,D32 Street
+D33 Street,1.285,1.403,,residential,0.0,D33 Street
+D34 Street,0.352,0.414,,residential,0.0,D34 Street
+D35 Street,0.2,0.24,,residential,0.0,D35 Street
+D36 Street,0.213,0.252,,residential,0.0,D36 Street
+D37 Street,0.376,0.376,,residential,0.0,D37 Street
+D38 Street,0.186,0.204,,residential,0.0,D38 Street
+D39 Street,0.15,0.194,,residential,0.0,D39 Street
+D4 Street,0.163,0.203,,residential,0.0,D4 Street
+D4 شارع,0.389,0.389,D4 Street,residential,0.0,D4 Street
+D40 Street,0.435,0.554,,residential,0.0,D40 Street
+D41 Street,0.746,0.9,,residential,0.0,D41 Street
+D42 Street,0.956,1.004,,residential,0.0,D42 Street
+D43 Street,0.316,0.385,,residential,0.0,D43 Street
+D44 Street,0.177,0.241,,residential,0.0,D44 Street
+D46 Street,0.167,0.207,,residential,0.0,D46 Street
+D47 Street,0.36,0.392,,residential,0.0,D47 Street
+D48 Street,0.136,0.177,,residential,0.0,D48 Street
+D49 Street,0.115,0.137,,residential,0.0,D49 Street
+D5 Street,0.326,0.349,,residential,0.0,D5 Street
+D5 شارع,0.191,0.191,D5 Street,residential,0.0,D5 Street
+D50 Street,0.476,0.512,,residential,0.0,D50 Street
+D53 Street,0.756,0.83,,residential,0.0,D53 Street
+D55 Street,0.105,0.129,,residential,0.0,D55 Street
+D56,0.568,1.136,,tertiary,1.0,D56
+D56 Street,0.249,0.289,,residential,0.0,D56 Street
+D58 Street,0.167,0.187,,residential,0.0,D58 Street
+D59 Street,0.406,0.445,,residential,0.14285714285714285,D59 Street
+D6 Street,0.515,0.571,,residential,0.0,D6 Street
+D6 شارع,0.121,0.242,D6 Street,residential,0.0,D6 Street
+D60 Street,0.157,0.314,Orchid Street,tertiary,1.0,Orchid Street
+D61 Street,0.108,0.167,,residential,0.0,D61 Street
+D62 Street,0.306,0.373,,residential,0.0,D62 Street
+D65 Street,0.255,0.309,,residential,0.0,D65 Street
+D66 Street,0.086,0.129,,residential,0.0,D66 Street
+D67 Street,0.239,0.287,,residential,0.0,D67 Street
+D68 Street,0.09,0.179,,residential,0.0,D68 Street
+D69 Street,0.099,0.099,,residential,0.0,D69 Street
+D7 شارع,0.297,0.297,D7 Street,residential,0.0,D7 Street
+D70 Street,0.153,0.215,,residential,0.0,D70 Street
+D71 Street,0.118,0.139,,residential,0.0,D71 Street
+D8 Street,0.38,0.38,,residential,0.0,D8 Street
+D9 Street,0.099,0.11,,residential,0.0,D9 Street
+D9 شارع,0.297,0.297,D9 Street,residential,0.0,D9 Street
+DWC Peripheral road,11.671,23.341,,secondary,0.868421052631579,DWC Peripheral road
+Damac Hills,0.027,0.053,,tertiary,1.0,Damac Hills
+Desert Spring Village Residence Street,0.026,0.051,,residential,0.0,Desert Spring Village Residence Street
+District 12 K South Boundary Road,0.275,0.295,District 12 K South Boundary Road,residential,0.0,District 12 K South Boundary Road
+Dubai International Airport Arrivals,0.145,0.291,Dubai International Airport Arrivals,secondary,1.0,Dubai International Airport Arrivals
+Dubai Parks Street,4.71,8.421,,unclassified,0.038461538461538464,Dubai Parks Street
+Dubal access road,0.079,0.158,Dubal access road,unclassified,0.0,Dubal access road
+E Street,0.048,0.096,,residential,0.0,E Street
+E1 شارع,0.378,0.378,E1 Street,residential,0.0,E1 Street
+E11 شارع,0.105,0.105,E11 Street,residential,0.0,E11 Street
+E13 شارع,0.296,0.296,E13 Street,residential,0.0,E13 Street
+E15 شارع,0.508,0.747,E15 Street,residential,0.0,E15 Street
+E17 شارع,0.331,0.331,E17 Street,residential,0.0,E17 Street
+E19 شارع,0.145,0.29,E19 Street,residential,0.0,E19 Street
+E2 شارع,0.212,0.212,E2 Street,residential,0.0,E2 Street
+E21 شارع,0.151,0.302,E21 Street,residential,0.0,E21 Street
+E23 شارع,0.233,0.338,E23 Street,residential,0.0,E23 Street
+E3 شارع,0.271,0.271,E3 Street,residential,0.0,E3 Street
+E4 شارع,0.311,0.311,E4 Street,residential,0.0,E4 Street
+E5 شارع,0.186,0.186,E5 Street,residential,0.0,E5 Street
+E6 شارع,1.04,1.059,E6 Street,residential,0.0,E6 Street
+E7 شارع,0.182,0.258,E7 Street,residential,0.0,E7 Street
+E8 شارع,0.213,0.213,E8 Street,residential,0.0,E8 Street
+E9 شارع,0.203,0.226,E9 Street,residential,0.0,E9 Street
+Edge 1,0.525,0.525,,residential,0.0,Edge 1
+Edge 3,0.478,0.478,,residential,0.0,Edge 3
+Edge 4,3.678,3.678,,unclassified,0.0,Edge 4
+Emirates Cluster,1.711,2.109,Emirates Cluster,residential,0.0,Emirates Cluster
+Entry to Dubai Al Ain Road,0.031,0.062,,residential,0.0,Entry to Dubai Al Ain Road
+Exhibition Boulevard,3.288,4.103,,tertiary,1.0,Exhibition Boulevard
+Exit 3A,0.402,0.803,Al Asayel Street,primary,1.0,Al Asayel Street
+Expo Village Boulevard,0.489,0.979,,tertiary,1.0,Expo Village Boulevard
+F10 شارع,0.067,0.089,F10 Street,residential,0.0,F10 Street
+F13 شارع,0.286,0.331,F13 Street,residential,0.0,F13 Street
+F2 شارع,0.81,0.885,F2 Street,residential,0.0,F2 Street
+F22 شارع,0.902,1.01,F22 Street,residential,0.0,F22 Street
+F23 شارع,0.659,0.659,F23 Street,residential,0.0,F23 Street
+F5 شارع,0.302,0.345,F5 Street,residential,0.0,F5 Street
+F7 شارع,0.105,0.105,F7 Street,residential,0.0,F7 Street
+F8 شارع,0.363,0.363,F8 Street,residential,0.0,F8 Street
+F9 شارع,0.105,0.105,F9 Street,residential,0.0,F9 Street
+Frond A and B,0.026,0.052,,residential,0.0,Frond A and B
+Frond C,0.019,0.038,,residential,0.0,Frond C
+Frond D,0.011,0.022,,residential,0.0,Frond D
+Frond E,0.012,0.023,,residential,0.0,Frond E
+Frond F,0.016,0.032,,residential,0.0,Frond F
+Frond G,0.019,0.037,,residential,0.0,Frond G
+Frond J,0.019,0.038,,residential,0.0,Frond J
+Frond K,0.013,0.026,,residential,0.0,Frond K
+Frond L,0.012,0.024,,residential,0.0,Frond L
+Frond M,0.011,0.023,,residential,0.0,Frond M
+Frond N,0.015,0.03,,residential,0.0,Frond N
+Frond O and P,0.019,0.037,,residential,0.0,Frond O and P
+G1 شارع,0.105,0.105,G1 Street,residential,0.0,G1 Street
+G10 شارع,3.613,6.394,G10 Street,residential,0.3333333333333333,G10 Street
+G11 شارع,0.255,0.255,G11 Street,residential,0.0,G11 Street
+G12 شارع,1.323,1.363,G12 Street,residential,0.0,G12 Street
+G13 شارع,0.088,0.11,G13 Street,residential,0.0,G13 Street
+G15 شارع,0.085,0.109,G15 Street,residential,0.0,G15 Street
+G17 شارع,0.086,0.108,G17 Street,residential,0.0,G17 Street
+G19 شارع,0.177,0.177,G19 Street,residential,0.0,G19 Street
+G2 شارع,0.901,0.935,G2 Street,residential,0.0,G2 Street
+G21 شارع,0.167,0.167,G21 Street,residential,0.0,G21 Street
+G23 شارع,0.153,0.153,G23 Street,residential,0.0,G23 Street
+G3 شارع,0.386,0.478,G3 Street,tertiary,0.7272727272727273,G3 Street
+G4 شارع,0.17,0.241,G4 Street,residential,0.0,G4 Street
+G6 شارع,0.296,0.296,G6 Street,residential,0.0,G6 Street
+G7 شارع,0.136,0.136,G7 Street,residential,0.0,G7 Street
+G8 شارع,0.784,0.784,G8 Street,residential,0.0,G8 Street
+G9 شارع,0.156,0.156,G9 Street,residential,0.0,G9 Street
+Gatch Road,13.757,13.757,,unclassified,0.0,Gatch Road
+Gateway Avenue,1.237,2.475,,tertiary,1.0,Gateway Avenue
+Grand Avenue,0.684,1.368,,secondary,1.0,Grand Avenue
+Green Boulevard,0.496,0.991,,tertiary,1.0,Green Boulevard
+H10 شارع,0.329,0.352,H10 Street,residential,0.0,H10 Street
+H2 شارع,1.433,1.433,H2 Street,residential,0.0,H2 Street
+H3 شارع,0.222,0.246,H3 Street,residential,0.0,H3 Street
+H4 شارع,0.348,0.348,H4 Street,residential,0.0,H4 Street
+H5 شارع,0.351,0.351,H5 Street,residential,0.0,H5 Street
+H6 شارع,0.421,0.421,H6 Street,residential,0.0,H6 Street
+H7 شارع,0.244,0.244,H7 Street,residential,0.0,H7 Street
+H8 شارع,0.173,0.173,H8 Street,residential,0.0,H8 Street
+H9 شارع,0.155,0.177,H9 Street,residential,0.0,H9 Street
+Hessa Street Underpass,0.902,0.902,Hessa Street Underpass,primary_link,1.0,Hessa Street Underpass
+Hessa street,0.113,0.113,,residential,0.0,Hessa street
+I1 شارع,0.617,0.677,I1 Street,residential,0.0,I1 Street
+I10 Street,0.087,0.087,,residential,0.0,I10 Street
+I11 Street,0.275,0.275,,residential,0.0,I11 Street
+I12 Street,0.597,0.597,,residential,0.0,I12 Street
+I14 Street,0.256,0.256,,residential,0.0,I14 Street
+I16 شارع,0.062,0.089,I16 Street,residential,0.0,I16 Street
+I18 شارع,0.377,0.755,I18 Street,tertiary,1.0,I18 Street
+I4 Street,0.261,0.522,,residential,0.0,I4 Street
+I5 Street,2.097,2.183,,residential,0.0,I5 Street
+I6 شارع,0.871,0.976,I6 Street,residential,0.0,I6 Street
+I7 شارع,0.561,0.607,I7 Street,residential,0.0,I7 Street
+I8 Street,0.151,0.151,,residential,0.0,I8 Street
+I9 شارع,0.45,0.508,I9 Street,residential,0.0,I9 Street
+Industry Ring Street,6.192,12.384,,tertiary,1.0,Industry Ring Street
+Interchange No 5,0.266,0.532,Interchange No 5,secondary,1.0,Interchange No 5
+Italy-U Street,2.361,2.453,,residential,0.0,Italy-U Street
+JVT District 6A,0.16,0.16,,residential,0.0,JVT District 6A
+JVT District 8O,0.078,0.078,,residential,0.0,JVT District 8O
+JVT District 9B,0.103,0.103,,residential,0.0,JVT District 9B
+Jebel Ali Hills,3.248,6.495,,tertiary,1.0,Jebel Ali Hills
+Joory Street,2.78,5.559,,tertiary,1.0,Joory Street
+Jumeirah Islands Townhouses Block A,0.162,0.185,,residential,0.0,Jumeirah Islands Townhouses Block A
+Jumeirah Islands Townhouses Block B,0.194,0.219,,residential,0.0,Jumeirah Islands Townhouses Block B
+Jumeriah Heights East,0.153,0.295,,residential,0.0,Jumeriah Heights East
+Junction N12,0.028,0.056,Junction N12,secondary,1.0,Junction N12
+KO Zaw Lay Stre,0.127,0.254,,unclassified,0.0,KO Zaw Lay Stre
+Khayoor Street,0.129,0.129,Al Quarda Street,residential,0.0,Al Quarda Street
+Kunooz 1 Street,1.001,1.118,,unclassified,0.0,Kunooz 1 Street
+Kunooz 10 Street,0.248,0.459,,tertiary,1.0,Kunooz 10 Street
+Kunooz 12 Street,0.365,0.428,,tertiary,1.0,Kunooz 12 Street
+Kunooz 13 Street,0.653,0.727,,unclassified,0.0,Kunooz 13 Street
+Kunooz 2 Street,0.274,0.369,,tertiary,1.0,Kunooz 2 Street
+Kunooz 4 Street,0.366,0.445,,tertiary,1.0,Kunooz 4 Street
+Kunooz 5 Street,0.523,0.578,,unclassified,0.0,Kunooz 5 Street
+Kunooz 7 Street,0.263,0.292,,unclassified,0.0,Kunooz 7 Street
+Kunooz 8 Street,0.385,0.537,,tertiary,0.8888888888888888,Kunooz 8 Street
+Kunooz 9 Street,0.346,0.692,,tertiary,1.0,Kunooz 9 Street
+L Street,0.041,0.082,,residential,0.0,L Street
+Lahbab Roundabout,0.269,0.539,Lahbab Roundabout,trunk,1.0,Lahbab Roundabout
+Lake Avenue Street,0.722,1.444,,unclassified,0.0,Lake Avenue Street
+MBR Villa road3,0.495,0.495,,residential,0.0,MBR Villa road3
+MBR Villas Central Road,1.159,1.159,,residential,0.0,MBR Villas Central Road
+MBR Villas Project Entry,0.079,0.079,,residential,0.0,MBR Villas Project Entry
+MBR Villas Road 2,0.338,0.338,,residential,0.0,MBR Villas Road 2
+MBR Villas Road 3,0.723,0.723,,residential,0.0,MBR Villas Road 3
+MBR Villas Road 4,1.102,1.102,,residential,0.0,MBR Villas Road 4
+MBR Villas Road 5,0.382,0.382,,residential,0.0,MBR Villas Road 5
+MBR Villas Road1,0.992,0.992,,residential,0.0,MBR Villas Road1
+Madinat Jumeirah,0.006,0.012,,unclassified,0.0,Madinat Jumeirah
+Mai Tower,0.108,0.108,,residential,0.0,Mai Tower
+Meadows 2,0.028,0.056,Meadows 2,residential,0.0,Meadows 2
+Meadows 3,0.03,0.06,,residential,0.0,Meadows 3
+Meadows 5,0.05,0.1,,residential,0.0,Meadows 5
+Meadows 6,0.04,0.08,,residential,0.0,Meadows 6
+Meyanib Street,0.168,0.168,,residential,0.0,Meyanib Street
+Mohammed Bin Rashid Al Maktoum City District One,3.408,5.079,,residential,0.0,Mohammed Bin Rashid Al Maktoum City District One
+Morocco I,0.385,0.477,Morocco I,residential,0.0,Morocco I
+Morocco J,0.561,0.592,Morocco J,residential,0.0,Morocco J
+Mudon Boulevard,1.902,3.803,,tertiary,1.0,Mudon Boulevard
+N Street,0.023,0.046,,residential,0.0,N Street
+N604 شارع,0.267,0.267,N604 Street,unclassified,0.0,N604 Street
+Nice,0.446,0.446,,residential,0.0,Nice
+Orchid Street,0.362,0.404,,residential,0.0,Orchid Street
+Palm Jumeirah Road,2.86,5.721,,secondary,1.0,Palm Jumeirah Road
+Park Avenue,0.218,0.435,,unclassified,0.0,Park Avenue
+Pavilion Jumeirah Islands,0.075,0.15,,residential,0.0,Pavilion Jumeirah Islands
+Pompidou Road,1.27,2.54,,secondary,1.0,Pompidou Road
+Private access,0.053,0.106,Private access,unclassified,0.0,Private access
+"Quortaj 3, Entrance A",0.027,0.054,,residential,0.0,"Quortaj 3, Entrance A"
+"Quortaj 3, Entrance B",0.028,0.056,,residential,0.0,"Quortaj 3, Entrance B"
+"Quortaj 4, Entrance C",0.03,0.06,,residential,0.0,"Quortaj 4, Entrance C"
+Rahat 3 Street,0.031,0.062,,residential,0.0,Rahat 3 Street
+Ras Al Khor Road,1.91,3.117,,tertiary,1.0,Ras Al Khor Road
+Road: WB3,0.733,0.733,Road: WB3,unclassified,0.0,Road: WB3
+Roundabout 3,0.064,0.128,,unclassified,0.0,Roundabout 3
+S 701 شارع,0.533,0.533,,residential,0.0,S 701 شارع
+S103 شارع,0.893,0.893,S103 Street,unclassified,0.0,S103 Street
+S111 شارع,2.554,2.554,S111 Street,unclassified,0.0,S111 Street
+S114 شارع,0.157,0.157,S114 Street,unclassified,0.0,S114 Street
+S115 شارع,0.81,0.81,S115 Street,unclassified,0.0,S115 Street
+S116 شارع,0.16,0.16,S116 Street,unclassified,0.0,S116 Street
+Saheel 3 Street,0.025,0.037,,residential,0.0,Saheel 3 Street
+Saih Al Salam Street,27.063,38.913,,primary,1.0,Saih Al Salam Street
+Semmer A Street,0.018,0.037,,residential,0.0,Semmer A Street
+Semmer B Street,0.029,0.058,,residential,0.0,Semmer B Street
+Semmer C Street,0.016,0.033,,residential,0.0,Semmer C Street
+Semmer D Street,0.032,0.063,,residential,0.0,Semmer D Street
+Sharjah Ring Road,0.445,0.89,,tertiary,1.0,Sharjah Ring Road
+Sheikh Zayed Road,0.059,0.118,Sheikh Zayed Road,unclassified,0.0,Sheikh Zayed Road
+Shoreline Street,2.116,4.233,,secondary,1.0,Shoreline Street
+Silk Leaf 3,0.116,0.232,,residential,0.0,Silk Leaf 3
+Springs 3,0.02,0.041,Springs 3,residential,0.0,Springs 3
+Springs 4,0.023,0.046,Springs 4,residential,0.0,Springs 4
+Street 1,1.592,1.687,,unclassified,0.0,Street 1
+Street 1 Street,0.284,0.284,,tertiary,1.0,Street 1 Street
+Street 100,1.354,1.384,,residential,0.0,Street 100
+Street 12b,0.172,0.172,,residential,0.0,Street 12b
+Street 14,0.874,1.747,,tertiary,1.0,Street 14
+Street 2,0.689,0.689,,residential,0.0,Street 2
+Street 4,0.22,0.441,,residential,0.0,Street 4
+Street 48,0.199,0.199,,residential,0.0,Street 48
+Street 53,0.236,0.236,,residential,0.0,Street 53
+Street 55,1.344,1.344,,residential,0.0,Street 55
+Street 55a,0.063,0.063,,residential,0.0,Street 55a
+Street 57,0.189,0.26,,residential,0.0,Street 57
+Street 64,0.302,0.302,,residential,0.0,Street 64
+Street 6A,0.934,1.069,,residential,0.0,Street 6A
+Street 8,0.257,0.274,,residential,0.0,Street 8
+T شارع,0.346,0.346,T Road,residential,0.0,T Road
+Terminal 03 Arrival,0.748,1.495,Terminal 03 Arrival,secondary,1.0,Terminal 03 Arrival
+Terminal 03 Departure,0.293,0.585,Terminal 03 Departure,secondary,1.0,Terminal 03 Departure
+Vida Residence,1.154,1.241,,residential,0.0,Vida Residence
+Zaghoor Street,0.075,0.075,,residential,0.0,Zaghoor Street
+Zone A,0.395,0.407,,residential,0.0,Zone A
+Zone B,0.265,0.446,,residential,0.0,Zone B
+Zone C,0.225,0.371,,residential,0.0,Zone C
+Zone D,0.596,0.596,,residential,0.0,Zone D
+Zone E,0.609,0.609,,residential,0.0,Zone E
+Zone F,0.15,0.15,,residential,0.0,Zone F
+آل راس لينك,0.014,0.028,Al Ras Link,residential,0.0,Al Ras Link
+أدهم بوليفارد,0.624,1.247,Adham Boulevard,tertiary,1.0,Adham Boulevard
+أصيل بوليفارد,0.658,1.316,Assel Boulevard,tertiary,1.0,Assel Boulevard
+أول شارع الخيل,0.578,0.834,First Al Khail Street,unclassified,0.0,First Al Khail Street
+الجسر العائم,0.483,0.966,Floating Bridge,secondary,1.0,Floating Bridge
+الشارع الرئيسي,0.477,0.735,Main Avenue,unclassified,0.0,Main Avenue
+المطار رقم 03,0.247,0.493,Airport Terminal 03,secondary,1.0,Airport Terminal 03
+اليونان L,1.531,1.748,Greece L,residential,0.0,Greece L
+اليونان k,1.186,1.347,Greece k,residential,0.0,Greece k
+بانثيون بوليفارد,0.966,1.931,Pantheon Boulevard,tertiary,1.0,Pantheon Boulevard
+برج خليفة,0.12,0.24,Burj Khalifa Boulevard,tertiary,1.0,Burj Khalifa Boulevard
+بوليفارد حلاب,0.505,1.01,Hallab Boulevard,tertiary,1.0,Hallab Boulevard
+تلال الإمارات,0.512,0.873,Emirates Hills,residential,0.0,Emirates Hills
+جادة البادية,3.82,7.64,Al Badia Boulevard,tertiary,1.0,Al Badia Boulevard
+جادة المهرجان,3.11,6.22,Festival Boulevard,secondary,1.0,Festival Boulevard
+جسر إنفينيتي,2.847,5.693,Infinity Bridge,trunk,1.0,Infinity Bridge
+جسر جافزا,1.325,2.649,Jafza Bridge,secondary,1.0,Jafza Bridge
+جسر مركز التجارة,5.263,5.263,Trade Center Bridge,trunk_link,1.0,Trade Center Bridge
+داماك هيلز,0.235,0.469,Damac Hills,tertiary,1.0,Damac Hills
+دوار السمك,0.12,0.24,Fish Roundabout,secondary,1.0,Fish Roundabout
+دوبال، طريق الوصول,1.251,2.502,Dubal access road,unclassified,0.0,Dubal access road
+ذا فيوز,0.052,0.052,The Views,residential,0.0,The Views
+سيكا 10b,0.271,0.542,Sikka 10b,residential,0.0,Sikka 10b
+سيكا 14a,0.088,0.176,Sikka 14a,residential,0.0,Sikka 14a
+سيكا 14b,0.09,0.18,Sikka 14b,residential,0.0,Sikka 14b
+سيكا 16b,0.18,0.361,Sikka 16b,residential,0.0,Sikka 16b
+سيكا 18a,0.158,0.317,Sikka 18a,residential,0.0,Sikka 18a
+سيكا 18b,0.181,0.361,Sikka 18b,residential,0.0,Sikka 18b
+سيكا 2,0.724,1.447,Sikka 2,residential,0.0,Sikka 2
+سيكا 20a,0.079,0.158,Sikka 20a,residential,0.0,Sikka 20a
+سيكا 22a,0.339,0.667,Sikka 22a,residential,0.0,Sikka 22a
+سيكا 24b,0.113,0.226,Sikka 24b,residential,0.0,Sikka 24b
+سيكا 26,0.151,0.151,26 Sikka,residential,0.0,26 Sikka
+سيكا 37b,0.241,0.241,Sikka 37b,residential,0.0,Sikka 37b
+سيكا 39a,0.046,0.093,Sikka 39a,residential,0.0,Sikka 39a
+سيكا 43b,0.244,0.244,Sikka 43b,residential,0.0,Sikka 43b
+سيكا 6c,0.271,0.543,Sikka 6c,residential,0.0,Sikka 6c
+سيكا 7b,0.101,0.202,Sikka 7b,residential,0.0,Sikka 7b
+سيكا 8b,0.09,0.181,Sikka 8b,residential,0.0,Sikka 8b
+شارع 1,23.92,28.069,1 Street,residential,0.23786407766990292,1 Street
+شارع 10,14.989,20.156,10 Street,residential,0.350253807106599,10 Street
+شارع 100,0.242,0.242,100 Street,residential,0.0,100 Street
+شارع 101,1.916,1.942,101 Street,residential,0.0,101 Street
+شارع 102,1.281,1.281,102 Street,residential,0.0,102 Street
+شارع 103,1.038,1.038,103 Street,residential,0.0,103 Street
+شارع 104,0.748,0.748,104 Street,residential,0.0,104 Street
+شارع 105,0.237,0.237,105 Street,residential,0.0,105 Street
+شارع 106,1.264,1.264,106 Street,residential,0.0,106 Street
+شارع 107,0.273,0.286,107 Road,residential,0.0,107 Road
+شارع 108,1.417,2.203,108 Street,tertiary,0.6,108 Street
+شارع 109,1.147,1.147,109 Street,residential,0.0,109 Street
+شارع 10أ,1.023,1.133,10a Street,residential,0.0625,10a Street
+شارع 10ب,0.628,0.801,10b Street,residential,0.0,10b Street
+شارع 11,17.694,20.498,11 Street,residential,0.09053497942386832,11 Street
+شارع 110,0.605,0.605,110 Street,residential,0.0,110 Street
+شارع 111,0.399,0.399,111 Street,residential,0.0,111 Street
+شارع 112,1.068,1.092,112 Street,residential,0.0,112 Street
+شارع 113,0.625,0.625,113 Street,residential,0.0,113 Street
+شارع 114,0.401,0.401,114 Street,residential,0.0,114 Street
+شارع 115,0.449,0.473,115 Street,residential,0.0,115 Street
+شارع 116,0.457,0.457,116 Street,residential,0.0,116 Street
+شارع 117,0.7,0.724,117 Street,residential,0.0,117 Street
+شارع 118,0.574,0.574,118 Street,residential,0.0,118 Street
+شارع 119,0.955,1.71,119 Street,tertiary,0.8181818181818182,119 Street
+شارع 11أ,0.038,0.075,11a Street,residential,0.0,11a Street
+شارع 11ا,0.47,0.47,11a Street,residential,0.0,11a Street
+شارع 11ب,1.013,1.124,11b Street,residential,0.0,11b Street
+شارع 11ج,0.228,0.228,11c Street,residential,0.0,11c Street
+شارع 12,15.381,20.015,12 Street,residential,0.2222222222222222,12 Street
+شارع 120,2.014,2.96,120 Street,residential,0.2857142857142857,120 Street
+شارع 121,0.569,0.592,121 Street,residential,0.0,121 Street
+شارع 122,1.567,1.567,122 Street,residential,0.0,122 Street
+شارع 123,4.32,8.474,123 Street,secondary,0.98,123 Street
+شارع 124,0.67,0.67,124 Street,residential,0.0,124 Street
+شارع 125,2.139,2.189,125 Street,unclassified,0.0,125 Street
+شارع 126,0.588,0.588,126 Street,residential,0.0,126 Street
+شارع 127,0.8,0.8,127 Street,residential,0.0,127 Street
+شارع 128,0.588,0.588,128 Street,residential,0.0,128 Street
+شارع 129,2.452,2.452,129 Street,residential,0.0,129 Street
+شارع 12أ,0.569,0.649,12a Street,residential,0.0,12a Street
+شارع 12ب,0.285,0.445,12b Street,residential,0.0,12b Street
+شارع 12ج,0.123,0.144,12c Street,residential,0.0,12c Street
+شارع 12د,0.339,0.481,12d Street,residential,0.0,12d Street
+شارع 13,19.809,24.859,13 Street,residential,0.2723735408560311,13 Street
+شارع 130,0.113,0.113,130 Street,residential,0.0,130 Street
+شارع 131,0.789,0.789,131 Street,residential,0.0,131 Street
+شارع 132,0.309,0.309,132 Street,residential,0.0,132 Street
+شارع 133,0.419,0.449,133 Street,residential,0.0,133 Street
+شارع 134,0.401,0.401,134 Street,residential,0.0,134 Street
+شارع 135,0.557,0.557,135 Street,residential,0.0,135 Street
+شارع 136,0.175,0.175,136 Street,residential,0.0,136 Street
+شارع 137,1.555,1.585,137 Street,residential,0.0,137 Street
+شارع 138,0.312,0.312,138 Street,residential,0.0,138 Street
+شارع 139,0.438,0.438,139 Street,residential,0.0,139 Street
+شارع 13أ,0.43,0.538,13a Street,residential,0.0,13a Street
+شارع 13ا,0.249,0.249,13a Street,residential,0.0,13a Street
+شارع 13ب,0.612,0.677,13b Street,residential,0.0,13b Street
+شارع 13ج,0.777,0.814,13c Street,residential,0.0,13c Street
+شارع 14,12.429,17.982,14 Street,residential,0.2733812949640288,14 Street
+شارع 140,0.2,0.2,140 Street,residential,0.0,140 Street
+شارع 141,0.452,0.452,141 Street,residential,0.0,141 Street
+شارع 142,0.06,0.06,142 Street,residential,0.0,142 Street
+شارع 143,0.579,0.579,143 Street,residential,0.0,143 Street
+شارع 144,0.45,0.45,144 Street,residential,0.0,144 Street
+شارع 145,0.927,0.927,145 Street,residential,0.0,145 Street
+شارع 146,0.312,0.312,146 Street,residential,0.0,146 Street
+شارع 147,0.235,0.235,147 Street,residential,0.0,147 Street
+شارع 148,0.301,0.301,148 Street,residential,0.0,148 Street
+شارع 149,0.325,0.325,149 Street,residential,0.0,149 Street
+شارع 14أ,1.293,1.418,14a Street,residential,0.0,14a Street
+شارع 14ا,0.339,0.339,14a Street,residential,0.0,14a Street
+شارع 14ب,0.794,1.024,14b Street,residential,0.0,14b Street
+شارع 14ج,0.401,0.401,14c Street,residential,0.0,14c Street
+شارع 14د,0.181,0.181,14d Street,residential,0.0,14d Street
+شارع 15,17.35,24.436,15 Street,residential,0.35856573705179284,15 Street
+شارع 150,0.826,0.873,150 Street,unclassified,0.0,150 Street
+شارع 151,0.416,0.416,151 Street,residential,0.0,151 Street
+شارع 152,0.207,0.207,152 Street,residential,0.0,152 Street
+شارع 153,1.221,1.277,153 Street,unclassified,0.0,153 Street
+شارع 154,0.113,0.113,154 Street,residential,0.0,154 Street
+شارع 155,0.265,0.265,155 Street,residential,0.0,155 Street
+شارع 156,1.011,1.011,156 Street,residential,0.0,156 Street
+شارع 157,0.276,0.276,157 Street,residential,0.0,157 Street
+شارع 158,0.623,0.623,158 Street,residential,0.0,158 Street
+شارع 159,0.612,0.612,159 Street,residential,0.0,159 Street
+شارع 15أ,0.396,0.474,15a Street,residential,0.0,15a Street
+شارع 15ا,0.248,0.248,15a Street,residential,0.0,15a Street
+شارع 15ب,0.779,0.889,15b Street,residential,0.0,15b Street
+شارع 15ج,0.535,0.535,15c Street,residential,0.0,15c Street
+شارع 16,18.734,21.011,16 Street,residential,0.242152466367713,16 Street
+شارع 160,0.691,0.691,160 Street,residential,0.0,160 Street
+شارع 161,1.699,1.817,161 Street,unclassified,0.0,161 Street
+شارع 162,2.358,2.358,162 Street,unclassified,0.0,162 Street
+شارع 163,0.194,0.194,163 Street,residential,0.0,163 Street
+شارع 164,0.378,0.378,164 Street,residential,0.0,164 Street
+شارع 165,0.223,0.223,165 Street,residential,0.0,165 Street
+شارع 166,0.451,0.451,166 Street,residential,0.0,166 Street
+شارع 167,0.23,0.23,167 Street,residential,0.0,167 Street
+شارع 168,1.02,1.02,168 Street,residential,0.0,168 Street
+شارع 169,0.258,0.258,169 Street,residential,0.0,169 Street
+شارع 16أ,0.908,0.908,16a Street,residential,0.0,16a Street
+شارع 16ا,0.754,0.816,16a Street,residential,0.0,16a Street
+شارع 16ب,1.008,1.095,16b Street,residential,0.0,16b Street
+شارع 16ج,0.367,0.455,16c Street,residential,0.0,16c Street
+شارع 16د,0.284,0.318,16d Street,residential,0.0,16d Street
+شارع 17,14.836,18.292,17 Street,residential,0.22905027932960895,17 Street
+شارع 170,0.345,0.345,170 Street,residential,0.0,170 Street
+شارع 171,0.266,0.266,171 Street,residential,0.0,171 Street
+شارع 172,0.322,0.322,172 Street,residential,0.0,172 Street
+شارع 174,0.299,0.299,174 Street,residential,0.0,174 Street
+شارع 176,0.53,0.583,176 Street,residential,0.0,176 Street
+شارع 178,0.141,0.141,178 Street,residential,0.0,178 Street
+شارع 17أ,0.473,0.515,17a Street,residential,0.0,17a Street
+شارع 17ا,0.308,0.308,17a Street,residential,0.0,17a Street
+شارع 17ب,0.917,1.039,17b Street,residential,0.0,17b Street
+شارع 17ج,0.53,0.53,17c Street,residential,0.0,17c Street
+شارع 18,15.831,19.231,18 Street,residential,0.3701923076923077,18 Street
+شارع 180,1.089,1.142,180 Street,residential,0.0,180 Street
+شارع 182,0.25,0.25,182 Street,residential,0.0,182 Street
+شارع 184,0.235,0.235,184 Street,residential,0.0,184 Street
+شارع 186,1.403,1.403,186 Street,residential,0.0,186 Street
+شارع 19,14.649,18.162,19 Street,residential,0.24444444444444444,19 Street
+شارع 19 ب,0.381,0.381,19b Street,residential,0.0,19b Street
+شارع 19أ,1.387,1.387,19a Street,residential,0.0,19a Street
+شارع 19ا,0.154,0.154,19a Street,residential,0.0,19a Street
+شارع 19ب,0.978,1.014,19b Street,residential,0.0,19b Street
+شارع 19ج,0.616,0.616,19c Street,residential,0.0,19c Street
+شارع 19د,0.503,0.503,19d Street,residential,0.0,19d Street
+شارع 19هـ,0.207,0.207,19e Street,residential,0.0,19e Street
+شارع 1أ,0.515,0.567,1a Street,residential,0.4,1a Street
+شارع 2,17.26,19.599,2 Street,residential,0.0663265306122449,2 Street
+شارع 2 ديسمبر,2.566,5.132,2nd December Street,primary,0.9365079365079365,2nd December Street
+شارع 20,16.609,18.707,20 Street,residential,0.07142857142857142,20 Street
+شارع 201,1.954,3.908,201 Road,tertiary,1.0,201 Road
+شارع 20ج,0.241,0.26,20c Street,residential,0.0,20c Street
+شارع 21,9.297,10.89,21 Street,residential,0.16923076923076924,21 Street
+شارع 218,0.592,1.184,Street 218,tertiary,1.0,Street 218
+شارع 21أ,0.22,0.362,21a Street,residential,0.0,21a Street
+شارع 21ب,0.741,0.881,21b Street,residential,0.0,21b Street
+شارع 21د,0.275,0.275,21d Street,residential,0.0,21d Street
+شارع 21هـ,0.207,0.207,21e Street,residential,0.0,21e Street
+شارع 22,16.971,20.237,22 Street,residential,0.1834862385321101,22 Street
+شارع 220,0.614,1.227,220 Street,secondary,1.0,220 Street
+شارع 22ا,0.616,0.616,22a Street,residential,0.0,22a Street
+شارع 22ب,1.396,2.563,22b Street,residential,0.0,22b Street
+شارع 22ج,0.672,0.69,22c Street,residential,0.0,22c Street
+شارع 22د,0.11,0.133,22d Street,residential,0.0,22d Street
+شارع 23,16.135,20.388,23 Street,residential,0.3617021276595745,23 Street
+شارع 23أ,0.556,0.625,23a Street,residential,0.0,23a Street
+شارع 24,15.408,19.909,24 Street,residential,0.22018348623853212,24 Street
+شارع 24ج,0.285,0.285,24c Street,residential,0.0,24c Street
+شارع 25,14.549,19.472,25 Street,residential,0.23655913978494625,25 Street
+شارع 25أ,0.343,0.464,25a Street,unclassified,0.0,25a Street
+شارع 25ب,0.656,0.734,25b Street,residential,0.0,25b Street
+شارع 25ج,0.838,0.899,25c Street,residential,0.0,25c Street
+شارع 26,14.301,21.372,26 Street,residential,0.20454545454545456,26 Street
+شارع 26أ,0.231,0.231,26a Street,residential,0.0,26a Street
+شارع 27,10.27,12.767,27 Street,unclassified,0.1968503937007874,27 Street
+شارع 27أ,1.19,1.264,27a Street,residential,0.0,27a Street
+شارع 27ب,0.467,0.532,27b Street,residential,0.0,27b Street
+شارع 28,8.96,9.754,28 Street,residential,0.0,28 Street
+شارع 28أ,0.266,0.323,28a Street,tertiary,1.0,28a Street
+شارع 29,10.877,13.669,29 Street,residential,0.16666666666666666,29 Street
+شارع 29ب,0.19,0.255,29b Street,residential,0.0,29b Street
+شارع 2أ,1.84,1.941,2a Street,residential,0.0,2a Street
+شارع 2ب,1.432,1.52,2b Street,residential,0.0,2b Street
+شارع 2ج,1.394,1.587,2c Street,residential,0.0,2c Street
+شارع 2د,0.005,0.005,2d Street,residential,0.0,2d Street
+شارع 2هـ,0.321,0.321,2e Street,residential,0.0,2e Street
+شارع 3,19.584,22.622,3 Street,residential,0.0752212389380531,3 Street
+شارع 30,9.594,10.88,30 Street,residential,0.28125,30 Street
+شارع 31,10.798,16.368,31 Street,tertiary,0.6287878787878788,31 Street
+شارع 318,0.546,1.091,318 Street,secondary,0.5454545454545454,318 Street
+شارع 31أ,0.075,0.127,31a Street,residential,0.0,31a Street
+شارع 31ا,0.244,0.244,31a Street,residential,0.0,31a Street
+شارع 31ب,0.546,0.612,31b Street,residential,0.0,31b Street
+شارع 31ج,0.294,0.294,31c Street,residential,0.0,31c Street
+شارع 31د,0.407,0.407,31d Street,residential,0.0,31d Street
+شارع 32,8.835,12.548,32 Street,residential,0.4507042253521127,32 Street
+شارع 320,0.644,1.288,320 Street,secondary,1.0,320 Street
+شارع 32ا,0.541,0.541,32a Street,residential,0.0,32a Street
+شارع 32ب,0.338,0.338,32b Street,residential,0.0,32b Street
+شارع 32ج,0.463,0.463,32c Street,residential,0.0,32c Street
+شارع 32د,0.377,0.377,32d Street,residential,0.0,32d Street
+شارع 33,14.559,17.537,33 Street,residential,0.143646408839779,33 Street
+شارع 33ب,0.721,0.786,33b Street,residential,0.0,33b Street
+شارع 34,4.171,4.599,34 Street,residential,0.07142857142857142,34 Street
+شارع 34ا,0.455,0.455,34a Street,residential,0.0,34a Street
+شارع 34ب,0.462,0.462,34b Street,residential,0.0,34b Street
+شارع 34ج,0.341,0.341,34c Street,residential,0.0,34c Street
+شارع 35,11.589,12.663,35 Street,residential,0.04242424242424243,35 Street
+شارع 35b,0.103,0.103,35b Street,residential,0.0,35b Street
+شارع 35ب,1.166,1.193,35b Street,residential,0.0,35b Street
+شارع 36,5.447,5.752,36 Street,unclassified,0.0,36 Street
+شارع 36أ,0.32,0.32,36a Street,residential,0.0,36a Street
+شارع 36ا,0.46,0.46,36a Street,residential,0.0,36a Street
+شارع 36ب,0.698,0.782,36b Street,residential,0.0,36b Street
+شارع 37,17.314,20.045,37 Street,residential,0.22171945701357465,37 Street
+شارع 37هـ,0.681,0.681,37e Street,residential,0.0,37e Street
+شارع 38,7.571,8.81,38 Street,residential,0.2761904761904762,38 Street
+شارع 38ا,0.789,0.89,38a Street,residential,0.0,38a Street
+شارع 39,12.417,16.838,39 Street,residential,0.2644628099173554,39 Street
+شارع 39أ,0.549,0.575,39a Street,residential,0.0,39a Street
+شارع 39ا,0.334,0.334,39a Street,residential,0.0,39a Street
+شارع 39ب,0.728,0.728,39b Street,residential,0.0,39b Street
+شارع 3أ,0.239,0.239,3a Street,residential,0.0,3a Street
+شارع 3ب,0.292,0.292,3b Street,residential,0.0,3b Street
+شارع 3ج,0.653,0.653,3c Street,residential,0.0,3c Street
+شارع 3د,1.052,1.052,3d Street,residential,0.0,3d Street
+شارع 4,20.459,22.768,4 Street,residential,0.0,4 Street
+شارع 40,4.009,4.5,40 Street,residential,0.0784313725490196,40 Street
+شارع 40أ,0.339,0.339,40a Street,residential,0.0,40a Street
+شارع 40ا,0.616,0.616,40a Street,residential,0.0,40a Street
+شارع 40ب,0.523,0.523,40b Street,residential,0.0,40b Street
+شارع 41,9.755,12.044,41 Street,residential,0.34210526315789475,41 Street
+شارع 410,2.76,3.684,410 Street,tertiary,1.0,410 Street
+شارع 42,7.51,8.355,42 Street,unclassified,0.0,42 Street
+شارع 420,1.252,2.504,420 Street,tertiary,1.0,420 Street
+شارع 42أ,0.558,0.558,42a Street,residential,0.0,42a Street
+شارع 42ا,0.338,0.338,42a Street,residential,0.0,42a Street
+شارع 42ب,0.704,0.792,42b Street,residential,0.0,42b Street
+شارع 43,4.732,5.439,43 Street,residential,0.15217391304347827,43 Street
+شارع 430,0.936,1.872,430 Street,secondary,1.0,430 Street
+شارع 44,5.432,5.78,44 Street,tertiary,0.559322033898305,44 Street
+شارع 44ا,0.714,0.744,44a Street,residential,0.0,44a Street
+شارع 44ب,0.465,0.465,44b Street,residential,0.0,44b Street
+شارع 45,5.189,5.672,45 Street,residential,0.0,45 Street
+شارع 45ا,0.343,0.343,45a Street,residential,0.0,45a Street
+شارع 46,4.741,5.56,46 Street,residential,0.2727272727272727,46 Street
+شارع 46ا,0.488,0.488,46a Street,residential,0.0,46a Street
+شارع 46ب,0.464,0.464,46b Street,residential,0.0,46b Street
+شارع 47,11.223,15.249,47 Street,unclassified,0.3238095238095238,47 Street
+شارع 47 ب,0.289,0.289,47 B Street,residential,0.0,47 B Street
+شارع 47ا,0.374,0.374,47a Street,residential,0.0,47a Street
+شارع 47ب,0.335,0.335,47b Street,residential,0.0,47b Street
+شارع 48,3.572,3.737,48 Street,residential,0.0,48 Street
+شارع 48ا,0.583,0.583,48a Street,residential,0.0,48a Street
+شارع 48ب,0.337,0.337,48b Street,residential,0.0,48b Street
+شارع 49,2.85,3.076,49 Street,tertiary,0.5238095238095238,49 Street
+شارع 49ا,0.419,0.419,49a Street,residential,0.0,49a Street
+شارع 49ج,0.339,0.339,49c Street,residential,0.0,49c Street
+شارع 4أ,0.297,0.297,4a Street,residential,0.0,4a Street
+شارع 4ب,0.632,0.694,4b Street,residential,0.0,4b Street
+شارع 5,23.232,30.196,5 Street,residential,0.2807017543859649,5 Street
+شارع 50,5.332,5.663,50 Street,residential,0.0,50 Street
+شارع 51,6.65,9.697,51 Street,tertiary,0.4111111111111111,51 Street
+شارع 511,1.39,2.781,511 Street,tertiary,1.0,511 Street
+شارع 51أ,0.41,0.41,51a Street,residential,0.0,51a Street
+شارع 52,3.443,4.871,52 Street,residential,0.30612244897959184,52 Street
+شارع 53,5.67,6.634,53 Street,residential,0.36065573770491804,53 Street
+شارع 530,0.274,0.274,530 Street,secondary_link,1.0,530 Street
+شارع 531,0.548,0.548,531 Street,unclassified,0.0,531 Street
+شارع 532,0.571,1.141,532 Street,tertiary,1.0,532 Street
+شارع 53أ,0.412,0.412,53a Street,residential,0.0,53a Street
+شارع 54,5.19,5.774,54 Street,residential,0.3220338983050847,54 Street
+شارع 541,1.808,1.862,541 Street,unclassified,0.0,541 Street
+شارع 54ا,0.385,0.385,54a Street,residential,0.0,54a Street
+شارع 55,6.116,7.254,55 Street,tertiary,0.6172839506172839,55 Street
+شارع 55ب,0.446,0.446,Dubai Water Canal 2 Street,residential,0.0,Dubai Water Canal 2 Street
+شارع 56,0.995,1.09,56 Street,residential,0.0,56 Street
+شارع 56ا,0.339,0.339,56a Street,residential,0.0,56a Street
+شارع 56ب,0.208,0.208,56b Street,residential,0.0,56b Street
+شارع 57,5.501,5.771,57 Street,residential,0.0,57 Street
+شارع 58,2.43,2.673,58 Street,residential,0.0,58 Street
+شارع 59,7.011,7.964,59 Street,tertiary,0.5866666666666667,59 Street
+شارع 5أ,0.444,0.444,5a Street,residential,0.0,5a Street
+شارع 6,17.024,21.486,6 Street,residential,0.14354066985645933,6 Street
+شارع 60,2.478,2.565,60 Street,residential,0.0,60 Street
+شارع 61,1.691,1.814,61 Street,residential,0.23809523809523808,61 Street
+شارع 610,0.738,1.476,610 Street,tertiary,1.0,610 Street
+شارع 62,5.283,5.889,62 Street,unclassified,0.20454545454545456,62 Street
+شارع 621,0.875,0.875,621 Street,unclassified,0.0,621 Street
+شارع 624,1.04,1.94,N500 Street,unclassified,0.0,N500 Street
+شارع 625,1.094,1.14,625 Street,unclassified,0.0,625 Street
+شارع 63,4.244,6.861,63 Street,tertiary,0.5,63 Street
+شارع 64,2.245,2.266,64 Street,residential,0.0,64 Street
+شارع 64 ب,0.222,0.222,64 B Street,residential,0.0,64 B Street
+شارع 65,1.975,2.002,65 Street,residential,0.45454545454545453,65 Street
+شارع 66,2.322,3.771,66 Street,tertiary,0.6410256410256411,66 Street
+شارع 67,1.17,1.17,67 Street,residential,0.0,67 Street
+شارع 68,2.801,2.856,68 Street,residential,0.0,68 Street
+شارع 69,0.522,0.522,69 Street,residential,0.0,69 Street
+شارع 6أ,0.456,0.512,6a Street,residential,0.0,6a Street
+شارع 6ب,2.026,2.148,6b Street,residential,0.0,6b Street
+شارع 7,19.546,22.514,7 Street,residential,0.24812030075187969,7 Street
+شارع 70,13.772,23.011,70 Street,tertiary,0.543859649122807,70 Street
+شارع 71,3.769,5.433,71 Street,tertiary,0.5609756097560976,71 Street
+شارع 72,0.767,0.795,72 Street,residential,0.0,72 Street
+شارع 723,0.565,0.695,723 Street,unclassified,0.0,723 Street
+شارع 73,3.9,5.328,73 Street,tertiary,0.8596491228070176,73 Street
+شارع 74,5.194,5.778,74 Street,tertiary,0.7192982456140351,74 Street
+شارع 75,1.117,1.117,75 Street,residential,0.0,75 Street
+شارع 76,0.615,0.658,76 Street,residential,0.0,76 Street
+شارع 77,3.542,4.18,77 Street,unclassified,0.3793103448275862,77 Street
+شارع 78,1.675,2.996,78 Street,tertiary,0.75,78 Street
+شارع 79,2.369,2.657,79 Street,residential,0.0,79 Street
+شارع 7أ,0.473,0.504,7a Street,residential,0.0,7a Street
+شارع 7ب,0.45,0.45,7b Street,residential,0.0,7b Street
+شارع 7ج,0.093,0.093,Street 7c,residential,0.0,Street 7c
+شارع 8,13.201,17.191,8 Street,residential,0.27638190954773867,8 Street
+شارع 80,2.42,2.6,80 Street,residential,0.0,80 Street
+شارع 81,2.917,3.142,81 Street,residential,0.0,81 Street
+شارع 811,1.572,3.144,811 Street,tertiary,1.0,811 Street
+شارع 82,4.278,6.679,82 Street,tertiary,0.5555555555555556,82 Street
+شارع 83,2.601,3.951,83 Street,residential,0.4444444444444444,83 Street
+شارع 84,0.28,0.28,84 Street,residential,0.0,84 Street
+شارع 85,3.651,3.852,85 Street,residential,0.0,85 Street
+شارع 86,4.735,5.7,86 Street,tertiary,0.7368421052631579,86 Street
+شارع 87,0.518,0.518,87 Street,residential,0.0,87 Street
+شارع 88,3.295,5.287,88 Street,tertiary,0.6875,88 Street
+شارع 89,0.925,0.955,89 Street,residential,0.0,89 Street
+شارع 8أ,1.523,1.674,8a Street,residential,0.0,8a Street
+شارع 8ا,0.872,0.935,8a Street,residential,0.0,8a Street
+شارع 8ب,1.378,1.503,8b Street,residential,0.0,8b Street
+شارع 9,18.545,23.894,9 Street,residential,0.3474178403755869,9 Street
+شارع 90,2.677,4.937,90 Street,tertiary,0.6666666666666666,90 Street
+شارع 91,0.724,0.83,91 Street,residential,0.0,91 Street
+شارع 92,1.048,1.106,92 Street,unclassified,0.0,92 Street
+شارع 93,0.595,0.619,93 Street,residential,0.0,93 Street
+شارع 94,0.222,0.222,94 Street,residential,0.0,94 Street
+شارع 95,1.153,1.241,95 Street,residential,0.0,95 Street
+شارع 96,1.487,1.487,96 Street,residential,0.0,96 Street
+شارع 97,0.778,0.814,97 Street,residential,0.0,97 Street
+شارع 98,0.262,0.262,98 Street,residential,0.0,98 Street
+شارع 99,0.458,0.458,99 Street,residential,0.0,99 Street
+شارع 9أ,0.08,0.136,9a Street,residential,0.0,9a Street
+شارع 9ب,1.208,1.322,9b Street,residential,0.0,9b Street
+شارع A7,0.851,0.851,A7 street,residential,0.0,A7 street
+شارع D50,0.317,0.331,D50 Street,residential,0.0,D50 Street
+شارع JBR,0.4,0.708,JBR Road,residential,0.07142857142857142,JBR Road
+شارع آل أنوان - السعفة J,0.852,0.872,Al Anwan - Frond J Street,residential,0.0,Al Anwan - Frond J Street
+شارع آل فارا - السعفة L,1.645,1.667,Al Fara - Frond L Street,residential,0.0,Al Fara - Frond L Street
+شارع آل كنيزي - السعفة H,0.578,0.607,Al Knanezi - Frond H Street,residential,0.0,Al Knanezi - Frond H Street
+شارع آل مكتوم,3.32,6.64,Al Maktoum Street,primary,1.0,Al Maktoum Street
+شارع آيرس,0.056,0.112,Iris Drive,residential,0.0,Iris Drive
+شارع أبراج الميناء,3.437,6.875,Abraj Al Mina Street,secondary,1.0,Abraj Al Mina Street
+شارع أبراج نخيل,4.486,7.071,Abraj Nakheel Street,tertiary,1.0,Abraj Nakheel Street
+شارع أبو هيل,2.994,5.988,Abu Hail Street,secondary,1.0,Abu Hail Street
+شارع أرجواني,0.597,0.666,Lilac Street,residential,0.0,Lilac Street
+شارع أروى 3,0.149,0.299,Arwa Street 3,residential,0.0,Arwa Street 3
+شارع ألفورادا 1,0.017,0.033,Alvorada 1 Avenue,residential,0.0,Alvorada 1 Avenue
+شارع ألفورادا 3,0.018,0.036,Alvorada 3 Way,residential,0.0,Alvorada 3 Way
+شارع أم الشيف,3.146,6.292,Umm Al Sheif Street,secondary,0.8913043478260869,Umm Al Sheif Street
+شارع أم سقيم,13.05,26.101,Umm Suqeim Street,primary,0.9555555555555556,Umm Suqeim Street
+شارع أم عمارة,1.316,2.632,Umm Amara Street,tertiary,1.0,Umm Amara Street
+شارع أنير,0.342,0.404,Anyar Street,residential,0.0,Anyar Street
+شارع أوليفيا 1,0.484,0.484,Oliva Street 1,residential,0.0,Oliva Street 1
+شارع أوليفيا 2,0.108,0.108,Oliva Street 2,residential,0.0,Oliva Street 2
+شارع أوليفيا 3,0.107,0.107,Oliva Street 3,residential,0.0,Oliva Street 3
+شارع أوليفيا 4,0.118,0.118,Oliva Street 4,residential,0.0,Oliva Street 4
+شارع أوليفيا 5,0.516,0.516,Oliva Street 5,residential,0.0,Oliva Street 5
+شارع أوليفيا 6,0.223,0.223,Oliva Street 6,residential,0.0,Oliva Street 6
+شارع إبن بطوطة,4.836,9.671,Ibn Battuta Street,secondary,1.0,Ibn Battuta Street
+شارع إستيلا 1,0.835,0.835,Estella Street 1,residential,0.0,Estella Street 1
+شارع إستيلا 3,0.261,0.261,Estella Street 3,residential,0.0,Estella Street 3
+شارع إستيلا 4,0.357,0.357,Estella Street 4,residential,0.0,Estella Street 4
+شارع إستيلا 5,0.219,0.219,Estella Street 5,residential,0.0,Estella Street 5
+شارع إكسبو,21.433,42.867,Expo Road,trunk,1.0,Expo Road
+شارع إلمريف,0.125,0.17,Elemreef Street,residential,0.0,Elemreef Street
+شارع ا 37,0.133,0.155,37 a street,residential,0.0,37 a street
+شارع ابن سينا,0.489,0.979,Ibn Seena Street,tertiary,1.0,Ibn Seena Street
+شارع اثراء,0.674,1.154,Ithra Street,residential,0.0,Ithra Street
+شارع ازميرالدا 1,0.837,0.837,Esmerelda Street 1,residential,0.0,Esmerelda Street 1
+شارع ازميرالدا 10,0.096,0.096,Esmerelda Street 10,residential,0.0,Esmerelda Street 10
+شارع ازميرالدا 2,0.117,0.117,Esmerelda Street 2,residential,0.0,Esmerelda Street 2
+شارع ازميرالدا 3,0.158,0.177,Esmerelda Street 3,residential,0.0,Esmerelda Street 3
+شارع ازميرالدا 4,0.183,0.208,Esmerelda Street 4,residential,0.0,Esmerelda Street 4
+شارع ازميرالدا 5,0.456,0.456,Esmerelda Street 5,residential,0.0,Esmerelda Street 5
+شارع ازميرالدا 6,0.176,0.176,Esmerelda Street 6,residential,0.0,Esmerelda Street 6
+شارع ازميرالدا 7,0.08,0.08,Esmerelda Street 7,residential,0.0,Esmerelda Street 7
+شارع ازميرالدا 8,0.131,0.131,Esmerelda Street 8,residential,0.0,Esmerelda Street 8
+شارع ازميرالدا 9,0.64,0.64,Esmerelda Street 9,residential,0.0,Esmerelda Street 9
+شارع الأحمديية,0.282,0.564,Al Ahmadiya Street,residential,0.0,Al Ahmadiya Street
+شارع الأزهار,1.017,2.034,Al Azhar Street,tertiary,1.0,Al Azhar Street
+شارع الأسد,0.174,0.315,Al Asad Street,residential,0.0,Al Asad Street
+شارع الأصايل,42.885,84.223,Al Asayel Street,secondary,1.0,Al Asayel Street
+شارع الأعمال,3.273,6.547,Al A'amal Street,tertiary,1.0,Al A'amal Street
+شارع الأفنان,1.225,1.268,Al Afnan Street,tertiary,1.0,Al Afnan Street
+شارع الأوركيد,3.452,6.279,Orchid Street,tertiary,0.8269230769230769,Orchid Street
+شارع الإبداع,1.565,2.725,Al Ebdaa' Street,secondary,0.918918918918919,Al Ebdaa' Street
+شارع الإمارات,68.946,137.893,Emirates Road,motorway,1.0,Emirates Road
+شارع الاثار,0.924,1.848,Al Athar Street,primary,1.0,Al Athar Street
+شارع الادهم,1.371,2.741,Al Adham Street,unclassified,0.0,Al Adham Street
+شارع الاسبيج,0.169,0.337,Al Esbij Street,unclassified,0.0,Al Esbij Street
+شارع الاستاد,0.08,0.08,Al Estaad Street,residential,0.0,Al Estaad Street
+شارع الاليس,2.253,4.506,Al Yalayis Street,unclassified,0.16666666666666666,Al Yalayis Street
+شارع الانجاز,1.565,3.016,Al Enjaaz Street,tertiary,0.9743589743589743,Al Enjaaz Street
+شارع البانوش,0.285,0.313,Al Banoosh Street,residential,0.0,Al Banoosh Street
+شارع البحيرة,0.953,1.011,Lake Drive,residential,0.0,Lake Drive
+شارع البدر,0.163,0.163,Al Bader Street,residential,0.0,Al Bader Street
+شارع البدع,5.215,10.43,Al Badaa' Street,secondary,1.0,Al Badaa' Street
+شارع البراحة,1.119,2.239,Al Baraha Street,tertiary,1.0,Al Baraha Street
+شارع البرج,0.305,0.609,Al Borj Street,tertiary,0.5714285714285714,Al Borj Street
+شارع البرحي - السعفة D,0.021,0.039,Al Barhi - Frond D Street,residential,0.0,Al Barhi - Frond D Street
+شارع البرشاء 1,2.52,5.041,Al Barsha 1 Street,tertiary,1.0,Al Barsha 1 Street
+شارع البرشاء 2,2.826,5.652,Al Barsha 2 Street,tertiary,1.0,Al Barsha 2 Street
+شارع البروج,1.771,3.541,Al Burooj Street,tertiary,0.6666666666666666,Al Burooj Street
+شارع البري,0.165,0.185,Al Barry Street,residential,0.0,Al Barry Street
+شارع البشين,0.473,0.502,Al Besheen Street,residential,0.0,Al Besheen Street
+شارع البغلة,0.474,0.533,Al Baghla Street,residential,0.0,Al Baghla Street
+شارع البقارة,0.877,1.753,Al Bagaara Street,tertiary,1.0,Al Bagaara Street
+شارع البلدة,0.173,0.197,Al Balda Street,residential,0.0,Al Balda Street
+شارع البلدية القديم,0.063,0.125,Old Baladiya Street,residential,0.0,Old Baladiya Street
+شارع البلولة,0.338,0.402,Al Baloulah Street,residential,0.0,Al Baloulah Street
+شارع البوابة 9,0.441,0.882,Gate 9 Street,tertiary,1.0,Gate 9 Street
+شارع البورصة,0.442,0.883,Al Boursa Street,tertiary,1.0,Al Boursa Street
+شارع البوصي,0.167,0.335,Al Boussi Street,residential,0.0,Al Boussi Street
+شارع البوم,0.776,0.799,Al Boom Street,tertiary,1.0,Al Boom Street
+شارع البومان - السعفة E,0.034,0.069,Al Bumaan - Frond E Street,residential,0.0,Al Bumaan - Frond E Street
+شارع البومية,0.47,0.47,Al Boomiya Street,residential,0.0,Al Boomiya Street
+شارع البوورة,0.37,0.37,Al Bawoura Street,residential,0.0,Al Bawoura Street
+شارع البي,0.353,0.383,Albay Street,residential,0.0,Albay Street
+شارع البيتا,0.205,0.252,Al Beeta Street,residential,0.0,Al Beeta Street
+شارع البيتل,1.946,2.008,Al Beteel Street,tertiary,1.0,Al Beteel Street
+شارع البيلي,0.527,0.576,Al Bailee Street,tertiary,1.0,Al Bailee Street
+شارع التابع,0.436,0.529,Al Taabea' Street,tertiary,1.0,Al Taabea' Street
+شارع التباب,0.331,0.397,Al Tabbab Street,residential,0.0,Al Tabbab Street
+شارع التلاي,0.715,0.715,Al Talay Street,residential,0.0,Al Talay Street
+شارع الثاني من ديسمبر,0.08,0.159,,primary,1.0,شارع الثاني من ديسمبر
+شارع الثبر,0.228,0.25,Al Thaber Street,residential,0.0,Al Thaber Street
+شارع الثمام,1.632,3.264,Al Thammam Street,unclassified,0.0,Al Thammam Street
+شارع الثمانين,0.073,0.146,Al Thamaneen Street,residential,0.0,Al Thamaneen Street
+شارع الثنية,2.411,4.699,Al Thanya Street,secondary,0.9016393442622951,Al Thanya Street
+شارع الثويمة,2.021,4.042,Al Thowima Street,tertiary,1.0,Al Thowima Street
+شارع الجاردنز,0.006,0.013,Gardens Boulevard,secondary,1.0,Gardens Boulevard
+شارع الجافلية 1,1.329,2.659,Al jafiliya 1 Street,tertiary,1.0,Al jafiliya 1 Street
+شارع الجافلية 2,0.342,0.684,Al Jafiliya 2 Street,tertiary,1.0,Al Jafiliya 2 Street
+شارع الجالبوت,0.589,0.646,Al Jalboot Street,residential,0.0,Al Jalboot Street
+شارع الجالي,0.974,1.005,Al Jali Street,residential,0.0,Al Jali Street
+شارع الجاليريا,0.918,1.836,The Galleries Road,residential,0.0,The Galleries Road
+شارع الجبهة,0.14,0.14,Al Jabha Street,residential,0.0,Al Jabha Street
+شارع الجداف,2.923,3.485,Al Jadaf Street,tertiary,1.0,Al Jadaf Street
+شارع الجدوم,0.347,0.412,Al Jaydoom Street,residential,0.0,Al Jaydoom Street
+شارع الجدي,0.416,0.833,Al Jaddi Street,unclassified,0.0,Al Jaddi Street
+شارع الجرانيت 3,0.635,1.269,Granite 3 Street,tertiary,1.0,Granite 3 Street
+شارع الجزائر,10.329,20.659,Algeria Street,secondary,1.0,Algeria Street
+شارع الجزيرة,0.949,1.697,Al Jazeera Street,tertiary,0.68,Al Jazeera Street
+شارع الجمايل,10.156,15.437,Al Jamayel Street,primary_link,1.0,Al Jamayel Street
+شارع الجوزاء,0.069,0.138,Al Jowzaa' Street,residential,0.0,Al Jowzaa' Street
+شارع الجير,0.122,0.245,Al Jeer Drive,tertiary,1.0,Al Jeer Drive
+شارع الجيش,0.173,0.173,Al Jesh Street,residential,0.0,Al Jesh Street
+شارع الحارث,0.416,0.479,Al Harth Street,residential,0.0,Al Harth Street
+شارع الحبل,0.203,0.247,Al Habel Street,residential,0.0,Al Habel Street
+شارع الحبوب,0.69,0.734,Al Hubob Street,residential,0.0,Al Hubob Street
+شارع الحد,0.679,0.759,Al Hadd Street,residential,0.0,Al Hadd Street
+شارع الحدائق,2.938,4.399,Al Hadaeq St,tertiary,1.0,Al Hadaeq St
+شارع الحديقة,0.589,1.178,Al Hadiqa Street,primary,1.0,Al Hadiqa Street
+شارع الحرمل,1.28,2.56,Al Harmull Street,tertiary,1.0,Al Harmull Street
+شارع الحزامات,0.569,0.626,Al Hizamat Street,residential,0.0,Al Hizamat Street
+شارع الحسابي,0.493,0.986,Al Hassabi Street,residential,0.0,Al Hassabi Street
+شارع الحصاة,12.242,24.483,Al Hesah Street,primary,1.0,Al Hesah Street
+شارع الحصة,0.498,0.498,Al Hasah Street,residential,0.0,Al Hasah Street
+شارع الحصن,0.192,0.383,Al Hisn Street,residential,0.0,Al Hisn Street
+شارع الحضيبة,1.129,1.562,Al Hudaiba Street,tertiary,0.7037037037037037,Al Hudaiba Street
+شارع الحمرا,0.607,0.607,Al Hamra Street,residential,0.0,Al Hamra Street
+شارع الحمرية,1.811,1.919,Al Hamriyah Street,residential,0.07692307692307693,Al Hamriyah Street
+شارع الحملة,0.204,0.228,Al Hamlah Street,residential,0.0,Al Hamlah Street
+شارع الحمور,0.578,0.578,Al Hamoor Street,residential,0.0,Al Hamoor Street
+شارع الحياب,0.283,0.304,Al Heyaab Street,residential,0.0,Al Heyaab Street
+شارع الحيبة,0.958,0.958,Al Heeba Street,residential,0.0,Al Heeba Street
+شارع الحيمر,0.129,0.162,Al Ahaimer Street,residential,0.0,Al Ahaimer Street
+شارع الخالص - السعفة ب,1.51,1.539,Al Khalas - Frond B Street,residential,0.0,Al Khalas - Frond B Street
+شارع الخانة,1.165,1.165,Al Khana Street,residential,0.0,Al Khana Street
+شارع الخانه,0.162,0.162,Al Khana Street,residential,0.0,Al Khana Street
+شارع الخب,0.681,0.681,Al Khub Street,residential,0.0,Al Khub Street
+شارع الخرطوم,4.515,9.029,Khartoum Street,secondary,1.0,Khartoum Street
+شارع الخريف 1,0.558,0.607,Al Khareef 1 Street,residential,0.0,Al Khareef 1 Street
+شارع الخريف 2,0.442,0.493,Al Khareef 2 Street,residential,0.0,Al Khareef 2 Street
+شارع الخزامى,0.454,0.454,Lavender Street,residential,0.0,Lavender Street
+شارع الخزمية,0.079,0.138,Al Khazmeya Street,residential,0.0,Al Khazmeya Street
+شارع الخضراء,0.127,0.141,Al Khadra Street,residential,0.0,Al Khadra Street
+شارع الخلخال,0.28,0.447,Al Khalkhal Street,unclassified,0.0,Al Khalkhal Street
+شارع الخليج,9.767,19.533,Al Khaleej Street,primary,0.9242424242424242,Al Khaleej Street
+شارع الخليج التجاري 1,0.887,1.775,Al Khaleej Al Tejari 1 Street,secondary,1.0,Al Khaleej Al Tejari 1 Street
+شارع الخليج التجاري 2,0.13,0.259,Al Khaleej Al Tejari 2 Street,tertiary,1.0,Al Khaleej Al Tejari 2 Street
+شارع الخماري,1.22,1.22,Khaamari Street,residential,0.0,Khaamari Street
+شارع الخميلة,3.776,7.228,Al Khamila Street,secondary,1.0,Al Khamila Street
+شارع الخوانيج,4.512,9.023,Al Khawaneej Road,trunk,1.0,Al Khawaneej Road
+شارع الخواهر,0.309,0.328,Al Khwaher Street,residential,0.0,Al Khwaher Street
+شارع الخور,1.022,2.043,Al Khor Street,secondary,0.875,Al Khor Street
+شارع الخياي,0.548,1.095,Al Khayay Street,secondary,0.75,Al Khayay Street
+شارع الخيساب - السعفة K,0.026,0.048,Al Khisab - Frond K Street,residential,0.0,Al Khisab - Frond K Street
+شارع الخيل الأول,35.423,67.547,First Al Khail Street,secondary,1.0,First Al Khail Street
+شارع الخيل الاول,1.639,1.639,,secondary,1.0,شارع الخيل الاول
+شارع الخين,0.242,0.242,Al Khin Street,residential,0.0,Al Khin Street
+شارع الدار البيضاء,1.049,2.098,Casablanca Street,primary,1.0,Casablanca Street
+شارع الداسي,0.446,0.507,Al Dassi Street,residential,0.0,Al Dassi Street
+شارع الدامين,0.079,0.079,Al Damin Street,residential,0.0,Al Damin Street
+شارع الدانة,0.446,0.446,Al Dana Street,residential,0.0,Al Dana Street
+شارع الدرار,1.281,1.902,Al Dorar Street,residential,0.0,Al Dorar Street
+شارع الدرر,0.035,0.07,Al Dorar Street,residential,0.0,Al Dorar Street
+شارع الدرميت,1.052,1.246,Al Darmeet Street,residential,0.0,Al Darmeet Street
+شارع الدرور,0.207,0.207,Al Droor Street,residential,0.0,Al Droor Street
+شارع الدستور,0.74,0.74,Al Dustoor Street,residential,0.0,Al Dustoor Street
+شارع الدفرة,0.143,0.143,Al Daffrah Street,residential,0.0,Al Daffrah Street
+شارع الدقل,0.205,0.41,Al Degal street,residential,0.0,Al Degal street
+شارع الدلو,0.305,0.402,Al Dalow Street,residential,0.0,Al Dalow Street
+شارع الدنقه,0.068,0.135,Al Dangah Street,residential,0.0,Al Dangah Street
+شارع الدوباية,0.135,0.16,Al Dobaya Street,residential,0.0,Al Dobaya Street
+شارع الدوم,1.239,1.292,Al Doom Street,residential,0.0,Al Doom Street
+شارع الذراع,0.219,0.219,Al Theraa' Street,residential,0.0,Al Theraa' Street
+شارع الرئيسي,0.431,0.491,Al Mail Street,residential,0.0,Al Mail Street
+شارع الراجي,0.663,0.696,Al Raaji Street,residential,0.0,Al Raaji Street
+شارع الرادي,0.467,0.467,Al Raddi Street,residential,0.0,Al Raddi Street
+شارع الرازي,0.754,1.439,Al Raazi Street,tertiary,1.0,Al Raazi Street
+شارع الراعبي 3,2.181,3.253,Al Raa'bee 3 Street,tertiary,0.9,Al Raa'bee 3 Street
+شارع الرامث,0.476,0.952,Al Ramth Street,residential,0.09090909090909091,Al Ramth Street
+شارع الراية,0.556,1.111,Al Raya Street,residential,0.0,Al Raya Street
+شارع الرباط,10.268,19.93,Al Rebat Street,motorway,1.0,Al Rebat Street
+شارع الربش,0.078,0.128,Al Rabsh Street,residential,0.0,Al Rabsh Street
+شارع الربيع,1.889,3.009,Al Rabeea Street,secondary,0.9473684210526315,Al Rabeea Street
+شارع الربيع 1,0.742,0.788,Al Rabeea' 1 Street,residential,0.0,Al Rabeea' 1 Street
+شارع الربيع 2,0.789,0.856,Al Rabee'a 2 Street,residential,0.0,Al Rabee'a 2 Street
+شارع الرجيب,0.715,0.715,Al Rejeeb Street,residential,0.0,Al Rejeeb Street
+شارع الرشا,0.392,0.44,Al Rasha Street,residential,0.0,Al Rasha Street
+شارع الرشيد,4.523,9.046,Al Rasheed Street,secondary,1.0,Al Rasheed Street
+شارع الرضيف,0.078,0.078,Al Redheef Street,residential,0.0,Al Redheef Street
+شارع الرفاع,0.223,0.446,Al Raffa Street,unclassified,0.0,Al Raffa Street
+شارع الرقاي,0.659,0.729,Al Ragay Street,residential,0.0,Al Ragay Street
+شارع الرقاية,0.184,0.367,Al Ragaayeh Street,residential,0.0,Al Ragaayeh Street
+شارع الرقة,1.491,2.801,Al Rigga Street,tertiary,1.0,Al Rigga Street
+شارع الرقعة,0.25,0.307,Al Riga'a Street,residential,0.0,Al Riga'a Street
+شارع الرمث,1.629,3.259,Al Ramth Street,unclassified,0.0,Al Ramth Street
+شارع الرمية,0.311,0.373,Al Rumiah Street,residential,0.0,Al Rumiah Street
+شارع الرنده,0.256,0.256,Al Rundah Street,residential,0.0,Al Rundah Street
+شارع الروضة,0.31,0.619,Al Rawdha Street,residential,0.0,Al Rawdha Street
+شارع الروفود,0.654,0.674,Al Rofood Street,residential,0.0,Al Rofood Street
+شارع الرولة,1.074,1.14,Al Rolla Street,residential,0.0,Al Rolla Street
+شارع الروية,3.956,7.913,,secondary,1.0,شارع الروية
+شارع الرياض,2.725,5.45,Riyadh Street,secondary,1.0,Riyadh Street
+شارع الريحة,0.073,0.146,Al Raiha Street,residential,0.0,Al Raiha Street
+شارع الريم,1.467,2.933,Al Reem Street,tertiary,1.0,Al Reem Street
+شارع الزبيدي,1.079,1.079,Al Zubaidi Street,residential,0.0,Al Zubaidi Street
+شارع الزمرد,0.642,1.285,Al Zumorrod Street,tertiary,1.0,Al Zumorrod Street
+شارع الزهراء,0.409,0.434,Al Zahra Street,residential,0.0,Al Zahra Street
+شارع الزهراوى,1.36,2.392,Al Zahrawi Street,secondary,1.0,Al Zahrawi Street
+شارع الزَّلاَّلة,0.702,0.702,Az Zallalah Street,tertiary,1.0,Az Zallalah Street
+شارع الساجي,1.137,1.153,Al Sagi Street,residential,0.0,Al Sagi Street
+شارع السبط,0.644,1.288,Al Sabt Street,tertiary,1.0,Al Sabt Street
+شارع السبع,0.536,0.88,Al Seba Street,residential,0.0,Al Seba Street
+شارع الستمي,0.248,0.496,Al Sitmi Street,secondary,1.0,Al Sitmi Street
+شارع السجل,0.079,0.079,Al Sejil Street,residential,0.0,Al Sejil Street
+شارع السرايات,3.862,7.724,Al Sarayat Street,secondary,1.0,Al Sarayat Street
+شارع السردال,0.079,0.079,Al Serdaal Street,residential,0.0,Al Serdaal Street
+شارع السطوة,5.0,9.931,Al Satwa Road,secondary,0.8085106382978723,Al Satwa Road
+شارع السعادة,0.812,1.624,Happiness Street,residential,0.0,Happiness Street
+شارع السفينه,0.603,0.645,Al Safeena Street,tertiary,1.0,Al Safeena Street
+شارع السكان,0.343,0.414,Al Sikkan Street,residential,0.0,Al Sikkan Street
+شارع السكتلي,0.112,0.112,Al Sekatli Street,residential,0.0,Al Sekatli Street
+شارع السكوني,0.687,0.737,Al Skooni Street,residential,0.0,Al Skooni Street
+شارع السلاج - السعفة P,1.355,1.374,Al Sullaj - Frond P Street,residential,0.0,Al Sullaj - Frond P Street
+شارع السلام,1.407,2.656,Al Salam Street,tertiary,0.6521739130434783,Al Salam Street
+شارع السماك,1.219,2.438,Al Simmak Street,tertiary,0.7272727272727273,Al Simmak Street
+شارع السمعة,0.739,0.8,Al Sama'a Street,residential,0.0,Al Sama'a Street
+شارع السمك,0.079,0.079,Al Samak Street,residential,0.0,Al Samak Street
+شارع السن,0.409,0.409,Al Senn Street,residential,0.0,Al Senn Street
+شارع السنابل,0.12,0.228,Al Sanabel Street,residential,0.0,Al Sanabel Street
+شارع السنبلة,0.193,0.385,Al Sunbolah Street,unclassified,0.0,Al Sunbolah Street
+شارع السنبوك,0.693,0.758,Al Sanbook Street,residential,0.0,Al Sanbook Street
+شارع السنيار,1.816,1.816,Al Sinyar Street,tertiary,1.0,Al Sinyar Street
+شارع السهل,1.101,1.579,Al Sahel Street,secondary,1.0,Al Sahel Street
+شارع السهول,3.174,6.347,Al Sohool Street,secondary,0.9230769230769231,Al Sohool Street
+شارع السور,0.277,0.555,Al Soor Street,tertiary,1.0,Al Soor Street
+شارع السوق,0.139,0.277,Al Suq Street,residential,0.0,Al Suq Street
+شارع السوق الكبير,0.282,0.563,Al Souk Al Kabeer Street,residential,0.0,Al Souk Al Kabeer Street
+شارع السون,0.261,0.279,Al Soon Street,residential,0.0,Al Soon Street
+شارع السياحي,0.535,0.535,Al Seyahi Street,unclassified,0.0,Al Seyahi Street
+شارع السيافي,0.079,0.079,Al Siaafi Street,residential,0.0,Al Siaafi Street
+شارع السيب,0.079,0.079,Al Seeb Street,residential,0.0,Al Seeb Street
+شارع السيداف 1,1.771,3.53,Al Seedaf 1 Street,tertiary,0.7209302325581395,Al Seedaf 1 Street
+شارع السيداف 2,0.683,0.928,Al Seedaf 2 Street,residential,0.0,Al Seedaf 2 Street
+شارع السيدان,0.312,0.355,Al Seedaan Street,residential,0.0,Al Seedaan Street
+شارع السيرام,0.686,0.743,Al Seram Street,residential,0.0,Al Seram Street
+شارع السيف,3.043,5.608,Al Seef Street,tertiary,0.8604651162790697,Al Seef Street
+شارع السيف 1,0.027,0.053,Al Saef 1 Street,residential,0.0,Al Saef 1 Street
+شارع السيف 2,0.13,0.18,Al Saef 2 Street,residential,0.0,Al Saef 2 Street
+شارع السيف ١,0.075,0.097,Al Saef 1 Street,residential,0.0,Al Saef 1 Street
+شارع السيورة,0.816,1.49,Al Sayorah Street,residential,0.0,Al Sayorah Street
+شارع الشاحوف,0.612,0.612,Al Shahoof Street,residential,0.5,Al Shahoof Street
+شارع الشارقة الدائري,2.237,4.474,Sharjah Ring Road,motorway,1.0,Sharjah Ring Road
+شارع الشاشه,0.636,0.663,Al Shasha Street,residential,0.0,Al Shasha Street
+شارع الشراع,0.376,0.376,Al Sheera Street,residential,0.0,Al Sheera Street
+شارع الشرطة,0.551,1.013,Al Shorta Street,residential,0.06666666666666667,Al Shorta Street
+شارع الشرطة 1,0.3,0.3,,residential,0.0,شارع الشرطة 1
+شارع الشرطة 2,1.065,1.065,,residential,0.0,شارع الشرطة 2
+شارع الشرطين,0.445,0.445,Al Sharteen Street,residential,0.0,Al Sharteen Street
+شارع الشعر,0.168,0.183,Al Hair Street,residential,0.0,Al Hair Street
+شارع الشعري,1.04,1.04,Al Shaari Street,residential,0.0,Al Shaari Street
+شارع الشمس,0.895,1.789,Al Shams Road,tertiary,1.0,Al Shams Road
+شارع الشمندي,0.315,0.315,Al Shemandi Street,residential,0.0,Al Shemandi Street
+شارع الشناص,0.498,0.817,Al Shnas Street,unclassified,0.4117647058823529,Al Shnas Street
+شارع الشواري,0.447,0.505,Al Shawari Street,residential,0.0,Al Shawari Street
+شارع الشوعي,0.345,0.378,Al Sho'ee street,residential,0.0,Al Sho'ee street
+شارع الشيخ خليفة بن زايد,4.876,9.753,Sheikh Khalifa Bin Zayed Street,primary,1.0,Sheikh Khalifa Bin Zayed Street
+شارع الشيخ راشد,13.405,26.81,Sheikh Rashid Road,primary,1.0,Sheikh Rashid Road
+شارع الشيخ زايد,59.216,114.058,Sheikh Zayed Road (south),motorway,0.9090909090909091,Sheikh Zayed Road (south)
+شارع الشيخ زايد بن حمدان آل نهيان,51.849,103.698,Sheikh Zayed bin Hamdan Al Nahyan Street,primary,1.0,Sheikh Zayed bin Hamdan Al Nahyan Street
+شارع الشيخ صباح الأحمد الجابر الصباح,3.964,7.87,Sheikh Sabah Al Ahmad Al Jaber Al Sabah Street,secondary,1.0,Sheikh Sabah Al Ahmad Al Jaber Al Sabah Street
+شارع الشيخ محمد بن راشد,3.539,7.078,Sheikh Mohammed bin Rashid Boulevard,primary,1.0,Sheikh Mohammed bin Rashid Boulevard
+شارع الشيخ محمد بن زايد,63.731,127.462,Sheikh Mohammed Bin Zayed Road,motorway,1.0,Sheikh Mohammed Bin Zayed Road
+شارع الشيخ مكتوم بن راشد,0.467,0.934,Sheikh Maktoum Bin Rashid Street,motorway,1.0,Sheikh Maktoum Bin Rashid Street
+شارع الشيشي - السعفة G,0.965,0.984,Al Shishi - Frond G Street,residential,0.0,Al Shishi - Frond G Street
+شارع الصافي,0.826,0.826,Al Safee Street,residential,0.0,Al Safee Street
+شارع الصاقول,0.786,0.821,Al Saqool Street,residential,0.0,Al Saqool Street
+شارع الصرفه,0.654,1.307,Al Sarfa Street,tertiary,1.0,Al Sarfa Street
+شارع الصفا,1.789,3.577,Al Safa Street,primary,1.0,Al Safa Street
+شارع الصفاوي - السعفة O,1.475,1.495,Al Safawi - Frond O Street,residential,0.0,Al Safawi - Frond O Street
+شارع الصكوك,0.406,0.811,Al Sukook Street,tertiary,1.0,Al Sukook Street
+شارع الصويب,1.161,1.888,Elemreef Street,residential,0.0,Elemreef Street
+شارع الضالع,0.148,0.172,Al Daal Street,residential,0.0,Al Daal Street
+شارع الضغاية,0.152,0.304,Al Daghaya Street,residential,0.0,Al Daghaya Street
+شارع الطارس,0.431,0.534,Al Tarres Street,residential,0.0,Al Tarres Street
+شارع الطارق,0.186,0.186,Al Tareq Road,residential,0.0,Al Tareq Road
+شارع الطالع,0.384,0.396,Al Taala' Street,residential,0.0,Al Taala' Street
+شارع الطباع 2,0.214,0.406,Al Tabee'a 2 Street,tertiary,1.0,Al Tabee'a 2 Street
+شارع الطبلة,0.137,0.275,Al Tabla Street,secondary,1.0,Al Tabla Street
+شارع الطراد,0.345,0.42,Al Tarad Street,residential,0.0,Al Tarad Street
+شارع الطرفه,0.643,0.688,Al Tarffah Street,residential,0.0,Al Tarffah Street
+شارع الطواش,0.919,0.954,Al Tawaash Street,residential,0.0,Al Tawaash Street
+شارع الطياري,0.238,0.238,Al Tayari Street,residential,0.0,Al Tayari Street
+شارع الطيف,1.1,2.201,Al Taif Road,tertiary,1.0,Al Taif Road
+شارع الظبي 1,0.199,0.397,Al Dhabi 1 Street,tertiary,1.0,Al Dhabi 1 Street
+شارع الظبي 2,0.108,0.215,Al Dhabi 2 Street,tertiary,1.0,Al Dhabi 2 Street
+شارع العالي,0.772,0.772,A'ali Street,residential,0.0,A'ali Street
+شارع العايعي,0.689,0.747,Al A'yay Street,residential,0.0,Al A'yay Street
+شارع العباري,0.655,0.684,Al Abaari Street,residential,0.0,Al Abaari Street
+شارع العبرة,0.066,0.132,Al Abra Street,residential,0.0,Al Abra Street
+شارع العبره,0.834,0.86,Al Abrah Street,residential,0.0,Al Abrah Street
+شارع العراء,0.221,0.291,Al A'thra' Street,residential,0.0,Al A'thra' Street
+شارع العروبة,0.781,1.563,Al Urouba Road,secondary,1.0,Al Urouba Road
+شارع العشار,0.518,0.545,Al Oshaar Street,residential,0.0,Al Oshaar Street
+شارع العقرب,0.204,0.204,Al Aqurab Street,unclassified,0.0,Al Aqurab Street
+شارع العلم,0.453,0.906,AL Alam Street,secondary,1.0,AL Alam Street
+شارع العمردي,10.026,20.052,Al Amardi Street,primary,1.0,Al Amardi Street
+شارع العملات,0.544,1.088,Al Omlaat Street,tertiary,1.0,Al Omlaat Street
+شارع العملة,0.061,0.061,Al Aamlah Street,residential,0.0,Al Aamlah Street
+شارع العهود,1.585,3.17,Al Ohood Street,tertiary,1.0,Al Ohood Street
+شارع العوير,13.193,26.385,Al Awir Road,trunk,1.0,Al Awir Road
+شارع الغادوف,0.181,0.362,Al Gaadoof Street,residential,0.0,Al Gaadoof Street
+شارع الغاله,0.102,0.124,Al Ghala Street,residential,0.0,Al Ghala Street
+شارع الغبيبة,0.612,1.224,Al Ghubaiba Street,tertiary,1.0,Al Ghubaiba Street
+شارع الغرافة,0.081,0.081,Al Garffa Street,residential,0.0,Al Garffa Street
+شارع الغربى,0.716,1.274,Al Gharbi Street,residential,0.05,Al Gharbi Street
+شارع الغريبي,0.162,0.185,Al Graibi Street,residential,0.0,Al Graibi Street
+شارع الغفر,0.329,0.329,Al Ghafar Street,residential,0.0,Al Ghafar Street
+شارع الغفلة,0.328,0.392,Al Gaflah Street,residential,0.0,Al Gaflah Street
+شارع الغلان,0.288,0.302,Al Ghelaan Street,residential,0.0,Al Ghelaan Street
+شارع الغيص,0.69,0.69,Al Ghais Street,residential,0.0,Al Ghais Street
+شارع الفالح,0.475,0.818,Al Falea Street,residential,0.0,Al Falea Street
+شارع الفامنة,0.653,0.711,Al Famna Street,residential,0.0,Al Famna Street
+شارع الفرد - السعفة A,1.399,1.416,Al Fardh - Frond A Street,residential,0.0,Al Fardh - Frond A Street
+شارع الفرسان,2.188,4.376,,tertiary,1.0,شارع الفرسان
+شارع الفرقد,0.368,0.539,Al Farqad Street,unclassified,0.0,Al Farqad Street
+شارع الفرمن,0.215,0.215,Al Ferman Street,residential,0.0,Al Ferman Street
+شارع الفصول,1.85,3.701,Al Fosool Street,tertiary,1.0,Al Fosool Street
+شارع الفل,0.095,0.139,Al Ful Street,residential,0.0,Al Ful Street
+شارع الفلج,0.045,0.091,Al Falaj Street,residential,0.0,Al Falaj Street
+شارع الفلس,0.219,0.271,Al Fils Street,residential,0.0,Al Fils Street
+شارع الفلك,2.699,5.397,Al Falak Street,tertiary,1.0,Al Falak Street
+شارع الفنطاس,0.371,0.394,Al Fintaas Street,residential,0.0,Al Fintaas Street
+شارع الفهيدي,0.441,0.882,Al Fahidi Street,tertiary,1.0,Al Fahidi Street
+شارع الفي,3.838,5.104,Al Fay Road,tertiary,1.0,Al Fay Road
+شارع القارب,0.245,0.269,Al Qaarib Street,residential,0.0,Al Qaarib Street
+شارع القاهرة,1.178,2.355,Cairo Street,primary,1.0,Cairo Street
+شارع القبة,0.347,0.414,Al Qubba Street,residential,0.0,Al Qubba Street
+شارع القدس,7.116,14.233,Al Quds Street,secondary,1.0,Al Quds Street
+شارع القرش,0.217,0.217,Al Qersh Street,residential,0.0,Al Qersh Street
+شارع القماش,0.449,0.449,Al Qumash Street,residential,0.0,Al Qumash Street
+شارع القوز 1,1.231,1.617,Al Qouz 1 Street,residential,0.0,Al Qouz 1 Street
+شارع القيرب,0.774,0.774,Al Qeirab Street,residential,0.0,Al Qeirab Street
+شارع القيطان,0.25,0.303,Al Geettan Street,residential,0.0,Al Geettan Street
+شارع الكانه,0.219,0.279,Al Kanah Street,residential,0.0,Al Kanah Street
+شارع الكرامة,1.053,2.107,Al karama Street,residential,0.0,Al karama Street
+شارع الكلفات,0.226,0.226,Al Kelfat Street,residential,0.0,Al Kelfat Street
+شارع الكهرمان 1,0.463,0.666,Al Kahrman 1 Street,unclassified,0.0,Al Kahrman 1 Street
+شارع الكهرمان 2,0.486,0.632,Al Kahrman 2 Street,unclassified,0.0,Al Kahrman 2 Street
+شارع الكهرمان 4,0.316,0.36,Al Kahrman 4 Street,unclassified,0.0,Al Kahrman 4 Street
+شارع الكواهر,0.517,0.517,Al Kwaaher Street,residential,0.0,Al Kwaaher Street
+شارع الكوتية,0.331,0.352,Al Kooteia Street,tertiary,1.0,Al Kooteia Street
+شارع الكورنيش,0.274,0.549,Al Corniche Street,secondary,1.0,Al Corniche Street
+شارع الكوس,0.366,0.366,Al Koss Street,residential,0.0,Al Koss Street
+شارع الكوفر,0.609,0.609,Al Koufar Street,residential,0.0,Al Koufar Street
+شارع الكوكب,0.391,0.507,Al Kawkab Street,unclassified,0.0,Al Kawkab Street
+شارع الكويت,2.536,5.072,Kuwait Street,secondary,1.0,Kuwait Street
+شارع الكيت,0.448,0.519,Al Kait Street,residential,0.0,Al Kait Street
+شارع اللؤلو,0.836,0.836,Al Lu'lu Street,residential,0.0,Al Lu'lu Street
+شارع الليان,0.497,0.497,Al Leyiaan Street,residential,0.0,Al Leyiaan Street
+شارع المادة,0.567,0.616,Al Madda Street,residential,0.0,Al Madda Street
+شارع المارية,0.173,0.247,Al Marya Street,unclassified,0.0,Al Marya Street
+شارع الماشوه,0.516,0.516,Al Mashowa Street,residential,0.0,Al Mashowa Street
+شارع الماصر,0.788,0.838,Al Masser Street,residential,0.0,Al Masser Street
+شارع المجدمي,1.137,1.206,Al Mejadmi Street,residential,0.0,Al Mejadmi Street
+شارع المجرات,0.106,0.106,Al Magarrat Street,unclassified,0.0,Al Magarrat Street
+شارع المجرة,0.282,0.563,Al Majarrah Street,unclassified,0.0,Al Majarrah Street
+شارع المجلس,1.482,2.552,Al Majlis Street,primary,1.0,Al Majlis Street
+شارع المحار,0.078,0.078,Al Mehaar Street,residential,0.0,Al Mehaar Street
+شارع المحمل,0.562,1.03,Al Mehemal Street,tertiary,1.0,Al Mehemal Street
+شارع المدار,0.674,1.265,Al Madaar Street,residential,0.3333333333333333,Al Madaar Street
+شارع المدرسة,0.388,0.777,School Street,residential,0.0,School Street
+شارع المدينة,1.083,2.165,Al Madina Street,residential,0.0,Al Madina Street
+شارع المدينة العالمية 1,2.802,5.605,International City 1 Street,tertiary,1.0,International City 1 Street
+شارع المدينة القديمة,0.294,0.589,The Old Town Avenue,tertiary,1.0,The Old Town Avenue
+شارع المرابع,4.675,9.351,Al Marabea' Street,secondary,1.0,Al Marabea' Street
+شارع المرتعشة,0.176,0.26,Al Murtaesha Street,unclassified,0.0,Al Murtaesha Street
+شارع المرجي,0.466,0.466,Al Marji Street,residential,0.0,Al Marji Street
+شارع المرزم,0.396,0.396,Al Marzam Street,residential,0.0,Al Marzam Street
+شارع المرزيبان - السعفة I,0.755,0.802,Al Mirziban - Frond I Street,residential,0.0,Al Mirziban - Frond I Street
+شارع المرسى,3.455,6.535,Al Marsa Street,secondary,0.9649122807017544,Al Marsa Street
+شارع المرصد,0.438,0.511,Al Marsad Street,unclassified,0.0,Al Marsad Street
+شارع المرقبات,0.999,1.997,Al Murraqqabat Road,tertiary,1.0,Al Murraqqabat Road
+شارع المركب,0.754,0.818,Al Marcup Street,residential,0.0,Al Marcup Street
+شارع المركز المالي,2.581,5.161,Financial Center Street,primary,1.0,Financial Center Street
+شارع المركز المالي - المستوى العلوي,2.07,4.14,Financial Center Road (Upper Level),trunk,1.0,Financial Center Road (Upper Level)
+شارع المستقبل,9.36,18.72,Al Mustaqbal Street,tertiary,1.0,Al Mustaqbal Street
+شارع المطينة,1.345,2.689,Al Muteena Street,tertiary,1.0,Al Muteena Street
+شارع المعارض,4.943,9.886,Ma'ared Street,tertiary,1.0,Ma'ared Street
+شارع المعرفة,0.262,0.525,Al Ma'refa Street,unclassified,0.0,Al Ma'refa Street
+شارع المغزي,0.423,0.482,Al Maghzi Street,residential,0.0,Al Maghzi Street
+شارع المقدم,0.321,0.321,Al Maqadam Street,residential,0.0,Al Maqadam Street
+شارع الملتقى,0.484,0.969,20th Street,tertiary,1.0,20th Street
+شارع الملك سلمان بن عبدالعزيز آل سعود,11.215,21.657,King Salman bin Abdulaziz Al Saud Street,primary,1.0,King Salman bin Abdulaziz Al Saud Street
+شارع المللعي,0.12,0.17,Al Mattla'ee Street,residential,0.0,Al Mattla'ee Street
+شارع الممشى,0.815,1.404,Al Mamsha Street,residential,0.0,Al Mamsha Street
+شارع المنارة,2.913,5.659,Al Manara Street,secondary,1.0,Al Manara Street
+شارع المنامة,17.521,35.042,Manama Street,primary,1.0,Manama Street
+شارع المنطقة الحرّة لجبل علي,4.841,8.65,Jebel Ali Free Zone Street,secondary,1.0,Jebel Ali Free Zone Street
+شارع الموج,0.109,0.218,Al Mouje Street,tertiary,1.0,Al Mouje Street
+شارع المياني,0.358,0.417,Al Miyani Street,residential,0.0,Al Miyani Street
+شارع الميدار,1.29,1.352,Al Maydar Street,residential,0.0,Al Maydar Street
+شارع الميداف,0.678,0.717,Al Meedaf Street,residential,0.0,Al Meedaf Street
+شارع الميدان,11.886,23.771,Al Meydan Street,primary,0.9433962264150944,Al Meydan Street
+شارع الميزان,1.129,1.77,Al Mizaan Street,residential,0.4,Al Mizaan Street
+شارع الميناء,5.033,9.639,Al Mina Street,primary,0.8524590163934426,Al Mina Street
+شارع النادي,1.735,2.188,Club Drive,residential,0.0,Club Drive
+شارع الناصر,0.08,0.08,Al Naisir Street,residential,0.0,Al Naisir Street
+شارع النايلة,0.049,0.098,Al Nnaiyla Street,residential,0.0,Al Nnaiyla Street
+شارع النب-الرماد,0.236,0.292,Al Neb-ash Street,residential,0.0,Al Neb-ash Street
+شارع النبط 1,0.229,0.459,Al Nabat 1 Street,tertiary,1.0,Al Nabat 1 Street
+شارع النبط 2,0.354,0.708,Al Nabat 2 Street,tertiary,1.0,Al Nabat 2 Street
+شارع النجل - السعفة N,1.735,1.754,Al Naghal - Frond N Street,residential,0.0,Al Naghal - Frond N Street
+شارع النخل,0.514,0.883,Al Nakhal Street,residential,0.0,Al Nakhal Street
+شارع النسناس,1.036,1.062,Al Nessnass Street,residential,0.0,Al Nessnass Street
+شارع النسيم,0.498,0.932,Al Naseem Street,secondary,1.0,Al Naseem Street
+شارع النعايت,0.797,0.845,Al Na'ayat Street,tertiary,1.0,Al Na'ayat Street
+شارع النعايم,0.19,0.19,Al Na'ayem Street,residential,0.0,Al Na'ayem Street
+شارع النعيلة,0.159,0.159,Al Naeela Street,residential,0.0,Al Naeela Street
+شارع النهار 1,0.093,0.143,Al Nahar 1 Street,residential,0.0,Al Nahar 1 Street
+شارع النهار 2,0.164,0.215,Al Nahar 2 Street,residential,0.0,Al Nahar 2 Street
+شارع النهام,0.199,0.223,Al Nahham Street,residential,0.0,Al Nahham Street
+شارع النهدة,7.061,14.123,Al Nahda Street,primary,1.0,Al Nahda Street
+شارع النهضة,0.375,0.751,Al Nahda Street,unclassified,0.4666666666666667,Al Nahda Street
+شارع النهضة (26),0.279,0.557,Al Nahda (26th) Street,tertiary,1.0,Al Nahda (26th) Street
+شارع النوخذة,0.845,0.871,Al Nokhtha Street,residential,0.0,Al Nokhtha Street
+شارع النور,0.921,1.469,Al Noor Street,residential,0.46153846153846156,Al Noor Street
+شارع الهلال الشرقي,4.1,8.2,Crescent Road East,secondary,1.0,Crescent Road East
+شارع الهلال غرب,2.695,5.39,Crescent Road West,secondary,1.0,Crescent Road West
+شارع الهلالي - السعفة C,1.724,1.744,Al Hilali - Frond C Street,residential,0.0,Al Hilali - Frond C Street
+شارع الهيليوم 1,0.829,1.012,Hellium 1 Street,unclassified,0.0,Hellium 1 Street
+شارع الواجهة البحرية,0.303,0.607,The Waterfront Street,secondary,1.0,The Waterfront Street
+شارع الواحة,2.711,5.422,Al Waha Street,tertiary,1.0,Al Waha Street
+شارع الوانس,0.198,0.24,Al Wanes Street,residential,0.0,Al Wanes Street
+شارع الوحيدة,2.824,5.647,Al Wuheida Street,primary,1.0,Al Wuheida Street
+شارع الورقاء 1,3.334,6.667,Al Warqa'a 1 Street,secondary,1.0,Al Warqa'a 1 Street
+شارع الورود 1,2.814,5.628,Al Worood Street 1,tertiary,1.0,Al Worood Street 1
+شارع الورود 2,1.314,2.627,Al Worood 2 Street,tertiary,1.0,Al Worood 2 Street
+شارع الورود 3,0.188,0.375,Al Worood 3 Street,tertiary,1.0,Al Worood 3 Street
+شارع الوسايد,0.161,0.183,Al Wesaayed Street,residential,0.0,Al Wesaayed Street
+شارع الوشار,1.344,1.344,Al Woushar Street,residential,0.0,Al Woushar Street
+شارع الوصل,17.588,34.392,Al Wasl Road,primary,0.9547038327526133,Al Wasl Road
+شارع الولم,0.063,0.063,Al Walam Street,residential,0.0,Al Walam Street
+شارع اليارديله,0.47,0.494,Al Yardeela Street,residential,0.0,Al Yardeela Street
+شارع اليازي,1.229,1.259,Al Yazzi Street,residential,0.0,Al Yazzi Street
+شارع الياسمين,1.064,1.101,Jasmine Drive,residential,0.0,Jasmine Drive
+شارع اليامعه,0.653,0.679,Al Yame'eh Street,residential,0.0,Al Yame'eh Street
+شارع اليحوم,0.228,0.333,Al Yahoom Street,residential,0.0,Al Yahoom Street
+شارع اليرديله,0.471,0.501,Al Yardeela Street,residential,0.0,Al Yardeela Street
+شارع اليلايس,18.378,35.329,Al Yalayis Street,trunk,1.0,Al Yalayis Street
+شارع اليمامة,0.664,1.327,Al Yamamah Street,tertiary,1.0,Al Yamamah Street
+شارع الينابيع,0.936,1.134,Al Yanabeea' Street,tertiary,0.7777777777777778,Al Yanabeea' Street
+شارع اليوش,0.08,0.08,Al Yoosh Street,residential,0.0,Al Yoosh Street
+شارع اليولات,0.163,0.163,Al Yolat Street,residential,0.0,Al Yolat Street
+شارع بارتون,0.125,0.172,Barton Street,residential,0.0,Barton Street
+شارع برايه,0.475,0.95,Braih Street,residential,0.0,Braih Street
+شارع برايو,0.424,0.482,Brayw Street,residential,0.0,Brayw Street
+شارع برج خليفة,1.707,3.413,Burj Khalifa Street,tertiary,1.0,Burj Khalifa Street
+شارع بردوان,0.586,0.586,Berdwan Street,residential,0.0,Berdwan Street
+شارع برندة,0.208,0.208,Brandah Street,residential,0.0,Brandah Street
+شارع بغداد,6.807,13.613,Baghdad Street,primary,1.0,Baghdad Street
+شارع بلقيتير,0.647,0.677,Bilqetair Street,residential,0.0,Bilqetair Street
+شارع بندول,0.204,0.23,Bandool Street,residential,0.0,Bandool Street
+شارع بني ياس,7.073,14.145,Baniyas Road,secondary,1.0,Baniyas Road
+شارع بيروت,6.9,13.8,Beirut Street,primary,1.0,Beirut Street
+شارع تاري,0.08,0.08,Tari Street,residential,0.0,Tari Street
+شارع تانف,0.141,0.141,Tannef Street,residential,0.0,Tannef Street
+شارع تسلامه,0.203,0.226,Teslaama Street,residential,0.0,Teslaama Street
+شارع تشالة,0.662,0.716,Tishaala Street,residential,0.0,Tishaala Street
+شارع تعلاه,0.358,0.358,17a Street,residential,0.0,17a Street
+شارع تقاطع الحدائق,1.545,3.09,Garden Cross Road,secondary,1.0,Garden Cross Road
+شارع تلال الإمارات,1.32,2.639,Emirates Hills Road,secondary,1.0,Emirates Hills Road
+شارع تورين بوليفارد,2.297,4.593,Turin Boulevard Road,secondary,1.0,Turin Boulevard Road
+شارع توليب,3.797,6.774,Tulip Street,tertiary,0.9473684210526315,Tulip Street
+شارع تونس,6.402,12.805,Tunis Street,primary,1.0,Tunis Street
+شارع جاردينيا,0.547,0.623,Gardenia Street,residential,0.0,Gardenia Street
+شارع جبل علي - لهباب,3.826,7.651,Jebel Ali - Lahbab Road,trunk,1.0,Jebel Ali - Lahbab Road
+شارع جبل علي المركزي,0.908,1.815,Jabal Ali Central Street,residential,0.0,Jabal Ali Central Street
+شارع جرين,1.042,1.136,Green Drive,residential,0.0,Green Drive
+شارع جزر جميرا 1,0.289,0.579,Jumeirah Island Street 1,tertiary,1.0,Jumeirah Island Street 1
+شارع جمانة,0.571,1.142,Jumana Road,tertiary,1.0,Jumana Road
+شارع جميرا,19.044,38.087,Jumeira Street,primary,1.0,Jumeira Street
+شارع جميرة,0.284,0.569,Jumeirah Beach Road,residential,0.0,Jumeirah Beach Road
+شارع جي دي إم سي,2.012,2.223,GMDC Street,unclassified,0.0,GMDC Street
+شارع حصة,16.547,32.413,Hessa Street,primary,0.9821428571428571,Hessa Street
+شارع حلب,3.7,7.4,Halab Street,tertiary,1.0,Halab Street
+شارع خطيفه,0.183,0.183,Chatifah Street,residential,0.0,Chatifah Street
+شارع دانا,8.623,17.237,Dana Road,tertiary,1.0,Dana Road
+شارع دبي باركس,1.548,3.096,Dubai Parks Street,unclassified,0.0,Dubai Parks Street
+شارع دمشق,4.603,9.207,Damascus Street,primary,1.0,Damascus Street
+شارع دومي,0.298,0.311,Doomi Street,residential,0.0,Doomi Street
+شارع ديترويت,1.62,3.241,Detroit Road,tertiary,1.0,Detroit Road
+شارع ديرة,0.375,0.75,Deira Street,residential,0.0,Deira Street
+شارع ذنان,0.162,0.199,Thenaan Street,residential,0.0,Thenaan Street
+شارع رأس الخور,10.377,20.754,Ras Al Khor Road,motorway,1.0,Ras Al Khor Road
+شارع رمرام,0.475,0.951,Remraam Street,tertiary,1.0,Remraam Street
+شارع رهط,0.46,0.921,Rahat Street,tertiary,1.0,Rahat Street
+شارع روزا,0.551,0.551,Rosa Street,residential,0.0,Rosa Street
+شارع زعبيل,3.534,5.805,Zaa'beel Street,secondary,1.0,Zaa'beel Street
+شارع زعيبل,1.53,2.16,Zaa'beel Street,secondary,1.0,Zaa'beel Street
+شارع زغلابة,0.062,0.062,Zaglaba Street,residential,0.0,Zaglaba Street
+شارع سودة بنت زمعة,0.669,0.669,Sawdah Bint Zam'ah Street,tertiary,1.0,Sawdah Bint Zam'ah Street
+شارع سوق ديرة,0.083,0.167,Souk Deira Street,residential,0.0,Souk Deira Street
+شارع سيح الدحل,11.794,22.986,Saih Al Dahal Street,tertiary,0.8846153846153846,Saih Al Dahal Street
+شارع سيح السلم,15.728,28.396,Saih Al Salam Street,secondary,1.0,Saih Al Salam Street
+شارع سيح شعيب,6.387,12.774,Saih Shuaib Street,secondary,1.0,Saih Shuaib Street
+شارع سيفري - السعفة M,1.892,2.13,Al Sefri - Frond M Street,residential,0.0,Al Sefri - Frond M Street
+شارع شاطئ الممزر,4.079,8.158,Al Mamzar Beach Street,secondary,1.0,Al Mamzar Beach Street
+شارع شيرلوك,0.099,0.199,Sherlock Street,residential,0.0,Sherlock Street
+شارع صدف,0.218,0.283,Sadaf Avenue,residential,0.0,Sadaf Avenue
+شارع صلاح الدين,1.793,3.586,Salah Al Din Street,secondary,1.0,Salah Al Din Street
+شارع صَنْعَاء,1.691,2.096,Sana'a Street,tertiary,1.0,Sana'a Street
+شارع طرابلس,12.561,24.569,Tripoli Street,motorway,1.0,Tripoli Street
+شارع عبدالله عمران تريم,6.213,12.056,Abdullah Omran Taryam Street,secondary,1.0,Abdullah Omran Taryam Street
+شارع عبيدار,0.464,0.492,Ebaidaar Street,residential,0.0,Ebaidaar Street
+شارع عدن,2.22,3.796,Aden Street,tertiary,1.0,Aden Street
+شارع عطفة,0.03,0.059,A'tfah Street,residential,0.0,A'tfah Street
+شارع علي بن أبي طالب,0.502,0.944,Ali bin Abi Talib Street,tertiary,1.0,Ali bin Abi Talib Street
+شارع عمان,24.301,46.761,Amman Street,primary,0.9081081081081082,Amman Street
+شارع عمر بن الخطاب,2.32,4.64,Omar Bin Al Khattab Street,secondary,1.0,Omar Bin Al Khattab Street
+شارع عوافي,0.208,0.208,Awaffy Street,residential,0.0,Awaffy Street
+شارع عود ميثاء,10.214,20.428,Oud Maitha Road,primary,1.0,Oud Maitha Road
+شارع غرانيج,0.067,0.067,Gharaneeg Street,residential,0.0,Gharaneeg Street
+شارع غلين,0.43,0.635,Glen Street,unclassified,0.0,Glen Street
+شارع فوششيا,0.381,0.381,Fuschia Street,residential,0.0,Fuschia Street
+شارع فوشيا,0.011,0.021,Fuchsia Drive,residential,0.0,Fuchsia Drive
+شارع فيستا,0.55,1.1,Vista Boulevard,tertiary,1.0,Vista Boulevard
+شارع فيكتوري,2.249,2.349,Victory Drive,residential,0.0,Victory Drive
+شارع قصر زعبيل,3.018,5.931,Zaa'beel Palace Street,primary,1.0,Zaa'beel Palace Street
+شارع قماشة,5.013,10.026,Qmasha Street,tertiary,1.0,Qmasha Street
+شارع قناة دبي المائية 2,0.483,0.966,Dubai Water Canal 2 Street,residential,0.0,Dubai Water Canal 2 Street
+شارع قناة مياه دبي 1,1.284,2.288,Dubai Water Canal 1 Street,residential,0.0,Dubai Water Canal 1 Street
+شارع كارمن شرق,0.591,0.619,Carmen Street East,residential,0.0,Carmen Street East
+شارع كارمن شمال,0.136,0.136,Carmen Street North,residential,0.0,Carmen Street North
+شارع كارمن غرب,0.716,0.743,Carmen Street West,residential,0.0,Carmen Street West
+شارع كاميلا,0.347,0.418,Camila Street,residential,0.0,Camila Street
+شارع كايت بيتش,1.064,1.546,Kite Beach Street,residential,0.0,Kite Beach Street
+شارع لايح,0.714,0.714,Layeh Street,residential,0.0,Layeh Street
+شارع لطيفة بنت حمدان,7.043,13.926,Latifa Bint Hamdan Street,tertiary,1.0,Latifa Bint Hamdan Street
+شارع لولو,3.058,6.116,Lolow Street,tertiary,1.0,Lolow Street
+شارع لوينا,0.655,0.689,Lowaina Street,residential,0.0,Lowaina Street
+شارع مجسمي,0.749,1.015,Mejsemi Street,residential,0.0,Mejsemi Street
+شارع مدرسة نورد أنجليا الدولية,0.406,0.499,Nord Anglia International School Access Road,unclassified,0.25,Nord Anglia International School Access Road
+شارع مدينة العربية,4.089,8.179,,tertiary,1.0,شارع مدينة العربية
+شارع مراكش,2.797,5.152,Marrakech Street,primary,1.0,Marrakech Street
+شارع مرغم,20.771,20.771,,primary,1.0,شارع مرغم
+شارع مركز التجارة,1.377,1.745,Trade Center Street,secondary,1.0,Trade Center Street
+شارع مزمله,0.078,0.11,Mizmelah Street,residential,0.0,Mizmelah Street
+شارع مستشفى المكتوم,0.938,1.877,Al Maktoum Hospital Road,secondary,1.0,Al Maktoum Hospital Road
+شارع مستشفى لطيفة,1.515,3.031,Latifa Hospital Street,secondary,1.0,Latifa Hospital Street
+شارع مسقط,0.84,1.68,Muscat Street,tertiary,1.0,Muscat Street
+شارع مطار آل مكتوم,9.347,18.694,Al Maktoum Airport Street,primary,1.0,Al Maktoum Airport Street
+شارع ملعب الغولف,0.739,1.478,Golf Course Drive,tertiary,1.0,Golf Course Drive
+شارع منده,0.404,0.515,Mandeh Street,residential,0.0,Mandeh Street
+شارع منطقة W,0.807,0.807,,residential,0.0,شارع منطقة W
+شارع مينا جبل علي,3.653,7.307,Mina Jabal Ali Street,secondary,1.0,Mina Jabal Ali Street
+شارع مُدن,1.216,2.433,Mudon Street,tertiary,1.0,Mudon Street
+شارع نادي الوصل,1.047,2.094,Al Wasl Club Street,primary,1.0,Al Wasl Club Street
+شارع ناسداك,0.221,0.238,Nasaq Street,residential,0.0,Nasaq Street
+شارع نايف,1.534,3.069,Naif Road,secondary,0.9,Naif Road
+شارع ند الحمر,12.99,24.821,Nad Al Hamar Road,primary,0.9252336448598131,Nad Al Hamar Road
+شارع ند الشبا,10.701,16.082,Nadd Al Sheba Road,secondary,0.9230769230769231,Nadd Al Sheba Road
+شارع ند ام الحصا,2.519,5.038,Nadd Umm Al Hassa Street,primary,1.0,Nadd Umm Al Hassa Street
+شارع نواكشوط,3.714,7.428,Nouakchott Street,tertiary,0.8518518518518519,Nouakchott Street
+شارع نوفيليا 1,0.969,1.002,Novelia Street 1,residential,0.0,Novelia Street 1
+شارع نوفيليا 2,0.09,0.09,Novelia Street 2,residential,0.0,Novelia Street 2
+شارع نوفيليا 3,0.098,0.098,Novelia Street 3,residential,0.0,Novelia Street 3
+شارع نوفيليا 4,0.046,0.046,Novelia Street 4,residential,0.0,Novelia Street 4
+شارع نوفيليا 6,0.344,0.344,Novelia Street 6,residential,0.0,Novelia Street 6
+شارع هور العنز,1.805,2.331,Hor Al Anz Street,unclassified,0.325,Hor Al Anz Street
+شارع وادي الصفا 6,9.583,11.495,Wadi Al Safa 6 Street,secondary,1.0,Wadi Al Safa 6 Street
+شارع ورسان 1,3.245,6.49,Warsan 1 Street,tertiary,1.0,Warsan 1 Street
+شارع يامور,0.16,0.16,Yamoor Street,residential,0.0,Yamoor Street
+شارع يبري - السعفة F,0.023,0.044,Al Yabri - Frond F Street,residential,0.0,Al Yabri - Frond F Street
+شارع يمتوا,0.249,0.312,Yammtowa Street,residential,0.0,Yammtowa Street
+شارع ٤,0.325,0.363,4 Street,residential,0.0,4 Street
+شارع14,0.269,0.538,3 Street,residential,0.0,3 Street
+شارع14ج,0.622,0.674,14c Street,residential,0.0,14c Street
+شارع3ب,0.293,0.293,3b Street,residential,0.0,3b Street
+شارع54ب,0.327,0.327,54b Street,residential,0.0,54b Street
+شاع 19ب,0.148,0.239,19b Street,residential,0.0,19b Street
+طريق أبو بكر الصديق,3.553,7.105,Abu Baker Al Siddique Road,primary,1.0,Abu Baker Al Siddique Road
+طريق أم حرير,1.243,2.486,Umm Hurair Road,primary,1.0,Umm Hurair Road
+طريق أم هرير,2.144,4.288,Umm Hurair Road,primary,1.0,Umm Hurair Road
+طريق الاتحاد,10.928,21.092,Al Ittihad Road,secondary,1.0,Al Ittihad Road
+طريق الجاردينيا 4,0.032,0.064,Gardenia 4 Lane,residential,0.0,Gardenia 4 Lane
+طريق الخوانيج,8.342,16.684,Al Khawaneej Road,trunk,1.0,Al Khawaneej Road
+طريق الخيل,27.02,52.973,Al Khail Road,motorway,1.0,Al Khail Road
+طريق الدوحة,3.175,6.35,Doha Road,secondary,1.0,Doha Road
+طريق السبخة,0.431,0.853,Al Sabkha Road,tertiary,1.0,Al Sabkha Road
+طريق السطوة,0.109,0.219,Al Satwa Road,residential,0.0,Al Satwa Road
+طريق الشيخ راشد,2.948,5.896,Sheikh Rashid Road,motorway,1.0,Sheikh Rashid Road
+طريق الغبيبة,0.138,0.275,Al Ghubaiba Road,tertiary,1.0,Al Ghubaiba Road
+طريق القدرة,28.727,57.455,Al Qudra Street,primary,1.0,Al Qudra Street
+طريق المدام,8.12,16.239,Madam Road,trunk,1.0,Madam Road
+طريق المصلى,0.915,1.831,Al Mussalla Road,primary,1.0,Al Mussalla Road
+طريق المطار,4.939,9.879,Airport Road,trunk,1.0,Airport Road
+طريق المنامة,0.098,0.196,Manama Road,primary,1.0,Manama Road
+طريق بغونية,0.018,0.036,Begonia Road,residential,0.0,Begonia Road
+طريق جبل علي - لهباب,29.027,58.053,Jebel Ali - Lahbab Road,trunk,1.0,Jebel Ali - Lahbab Road
+طريق جبل علي-لحباب,0.139,0.278,Jebel Ali - Lahbab Road,trunk,1.0,Jebel Ali - Lahbab Road
+طريق خالد بن الوليد,3.602,7.205,Khalid Bin Waleed Road,primary,1.0,Khalid Bin Waleed Road
+طريق دبي - العين,37.836,75.671,Dubai - Al Ain Road,motorway,1.0,Dubai - Al Ain Road
+طريق دبي-حتا,16.43,32.861,Dubai-Hatta Road,trunk,1.0,Dubai-Hatta Road
+طريق سكة الخيل,0.252,0.504,Sikkat Al Khail Road,residential,0.0,Sikkat Al Khail Road
+طريق صلاح الدين,1.525,2.996,Salah Al Din Street,secondary,1.0,Salah Al Din Street
+طريق طحنون بن محمد آل نهيان,19.124,38.249,Tahnoun Bin Mohammed Al Nahyan Road,motorway,1.0,Tahnoun Bin Mohammed Al Nahyan Road
+طريق مراسي,6.96,13.515,Marasi Drive,tertiary,1.0,Marasi Drive
+طريق مراكش,0.276,0.553,Marrakech Road,unclassified,0.0,Marrakech Road
+طريق مغنولية 4,0.013,0.026,Magnolia 4 Lane,residential,0.0,Magnolia 4 Lane
+طريق هونشو,1.051,2.103,Honsho Road,tertiary,1.0,Honsho Road
+فارس M,0.621,0.621,Persia M,residential,0.0,Persia M
+فارس N,0.324,0.487,Persia N,residential,0.0,Persia N
+فارس O,0.666,0.73,Persia O,residential,0.0,Persia O
+فري ترادينغ ستريت,1.979,3.958,Free Trading Street,secondary,1.0,Free Trading Street
+كحيل بوليفارد,1.118,2.236,Kaheel Boulevard,tertiary,1.0,Kaheel Boulevard
+مدينة دبي للاستوديوهات,0.32,0.639,Dubai Studio City,tertiary,1.0,Dubai Studio City
+مراسي درايف,0.611,0.716,Marasi Drive,tertiary,1.0,Marasi Drive
+مراسي محرك,0.197,0.29,Marasi Drive,residential,0.0,Marasi Drive
+مطار دبي الدولي,0.568,1.136,Dubai International Airport Departures,secondary,1.0,Dubai International Airport Departures
+مطار دبي الدولي القادمون,0.751,1.503,Dubai International Airport Arrivals,secondary,1.0,Dubai International Airport Arrivals
+مطار محطة 02 الطريق.,1.607,3.214,Airport Terminal 02 Road,tertiary,1.0,Airport Terminal 02 Road
+معبر الخليج التجاري,2.703,4.341,Business Bay Crossing,motorway,1.0,Business Bay Crossing
+مونتجوميري دريف,0.681,1.363,Montgomerie Drive,tertiary,1.0,Montgomerie Drive
+ميار بوليفارد,1.013,2.026,Mayar Boulevard,tertiary,1.0,Mayar Boulevard
+مياس بوليفارد,0.497,0.993,Mayass Boulevard,tertiary,1.0,Mayass Boulevard
+مياه الواحة,0.461,0.513,oasis water,unclassified,0.0,oasis water
+نادي دريف,0.041,0.081,Club Drive,residential,0.0,Club Drive
+نخلة الجميرا نفق الهلال,1.339,2.677,Palm Jumeirah Crescent Tunnel,secondary,1.0,Palm Jumeirah Crescent Tunnel
+نشوان بوليفارد,1.108,2.217,Nashwan Boulevard,tertiary,1.0,Nashwan Boulevard
+نفق الشندغة,1.106,2.211,Al Khaleej Street,primary,1.0,Al Khaleej Street
+نفق المطار,1.514,3.028,Airport Tunnel,primary,1.0,Airport Tunnel
+نوبريدج هيل,0.29,0.58,Newbridge Hill,tertiary,1.0,Newbridge Hill

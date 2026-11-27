@@ -1,0 +1,2 @@
+ramadan_days,comparison_days,ramadan_pre_iftar_incidents,comparison_same_window_incidents,ramadan_rate_per_hour,comparison_rate_per_hour,rate_ratio,rr_ci_low,rr_ci_high,ratio_of_ratios,ror_ci_low,ror_ci_high,status
+0,0,0.0,0.0,,,,,,,,,not estimable: no Ramadan days in the archive yet (next Ramadan starts about 2027-02-08)

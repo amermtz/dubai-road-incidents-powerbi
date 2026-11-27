@@ -1,0 +1,10 @@
+duckdb>=1.1
+pandas>=2.2
+pyarrow>=17.0
+h3>=4.0
+osmnx>=2.0
+geopandas>=1.0
+shapely>=2.0
+matplotlib>=3.9
+requests>=2.32
+pytest>=8.3

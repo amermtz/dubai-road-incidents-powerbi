@@ -1,0 +1,7 @@
+{
+  "first_complete_day": "2026-11-06",
+  "last_complete_day": "2026-11-25",
+  "analysis_days": 20,
+  "gap_days_excluded": [],
+  "rule": "first archive day is partial (rolling feed window); a day counts as complete once the latest load is 20 h past its end; days under 40% of the median count are treated as collection gaps"
+}
