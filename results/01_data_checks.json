@@ -1,8 +1,8 @@
 {
-  "rows": 7000,
+  "rows": 7237,
   "first_incident": "2026-11-05 21:03:42",
-  "last_incident": "2026-11-26 14:44:33",
-  "days_covered": 22,
+  "last_incident": "2026-11-27 06:59:03",
+  "days_covered": 23,
   "nulls": {
     "acci_id": 0,
     "acci_name": 0,
@@ -15,7 +15,7 @@
   "unparseable_time": 0,
   "unparseable_coords": 0,
   "exact_duplicate_rows": 3,
-  "duplicate_ids": 3,
+  "duplicate_ids": 6,
   "swapped_lat_lon": 50,
   "most_repeated_coordinate": {
     "lat_lon_raw": [
@@ -26,11 +26,13 @@
     "next_most_repeated": 4
   },
   "outside_box_after_swap": 2,
-  "categories": 80,
-  "unmapped_categories": [],
+  "categories": 81,
+  "unmapped_categories": [
+    "اصطدام بين حافلة نقل عمال ومركبة - بليغ"
+  ],
   "publication_lag_hours": {
     "min": 5.8,
-    "median": 8.2,
+    "median": 8.4,
     "max": 19.4
   },
   "timezone_note": "acci_time is Dubai local time (UTC+4): the hourly profile bottoms out at 03:00-05:00 and rises from 07:00, and load_timestamp is only consistent with local time."

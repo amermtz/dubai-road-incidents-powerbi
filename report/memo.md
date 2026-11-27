@@ -66,6 +66,6 @@ possible after winter break starts on 14 Dec 2026.
 
 **Limits.** These are incidents reported to the police, not all crashes. Severity is
 coarse (minor/severe from the category text). The window is 20 days of
-school term 1, so seasonal effects are not yet visible. Of 7,000 raw rows,
+school term 1, so seasonal effects are not yet visible. Of 7,237 raw rows,
 6,739 were analysed: duplicates and points outside Dubai were removed,
 along with one placeholder coordinate shared by 50 incidents, and partial days were left out.
