@@ -27,9 +27,7 @@
   },
   "outside_box_after_swap": 2,
   "categories": 81,
-  "unmapped_categories": [
-    "اصطدام بين حافلة نقل عمال ومركبة - بليغ"
-  ],
+  "unmapped_categories": [],
   "publication_lag_hours": {
     "min": 5.8,
     "median": 8.4,

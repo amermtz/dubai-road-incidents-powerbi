@@ -79,3 +79,4 @@
 78,صدم مركبة عسكرية - بليغ,Collision with a military vehicle (severe),Collision with a military vehicle,Severe,Collision,True
 79,انفصال مقطورة عن مركبة أثناء سيرها,Trailer detached from a moving vehicle,Trailer detached from a moving vehicle,Unspecified,Road hazard,False
 80,تعطل مثبت السرعة - بسيط,Cruise control failure (minor),Cruise control failure,Minor,Breakdown,False
+81,اصطدام بين حافلة نقل عمال ومركبة - بليغ,Collision between a worker bus and a vehicle (severe),Collision between a worker bus and a vehicle,Severe,Collision,True

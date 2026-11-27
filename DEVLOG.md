@@ -84,3 +84,13 @@ committed it (13 MB parquet + boundary; ODbL, credited in the README). Without i
 first CI run would spend about 40 min on Overpass, against a 45 min timeout, and a fresh
 download could shift the road results. The osmnx download cache (64 MB) stays ignored.
 The CI cache steps are removed.
+
+## 2026-11-27: Local collection live, first new category
+
+The GitHub collector gets a non-JSON page from Data.Dubai (it blocks cloud runners), so
+collection runs from a local scheduled task (`collect_local.ps1`, daily 06:30). The first
+local run added 237 incidents. One new category came with them,
+`اصطدام بين حافلة نقل عمال ومركبة - بليغ` (worker bus vs vehicle, severe), and
+`test_every_archive_category_is_mapped` failed CI as intended. It is now mapped
+(`verified = no`). The analysis window is still 6–25 Nov: 26 Nov counts as complete
+once the latest load is 20 h past the end of the day.

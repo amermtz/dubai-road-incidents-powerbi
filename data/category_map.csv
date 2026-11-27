@@ -79,3 +79,4 @@ category_ar,category_en,incident_type,severity,type_group,is_crash,verified,rows
 صدم مركبة عسكرية - بليغ,Collision with a military vehicle (severe),Collision with a military vehicle,Severe,Collision,True,no,1
 انفصال مقطورة عن مركبة أثناء سيرها,Trailer detached from a moving vehicle,Trailer detached from a moving vehicle,Unspecified,Road hazard,False,no,1
 تعطل مثبت السرعة - بسيط,Cruise control failure (minor),Cruise control failure,Minor,Breakdown,False,no,1
+اصطدام بين حافلة نقل عمال ومركبة - بليغ,Collision between a worker bus and a vehicle (severe),Collision between a worker bus and a vehicle,Severe,Collision,True,no,0

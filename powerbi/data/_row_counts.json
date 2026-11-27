@@ -2,6 +2,6 @@
   "fact_incidents": 6739,
   "dim_date": 20,
   "dim_time": 1440,
-  "dim_category": 80,
+  "dim_category": 81,
   "dim_location": 2583
 }
